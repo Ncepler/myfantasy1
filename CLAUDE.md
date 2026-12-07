@@ -16,14 +16,15 @@ Purpose: every scheduled run, read my league data, research outside context, and
 2. Claude scheduled tasks (cloud) clone this repo, read data/, do web research, write reports, update DASHBOARD.md, push to the repo, and send me a phone push notification.
 3. DASHBOARD.md at the repo root is the dashboard. It must render well in GitHub's Markdown viewer on a phone: short tables, no HTML.
 
-Repo layout:
-- CLAUDE.md
-- fetcher/ (Python script, requirements.txt)
+Repo layout (two leagues, listed in leagues.json; <slug> is league-1 or league-2):
+- CLAUDE.md, leagues.json
+- fetcher/ (fetch.py, outlook.py model, alerts.py hourly check, requirements.txt)
 - .github/workflows/ (fetch.yml for scheduled snapshots, transactions.yml for the hourly check)
-- data/latest/ (league.json, teams.json, rosters.json, free_agents.json, matchups.json, transactions.json, players.json)
-- data/history/ (dated snapshots, keep the last ~6 weeks, prune older)
-- reports/ (one markdown file per run: YYYY-MM-DD-thursday.md, -saturday.md, -sunday.md)
-- DASHBOARD.md
+- data/<slug>/latest/ (league, teams, rosters, free_agents(_next), matchups, boxscores_current, players(_next), player_history, transactions, draft, pending_trades, messages, meta, plus outlook.json and performance.json from the model)
+- data/<slug>/history/ (dated snapshots, keep the last ~6 weeks, prune older)
+- reports/<slug>/ (one markdown file per run: YYYY-MM-DD-thursday.md, -saturday.md, -sunday.md)
+- dashboards/<slug>.md (per league) and DASHBOARD.md (combined)
+- docs/ (GitHub Pages site; the workflow mirrors data and dashboards into it)
 
 ## Secrets and config
 GitHub secrets: ESPN_S2, SWID, LEAGUE_ID, TEAM_ID (my team), YEAR. Auto-detect TEAM_ID from SWID if possible.
