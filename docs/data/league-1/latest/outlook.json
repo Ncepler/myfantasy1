@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-07T17:18:18.125358Z",
+ "generated_utc": "2026-12-07T17:22:20.822524Z",
  "current_week": 13,
  "next_week": 14,
  "final_regular_week": 14,
@@ -936,6 +936,227 @@
   "cut_gap": {
    "my_pf": 1371.9,
    "sixth_pf": 1388.8
+  }
+ },
+ "lineup": {
+  "week": 14,
+  "slots": 9,
+  "ready": 9,
+  "status": "yellow",
+  "headline": "Lineup not optimized (+8.9 pts)",
+  "action": "lineup",
+  "not_ready": [],
+  "current": [
+   {
+    "id": 4374302,
+    "name": "Amon-Ra St. Brown",
+    "pos": "WR",
+    "slot": "WR",
+    "inj": "ACTIVE",
+    "proj": 21.0,
+    "ready": true,
+    "reason": null
+   },
+   {
+    "id": 4430027,
+    "name": "Sam LaPorta",
+    "pos": "TE",
+    "slot": "TE",
+    "inj": "ACTIVE",
+    "proj": 11.6,
+    "ready": true,
+    "reason": null
+   },
+   {
+    "id": 4569987,
+    "name": "Jaylen Warren",
+    "pos": "RB",
+    "slot": "RB",
+    "inj": "ACTIVE",
+    "proj": 12.9,
+    "ready": true,
+    "reason": null
+   },
+   {
+    "id": 4361050,
+    "name": "Isaiah Likely",
+    "pos": "TE",
+    "slot": "FLEX",
+    "inj": "ACTIVE",
+    "proj": 11.0,
+    "ready": true,
+    "reason": null
+   },
+   {
+    "id": 4360310,
+    "name": "Trevor Lawrence",
+    "pos": "QB",
+    "slot": "QB",
+    "inj": "ACTIVE",
+    "proj": 15.7,
+    "ready": true,
+    "reason": null
+   },
+   {
+    "id": 4241463,
+    "name": "Jerry Jeudy",
+    "pos": "WR",
+    "slot": "WR",
+    "inj": "ACTIVE",
+    "proj": 5.4,
+    "ready": true,
+    "reason": null
+   },
+   {
+    "id": 4362081,
+    "name": "Cameron Dicker",
+    "pos": "K",
+    "slot": "K",
+    "inj": "ACTIVE",
+    "proj": 9.9,
+    "ready": true,
+    "reason": null
+   },
+   {
+    "id": -16002,
+    "name": "Bills D/ST",
+    "pos": "D/ST",
+    "slot": "D/ST",
+    "inj": null,
+    "proj": 6.4,
+    "ready": true,
+    "reason": null
+   },
+   {
+    "id": 4360569,
+    "name": "Jordan Mason",
+    "pos": "RB",
+    "slot": "RB",
+    "inj": "ACTIVE",
+    "proj": 10.2,
+    "ready": true,
+    "reason": null
+   }
+  ],
+  "optimal": [
+   {
+    "id": 4360310,
+    "name": "Trevor Lawrence",
+    "pos": "QB",
+    "slot": "QB",
+    "inj": "ACTIVE",
+    "proj": 15.7,
+    "ready": true,
+    "reason": null,
+    "change": ""
+   },
+   {
+    "id": 4569987,
+    "name": "Jaylen Warren",
+    "pos": "RB",
+    "slot": "RB",
+    "inj": "ACTIVE",
+    "proj": 12.9,
+    "ready": true,
+    "reason": null,
+    "change": ""
+   },
+   {
+    "id": 4360569,
+    "name": "Jordan Mason",
+    "pos": "RB",
+    "slot": "RB",
+    "inj": "ACTIVE",
+    "proj": 10.2,
+    "ready": true,
+    "reason": null,
+    "change": ""
+   },
+   {
+    "id": 4374302,
+    "name": "Amon-Ra St. Brown",
+    "pos": "WR",
+    "slot": "WR",
+    "inj": "ACTIVE",
+    "proj": 21.0,
+    "ready": true,
+    "reason": null,
+    "change": ""
+   },
+   {
+    "id": 4429615,
+    "name": "Zay Flowers",
+    "pos": "WR",
+    "slot": "WR",
+    "inj": "ACTIVE",
+    "proj": 14.3,
+    "ready": true,
+    "reason": null,
+    "change": "new"
+   },
+   {
+    "id": 4430027,
+    "name": "Sam LaPorta",
+    "pos": "TE",
+    "slot": "TE",
+    "inj": "ACTIVE",
+    "proj": 11.6,
+    "ready": true,
+    "reason": null,
+    "change": ""
+   },
+   {
+    "id": -16002,
+    "name": "Bills D/ST",
+    "pos": "D/ST",
+    "slot": "D/ST",
+    "inj": null,
+    "proj": 6.4,
+    "ready": true,
+    "reason": null,
+    "change": ""
+   },
+   {
+    "id": 4362081,
+    "name": "Cameron Dicker",
+    "pos": "K",
+    "slot": "K",
+    "inj": "ACTIVE",
+    "proj": 9.9,
+    "ready": true,
+    "reason": null,
+    "change": ""
+   },
+   {
+    "id": 4361050,
+    "name": "Isaiah Likely",
+    "pos": "TE",
+    "slot": "FLEX",
+    "inj": "ACTIVE",
+    "proj": 11.0,
+    "ready": true,
+    "reason": null,
+    "change": ""
+   }
+  ],
+  "current_total": 104.1,
+  "optimal_total": 113.0,
+  "swaps": [
+   {
+    "in": "Zay Flowers",
+    "in_proj": 14.3,
+    "out": "Jerry Jeudy",
+    "out_proj": 5.4,
+    "out_reason": null,
+    "slot": "WR"
+   }
+  ],
+  "holes": [],
+  "pickups": [],
+  "trade": {
+   "recommended": false,
+   "deadline_open": true,
+   "reason": "Free agents and your bench cover it."
   }
  },
  "assumptions": {
