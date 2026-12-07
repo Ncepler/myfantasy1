@@ -37,16 +37,61 @@ def get(base, params):
     return r.json()
 
 
+OUTBOX = []  # (title, message, priority, tags) collected during this run
+
+
 def push(title, msg, priority="default", tags=""):
     print(f"PUSH: {title} | {msg}")
+    OUTBOX.append([title, msg, priority, tags])
+
+
+def send_one(title, msg, priority, tags):
+    """POST to ntfy with backoff on 429/5xx/network errors. True if delivered."""
+    for wait in (0, 10, 30, 60):
+        time.sleep(wait)
+        try:
+            r = requests.post(f"https://ntfy.sh/{TOPIC}", data=msg.encode(), timeout=15,
+                              headers={"Title": title.encode("ascii", "ignore").decode() or "Fantasy",
+                                       "Priority": priority, "Tags": tags, "Click": SITE})
+            if r.ok:
+                return True
+            print(f"ntfy HTTP {r.status_code}")
+            if r.status_code not in (429,) and r.status_code < 500:
+                return False
+        except requests.RequestException as e:
+            print(f"ntfy failed: {type(e).__name__}")
+    return False
+
+
+def flush():
+    """Send this run's alerts plus anything that failed before. Several alerts go as one message.
+    Whatever still can't be sent is saved and retried next hour (dropped after 24 hours)."""
+    qf = STATE_DIR / "outbox.json"
+    queued = json.loads(qf.read_text()) if qf.exists() else []
+    now = time.time()
+    queued = [q for q in queued if now - q[4] < 86400] + [o + [now] for o in OUTBOX]
+    if not queued:
+        qf.unlink(missing_ok=True); return
     if not TOPIC:
-        return
-    try:
-        requests.post(f"https://ntfy.sh/{TOPIC}", data=msg.encode(), timeout=15,
-                      headers={"Title": title.encode("ascii", "ignore").decode() or "Fantasy",
-                               "Priority": priority, "Tags": tags, "Click": SITE})
-    except requests.RequestException as e:
-        print(f"ntfy failed: {type(e).__name__}")
+        print("NTFY_TOPIC not set; nothing sent."); qf.unlink(missing_ok=True); return
+    if len(queued) == 1:
+        batches = [queued]
+    else:
+        batches = [queued[i:i + 8] for i in range(0, len(queued), 8)]
+    left = []
+    for bt in batches:
+        if len(bt) == 1:
+            t, m, pr, tg, _ = bt[0]
+        else:
+            t = f"{len(bt)} fantasy updates"
+            m = "\n".join(f"- {x[0]}: {x[1]}" for x in bt)
+            pr = "high" if any(x[2] == "high" for x in bt) else "default"; tg = "football"
+        if not send_one(t, m, pr, tg):
+            left += bt
+    if left:
+        qf.write_text(json.dumps(left)); print(f"{len(left)} alert(s) saved for next hour")
+    else:
+        qf.unlink(missing_ok=True)
 
 
 def check(lg):
@@ -124,6 +169,7 @@ def main():
         except Exception as e:
             print(f"{lg['slug']}: failed ({type(e).__name__}: {e})"); rc = max(rc, 1)
         time.sleep(1)
+    flush()
     sys.exit(rc)
 
 
