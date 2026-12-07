@@ -4,6 +4,9 @@ name: fetch
 # DST starts Mar 8 2027 (EDT, UTC-4): subtract one hour from each UTC hour then. GitHub cron may lag 5-30 min.
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["fetcher/**", "leagues.json"]
   schedule:
     - cron: "30 19 * * 4"
     - cron: "30 0 * * 0"

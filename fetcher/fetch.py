@@ -320,6 +320,10 @@ def main():
         step("free_agents", lambda: free_agents_section(week))
         ids = {e["playerId"] for r in (rosters or {}).values() for e in r}
         step("players", lambda: players_section(week, ids))
+        # next scoring period: lineup decisions are made for the upcoming week
+        nxt = min(week + 1, s.get("finalScoringPeriod") or week + 1)
+        step("players_next", lambda: players_section(nxt, ids))
+        step("free_agents_next", lambda: free_agents_section(nxt))
         step("transactions", lambda: transactions_section(week))
         step("draft", draft_section)
         step("pending_trades", pending_section)
@@ -331,7 +335,7 @@ def main():
     team_id, how = detect_team(teams)
     STATUS.pop("_budget", None)
     save("meta", {"fetched_at_utc": dt.datetime.utcnow().isoformat() + "Z", "year": YEAR, "league_id": LEAGUE_ID,
-                  "scoring_period": week, "my_team_id": team_id, "my_team_detect": how,
+                  "scoring_period": week, "next_period": nxt, "my_team_id": team_id, "my_team_detect": how,
                   "status": STATUS, "problems": PROBLEMS})
     log(f"my team id: {team_id} ({how}); week {week}")
     log("problems: " + (", ".join(PROBLEMS) or "none"))
