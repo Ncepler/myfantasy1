@@ -27,6 +27,10 @@ jobs:
           ESPN_S2: ${{ secrets.ESPN_S2 }}
           SWID: ${{ secrets.SWID }}
         run: python fetcher/fetch.py
+      - name: Outlook (win probabilities and playoff odds; public NFL scoreboard only)
+        if: always()
+        continue-on-error: true
+        run: python fetcher/outlook.py
       - name: Snapshot history (keep 6 weeks) and mirror data for Pages
         if: always()
         run: |

@@ -76,7 +76,7 @@ tr.me td{font-weight:650}
 tr.me td:first-child{box-shadow:inset 3px 0 0 var(--accent);padding-left:10px}
 tr.cut td{border-bottom:2px dashed var(--good)}
 .r{text-align:right}
-.badge{display:inline-block;font-size:11px;font-weight:700;padding:2px 7px;border-radius:6px;background:var(--soft);color:var(--mute);white-space:nowrap}
+.badge{display:inline-block;max-width:100%;font-size:11px;font-weight:700;padding:2px 7px;border-radius:6px;background:var(--soft);color:var(--mute)}.mt .badge{white-space:normal}td .badge{white-space:nowrap}
 .badge.bad{background:color-mix(in srgb,var(--bad) 16%,transparent);color:var(--bad)}
 .badge.warn{background:color-mix(in srgb,var(--warn) 16%,transparent);color:var(--warn)}
 .badge.good{background:color-mix(in srgb,var(--good) 16%,transparent);color:var(--good)}
@@ -87,6 +87,41 @@ footer{max-width:720px;margin:0 auto;padding:0 16px 32px;color:var(--mute);font-
 .skel{height:92px;border-radius:16px;background:linear-gradient(90deg,var(--soft),var(--card),var(--soft));background-size:200% 100%;
   animation:sh 1.2s linear infinite;margin:12px 0}
 @keyframes sh{to{background-position:-200% 0}}
+
+/* week selector + matchups */
+.weeks{display:flex;gap:6px;overflow-x:auto;padding:2px 16px 10px;margin:0 -16px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.weeks::-webkit-scrollbar{display:none}
+.wk{flex:none;border:1px solid var(--line);background:var(--card);color:var(--mute);border-radius:10px;min-width:52px;min-height:44px;padding:6px 10px;
+  font:600 13px/1.2 inherit;font-family:inherit;cursor:pointer;text-align:center;user-select:none;transition:transform .12s var(--ease),background .16s var(--ease),color .16s var(--ease)}
+.wk small{display:block;font-size:10px;font-weight:500;opacity:.8}
+.wk:active{transform:scale(.96)}
+.wk[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.wk.now::after{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--accent);margin-left:5px;vertical-align:middle}
+.mt{border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:8px 0;background:var(--card)}
+.mt.big{border-width:1.5px;border-color:var(--accent);padding:16px}
+.mt .row{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:3px 0}
+.mt .nm{font-weight:600;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mt .sc{font-variant-numeric:tabular-nums;font-weight:700;font-size:18px}
+.mt.big .sc{font-size:26px;letter-spacing:-.02em}
+.mt .win .nm,.mt .win .sc{color:var(--good)}
+.mt .meta{margin-top:8px;font-size:13px;color:var(--mute);display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center}
+.bar{display:flex;height:8px;border-radius:99px;overflow:hidden;background:var(--soft);margin:10px 0 4px}
+.bar i{display:block;background:var(--accent);transition:width .35s var(--ease)}
+.bar i.o{background:var(--mute);opacity:.45}
+.verdict{font-weight:700;font-size:15px;margin:10px 0 2px}
+.left{font-size:13px;margin-top:6px;padding:8px 10px;border-radius:10px;background:var(--soft)}
+details.mt>summary{list-style:none;cursor:pointer;min-height:24px}
+details.mt>summary::-webkit-details-marker{display:none}
+.mt-list{margin:10px 0 0;padding:10px 0 0;border-top:1px solid var(--line);font-size:13px}
+.big-pct{font-size:44px;font-weight:800;letter-spacing:-.03em;line-height:1}
+.odds{display:grid;grid-template-columns:110px 1fr 44px;gap:8px;align-items:center;font-size:13px;padding:3px 0}
+.odds .t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.odds .b{height:8px;background:var(--soft);border-radius:99px;overflow:hidden}
+.odds .b i{display:block;height:100%;background:var(--good);border-radius:99px;transition:width .4s var(--ease)}
+.odds.me .t{font-weight:700;color:var(--accent)}
+.odds .p{text-align:right;font-variant-numeric:tabular-nums;color:var(--mute)}
+.note{font-size:12px;color:var(--mute);margin:10px 0 0}
+h3{font-size:14px;margin:18px 0 6px}
 @media (hover:hover) and (pointer:fine){.tab:hover{color:var(--ink)}.md a:hover{text-decoration:underline}}
 @media (prefers-reduced-motion:reduce){.view,.pill,.tab{animation:none;transition:none}.skel{animation:none}}
 </style>
@@ -104,38 +139,108 @@ const TX=async p=>{try{const r=await fetch(p);return r.ok?await r.text():null}ca
 const ago=iso=>{const m=Math.max(0,(Date.now()-new Date(iso))/6e4);return m<60?`${Math.round(m)}m ago`:m<1440?`${Math.round(m/60)}h ago`:`${Math.round(m/1440)}d ago`};
 const inj={OUT:['OUT','bad'],INJURY_RESERVE:['IR','bad'],QUESTIONABLE:['Q','warn'],DOUBTFUL:['D','warn'],SUSPENSION:['SUSP','bad']};
 const SLOTS=['QB','RB','WR','TE','FLEX','D/ST','K','BE','IR'];
-const cache={};let leagues=[],current=0;
-
-function movePill(){
-  const t=document.querySelector('.tab[aria-selected=true]'),p=$('#pill');if(!t)return;
-  p.style.width=t.offsetWidth+'px';p.style.transform=`translateX(${t.offsetLeft-4}px)`;
-}
+const cache={},selWeek={};let leagues=[],current=0;
+const pct=x=>x>=.995?'99%+':x<=.005?'<1%':Math.round(x*100)+'%';
+const nm=(T,id)=>esc((T[id]?.name||'Team '+id).trim());
+function movePill(){const t=document.querySelector('.tab[aria-selected=true]'),p=$('#pill');if(!t)return;p.style.width=t.offsetWidth+'px';p.style.transform=`translateX(${t.offsetLeft-4}px)`}
 function deadline(ms){
-  if(!ms)return '';
-  const d=ms-Date.now();
+  if(!ms)return '';const d=ms-Date.now();
   if(d<=0)return '<span class="chip">Trades closed</span>';
   const h=Math.floor(d/36e5),days=Math.floor(h/24);
   const txt=days>=1?`${days}d ${h%24}h`:`${h}h ${Math.floor(d%36e5/6e4)}m`;
   return `<span class="chip ${d<72*36e5?'warn':''}">Trade deadline in ${txt}</span>`;
 }
-function stripMd(md){
-  return md.split('\n').filter((l,i,a)=>!/^\*\*\[League/.test(l)).join('\n').replace(/^# .*\n/m,'').replace(/\n## Standings[\s\S]*$/,'\n');
-}
+function stripMd(md){return md.split('\n').filter(l=>!/^\*\*\[League/.test(l)).join('\n').replace(/^# .*\n/m,'').replace(/\n## Standings[\s\S]*$/,'\n')}
 const clinch={PLAYOFFS:['Playoffs ✓','good'],TOP_SEED_BYE:['#1 seed + bye','good'],ELIMINATED:['Out','bad']};
 
 async function load(l){
   if(cache[l.slug])return cache[l.slug];
   const b=`data/${l.slug}/latest/`;
-  const [meta,teams,ros,pn,league,md]=await Promise.all([J(b+'meta.json'),J(b+'teams.json'),J(b+'rosters.json'),J(b+'players_next.json'),J(b+'league.json'),TX(`dashboards/${l.slug}.md`)]);
-  return cache[l.slug]={meta,teams,ros,pn,league,md};
+  const [meta,teams,ros,pn,league,md,out]=await Promise.all([J(b+'meta.json'),J(b+'teams.json'),J(b+'rosters.json'),J(b+'players_next.json'),J(b+'league.json'),TX(`dashboards/${l.slug}.md`),J(b+'outlook.json')]);
+  return cache[l.slug]={meta,teams,ros,pn,league,md,out};
 }
+
+/* one matchup. me = my team id (highlight); big = my matchup card */
+function matchup(r,T,me,o,big){
+  const sides=[['home',r.home,r.hs],['away',r.away,r.as]];
+  const final=r.winner&&r.winner!=='UNDECIDED';
+  let status='',lock=null,bar='',left='';
+  const pH=r.p_home;
+  if(r.live){
+    lock=r.status==='win_home'?'home':r.status==='win_away'?'away':null;
+    const rem=[...(r.rem_home||[]).map(x=>({...x,t:r.home})),...(r.rem_away||[]).map(x=>({...x,t:r.away}))];
+    left=rem.length?`<div class="left"><b>${rem.length} player${rem.length>1?'s':''} left:</b> ${rem.map(x=>`${esc(x.name)} <span class="muted">(${nm(T,x.t)}, proj ${x.mean})</span>`).join(' · ')}<br><span class="muted">${esc(rem[0].when||'')} · scores assumed ≥ 0</span></div>`:'<div class="left muted">Everyone has played. Score is final once ESPN closes the week.</div>';
+  }
+  if(r.live||r.proj){
+    const pb=(big&&r.away===me)?1-pH:pH;bar=`<div class="bar"><i style="width:${(pb*100).toFixed(1)}%"></i><i class="o" style="width:${(100-pb*100).toFixed(1)}%"></i></div>`;
+  }
+  const row=([side,id,sc])=>{
+    const w=final?(r.winner.toLowerCase()===side):lock===side;
+    const shown=r.proj?`<span class="muted" style="font-size:.7em">proj </span>${(side==='home'?r.mu_home:r.mu_away).toFixed(1)}`:(sc??0).toFixed(1);
+    return `<div class="row ${w?'win':''}"><span class="nm">${id===me?'⭐ ':''}${nm(T,id)}</span><span class="sc">${shown}</span></div>`;
+  };
+  let meta='';
+  if(final)meta=`<span class="badge">Final</span>`;
+  else if(r.live)meta=lock?`<span class="badge good">${nm(T,lock==='home'?r.home:r.away)} wins · locked (≥99%)</span>`:`<span class="badge warn">Open · ${nm(T,r.home)} ${pct(pH)} / ${nm(T,r.away)} ${pct(1-pH)}</span>`;
+  else if(r.proj)meta=`<span class="badge">${nm(T,r.home)} ${pct(pH)} / ${nm(T,r.away)} ${pct(1-pH)}</span><span>based on ESPN projections</span>`;
+  else meta='<span class="badge">Not played yet</span>';
+  let verdict='';
+  if(big&&(r.live||r.proj)){
+    const mineHome=r.home===me,pMe=mineHome?pH:1-pH;
+    if(r.live&&lock)verdict=`<div class="verdict" style="color:var(--${(lock==='home')===mineHome?'good':'bad'})">${(lock==='home')===mineHome?'Counts as a WIN':'Counts as a LOSS'} (${pct((lock==='home')===mineHome?pMe:1-pMe)} sure)</div>`;
+    else verdict=`<div class="verdict">${pMe>.6?'Favored':pMe<.4?'Underdog':'Toss-up'} · ${pct(pMe)} to win</div>`;
+  }
+  return `<div class="mt ${big?'big':''}">${sides.map(row).join('')}${bar}${verdict}<div class="meta">${meta}</div>${left}</div>`;
+}
+
+function weekView(d,wk){
+  const {out,teams,meta}=d,T={};(teams||[]).forEach(t=>T[t.id]=t);const me=meta.my_team_id;
+  const rows=out.matchups[wk]||[];
+  const mine=rows.find(r=>r.home===me||r.away===me);
+  const others=rows.filter(r=>r!==mine);
+  const label=wk<out.current_week?'Final results':wk===out.current_week?'This week (live)':wk<=out.final_regular_week?'Next up':'Playoffs';
+  let h=`<div class="card"><h2>Week ${wk} · ${label}</h2>`;
+  if(!rows.length){
+    const my=(out.race?.teams||[]).find(t=>t.id===me);
+    h+=`<p class="muted">The playoff bracket is set by final seeding after week ${out.final_regular_week}. ${my?`Right now you have a <b>${pct(my.p_playoffs)}</b> chance to be in it.`:''}</p>`;
+  }else{
+    if(mine)h+=matchup(mine,T,me,out,true);
+    if(others.length)h+=`<h3>Everyone else</h3>`+others.map(r=>matchup(r,T,me,out,false)).join('');
+  }
+  return h+'</div>';
+}
+
+function raceView(d){
+  const {out,teams,meta,league}=d,T={};(teams||[]).forEach(t=>T[t.id]=t);const me=meta.my_team_id;
+  const r=out.race;if(!r||!out.my||!out.my.scenarios)return '';
+  const mine=r.teams.find(t=>t.id===me),cut=r.cut,wk=out.final_regular_week;
+  const left=wk-out.current_week+1;
+  let h=`<div class="card"><h2>Path to the top ${cut}</h2>`;
+  if(mine.p_playoffs>=.995)return h+`<div class="big-pct" style="color:var(--good)">In</div><p class="muted">You're in the playoffs in every simulation I ran. What's left is seeding.</p></div>`;
+  h+=`<div class="big-pct">${pct(mine.p_playoffs)}</div><p class="muted" style="margin:6px 0 14px">chance to make the playoffs · ${left} week${left>1?'s':''} of regular season left (through week ${wk})</p>`;
+  const sc=out.my.scenarios.filter(s=>s.p_playoffs!==null);
+  const lab=s=>`${s.w13_win?'Win':'Lose'} wk ${out.current_week} · ${s.w14_win?'Win':'Lose'} wk ${out.next_week}`;
+  h+=`<h3>What has to happen</h3><div class="scroll"><table><tr><th>Scenario</th><th class="r">Chance it happens</th><th class="r">Playoff odds</th></tr>`+
+    sc.map(s=>`<tr><td>${lab(s)}</td><td class="r">${pct(s.share)}</td><td class="r"><b>${pct(s.p_playoffs)}</b></td></tr>`).join('')+`</table></div>`;
+  const bs=out.my.w14_win_by_score||[];
+  if(bs.length)h+=`<h3>If you win week ${out.next_week}, how much you score matters</h3><p class="muted" style="margin:0 0 6px;font-size:13px">Ties on record go to total points. You're ${Math.round(out.my.cut_gap.sixth_pf-out.my.cut_gap.my_pf)} points behind seed ${cut}.</p><div class="scroll"><table><tr><th>Your score</th><th class="r">Playoff odds</th></tr>`+
+    bs.map(b=>`<tr><td>${b.lo}${b.hi?'–'+b.hi:'+'}</td><td class="r"><b>${pct(b.p_playoffs)}</b></td></tr>`).join('')+`</table></div>`;
+  const rt=(out.my.rooting||[]).filter(x=>x.swing>=.03);
+  if(rt.length)h+=`<h3>Who to root for (if you win)</h3>`+rt.map(x=>{
+    const good=x.if_home_wins>x.if_away_wins?x.home:x.away;
+    return `<div class="odds" style="grid-template-columns:1fr auto"><span>Wk ${x.week}: ${nm(T,x.home)} vs ${nm(T,x.away)}</span><span><b>${nm(T,good)}</b> wins <span class="muted">+${Math.round(x.swing*100)} pts</span></span></div>`}).join('');
+  h+=`<h3>Playoff odds, every team</h3>`+r.teams.map(t=>`<div class="odds ${t.id===me?'me':''}"><span class="t">${nm(T,t.id)}</span><span class="b"><i style="width:${t.p_playoffs*100}%"></i></span><span class="p">${pct(t.p_playoffs)}</span></div>`).join('');
+  h+=`<p class="note">Simulation of ${out.assumptions.sims.toLocaleString()} outcomes. A matchup at ≥99% counts as a win. Players never score below 0. Next week uses ESPN's projections (team scores ±${out.assumptions.team_sd_future_week} pts), so treat these as rough, not promises.</p></div>`;
+  return h;
+}
+
 async function show(i){
   current=i;
   document.querySelectorAll('.tab').forEach((t,k)=>t.setAttribute('aria-selected',k===i));movePill();
   const l=leagues[i],v=$('#view');
   v.innerHTML='<div class="skel"></div><div class="skel"></div>';
   const d=await load(l);if(current!==i)return;
-  const {meta,teams,ros,pn,league,md}=d;
+  const {meta,teams,ros,pn,league,md,out}=d;
   if(!meta){v.innerHTML='<div class="empty view">No data yet.<br>Run the <b>fetch</b> workflow in GitHub Actions.</div>';return}
   const me=(teams||[]).find(t=>t.id===meta.my_team_id);
   const sorted=[...(teams||[])].sort((a,b)=>(a.playoffSeed||99)-(b.playoffSeed||99));
@@ -148,8 +253,12 @@ async function show(i){
    <div class="stat"><b class="num">${Math.round(r.pointsFor)}</b><span>Points for</span></div></div>`}
   h+=`<div class="chips">${deadline(league?.trade?.deadlineDate)}${me&&clinch[me.clinch]?`<span class="chip ${clinch[me.clinch][1]}">${clinch[me.clinch][0]}</span>`:''}<span class="chip">Updated ${ago(meta.fetched_at_utc)}</span></div></div>`;
   if(issues.length)h+=`<div class="alert"><b>Data issue:</b> ${esc(issues.join('; '))}</div>`;
+  if(out){
+    const wmax=league?.finalScoringPeriod||17,sel=selWeek[l.slug]??out.current_week;
+    h+=`<div class="weeks" id="weeks">`+Array.from({length:wmax},(_,k)=>k+1).map(w=>`<button class="wk ${w===out.current_week?'now':''}" aria-pressed="${w===sel}" data-w="${w}">W${w}<small>${w>out.final_regular_week?'playoffs':w<out.current_week?'final':w===out.current_week?'live':''}</small></button>`).join('')+`</div><div id="wkview">${weekView(d,sel)}</div>`;
+    h+=raceView(d);
+  }
   if(md)h+=`<div class="card md">${marked.parse(stripMd(md))}</div>`.replace(/<table>/g,'<div class="scroll"><table>').replace(/<\/table>/g,'</table></div>');
-  // roster
   if(ros&&me){
     const P={};(pn||[]).forEach(p=>P[p.playerId]=p);
     const rows=[...(ros[me.id]||[])].sort((a,b)=>SLOTS.indexOf(a.lineupSlot)-SLOTS.indexOf(b.lineupSlot));
@@ -158,12 +267,18 @@ async function show(i){
       h+=`<tr><td class="slot">${esc(e.lineupSlot)}</td><td>${esc(e.name)} <span class="muted">${esc(e.pos||'')}</span> ${i?`<span class="badge ${i[1]}">${i[0]}</span>`:''}</td><td class="r">${pr&&!(i&&i[1]==='bad')?pr.toFixed(1):'–'}</td></tr>`});
     h+=`</table></div></div>`;
   }
-  // standings
   h+=`<div class="card"><h2>Standings</h2><div class="scroll"><table><tr><th>#</th><th>Team</th><th class="r">W-L</th><th class="r">PF</th></tr>`;
   sorted.forEach((t,k)=>{const r=t.record,c=clinch[t.clinch];
     h+=`<tr class="${t.id===meta.my_team_id?'me':''} ${k+1===cut?'cut':''}"><td>${t.playoffSeed??''}</td><td>${esc(t.name.trim())} ${c?`<span class="badge ${c[1]}">${c[0]}</span>`:''}</td><td class="r">${r.wins}-${r.losses}</td><td class="r">${Math.round(r.pointsFor)}</td></tr>`});
   h+=`</table></div><p class="muted" style="font-size:12px;margin:10px 0 0">Dashed line = playoff cutoff. Tiebreak: total points.</p></div></div>`;
   v.innerHTML=h;
+  const wk=$('#weeks');
+  if(wk){
+    wk.querySelector('[aria-pressed=true]')?.scrollIntoView({inline:'center',block:'nearest'});
+    wk.onclick=e=>{const b=e.target.closest('.wk');if(!b)return;const w=+b.dataset.w;selWeek[l.slug]=w;
+      wk.querySelectorAll('.wk').forEach(x=>x.setAttribute('aria-pressed',x===b));
+      const t=$('#wkview');t.innerHTML=weekView(d,w);t.firstElementChild.style.animation='in .2s var(--ease)'};
+  }
 }
 (async()=>{
   leagues=await J('leagues.json')||[];

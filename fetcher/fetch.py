@@ -197,8 +197,11 @@ def boxscores_section(week):
             s = g.get(side)
             if not s: continue
             ents = s.get("rosterForCurrentScoringPeriod", {}).get("entries", [])
-            row[side] = {"teamId": s.get("teamId"), "totalPoints": s.get("totalPoints"),
+            # ESPN leaves totalPoints at 0 until the week is final, so also keep a live sum of starters
+            live = sum((e.get("playerPoolEntry", {}).get("appliedStatTotal") or 0) for e in ents if SLOT.get(e.get("lineupSlotId")) not in ("BE", "IR"))
+            row[side] = {"teamId": s.get("teamId"), "totalPoints": s.get("totalPoints"), "liveTotal": round(live, 2),
                          "lineup": [{"name": e.get("playerPoolEntry", {}).get("player", {}).get("fullName"),
+                                     "playerId": e.get("playerId"), "proTeamId": e.get("playerPoolEntry", {}).get("player", {}).get("proTeamId"),
                                      "slot": SLOT.get(e.get("lineupSlotId")), "points": e.get("playerPoolEntry", {}).get("appliedStatTotal")}
                                     for e in ents]}
         out.append(row)
