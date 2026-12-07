@@ -1,0 +1,43 @@
+name: fetch
+# Cron is UTC. Now = EST (UTC-5). Each fetch runs ~30 min before its analysis time.
+#  Thu 2:30 PM ET = 19:30 UTC | Sat 7:30 PM ET = Sun 00:30 UTC | Sun 11:00 AM ET = 16:00 UTC
+# DST starts Mar 8 2027 (EDT, UTC-4): subtract one hour from each UTC hour then. GitHub cron may lag 5-30 min.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 19 * * 4"
+    - cron: "30 0 * * 0"
+    - cron: "0 16 * * 0"
+permissions:
+  contents: write
+concurrency: espn-data
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip, cache-dependency-path: fetcher/requirements.txt }
+      - run: pip install -r fetcher/requirements.txt
+      - name: Fetch (read-only, one pass, no retry loops)
+        env:
+          ESPN_S2: ${{ secrets.ESPN_S2 }}
+          SWID: ${{ secrets.SWID }}
+        run: python fetcher/fetch.py
+      - name: Snapshot history (keep 6 weeks) and mirror data for Pages
+        if: always()
+        run: |
+          STAMP=$(date -u +%F-%H%M)
+          for d in data/*/; do
+            [ -d "$d/latest" ] || continue
+            mkdir -p "$d/history/$STAMP" && cp -r "$d/latest/." "$d/history/$STAMP/"
+            find "$d/history" -mindepth 1 -maxdepth 1 -type d -mtime +42 -exec rm -rf {} +
+          done
+          mkdir -p docs/data && rm -rf docs/data/* && cp -r data/* docs/data/ 2>/dev/null || true
+          rm -rf docs/data/*/history; cp leagues.json docs/leagues.json
+      - name: Commit data
+        if: always()
+        run: |
+          git config user.name "fantasy-bot"; git config user.email "bot@users.noreply.github.com"
+          git add data docs DASHBOARD.md
+          git diff --cached --quiet || (git commit -m "data: scheduled fetch" && git pull --rebase -q && git push)
