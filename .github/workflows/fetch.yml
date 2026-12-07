@@ -1,6 +1,6 @@
 name: fetch
 # Cron is UTC. Now = EST (UTC-5). Each fetch runs ~30 min before its analysis time.
-#  Thu 2:30 PM ET = 19:30 UTC | Sat 7:30 PM ET = Sun 00:30 UTC | Sun 11:00 AM ET = 16:00 UTC
+#  Thu 2:30 PM ET = 19:30 UTC | Sat 7:30 PM ET = Sun 00:30 UTC | Sun 11:00 AM ET = 16:00 UTC | Mon 4:30 PM ET = 21:30 UTC
 # DST starts Mar 8 2027 (EDT, UTC-4): subtract one hour from each UTC hour then. GitHub cron may lag 5-30 min.
 on:
   workflow_dispatch:
@@ -11,6 +11,7 @@ on:
     - cron: "30 19 * * 4"
     - cron: "30 0 * * 0"
     - cron: "0 16 * * 0"
+    - cron: "30 21 * * 1"
 permissions:
   contents: write
 concurrency: espn-data
