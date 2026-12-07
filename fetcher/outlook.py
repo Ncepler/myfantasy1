@@ -66,105 +66,192 @@ def best_lineup(rows, slots):
     return total
 
 
-SLOT_ORDER = ["QB", "RB", "RB", "WR", "WR", "TE", "FLEX", "D/ST", "K"]
+
+def perf_stats(h, upto):
+    """From a player's history {week: [proj, act]}: recent form and how he does versus ESPN's projection."""
+    if not h:
+        return None
+    wk = sorted((int(k), v[0], v[1]) for k, v in h["w"].items() if int(k) <= upto and v[1] is not None)
+    # a game counts if he was projected to play, or (no projection on file) if he scored anything
+    games = [(w, pj, ac) for w, pj, ac in wk if (pj or 0) > 0 or (pj is None and ac != 0)]
+    if not games:
+        return {"games": 0}
+    acts = [ac for _, _, ac in games[-4:]]
+    out = {"games": len(games), "avg4": round(sum(acts) / len(acts), 1), "avg": round(sum(ac for _, _, ac in games) / len(games), 1)}
+    withp = [(pj, ac) for _, pj, ac in games if pj is not None][-6:]
+    if withp:
+        res = [ac - pj for pj, ac in withp]
+        out.update(resid6=round(sum(res) / len(res), 1), beat6=sum(1 for r in res if r > 0), n6=len(res))
+    return out
 
 
-def build_lineup(me, rosters, pnext, fa_next, slots, bye, deadline_ms, week):
-    """My lineup for `week`: readiness, optimized lineup, pickups, and whether a trade is worth trying."""
-    PN = {p["playerId"]: p for p in pnext}
-    rows = []
-    for e in rosters[str(me)]:
+def adjust(proj, ps):
+    """Trend-adjusted projection: ESPN's number nudged by 30% of the player's average miss over his last 6 games (capped at ±4)."""
+    if proj <= 0 or not ps or ps.get("n6", 0) < 3:
+        return proj
+    return max(0.0, proj + max(-4.0, min(4.0, 0.3 * ps["resid6"])))
+
+
+def team_rows(t, rosters, PN, bye, H, upto):
+    out = []
+    for e in rosters[str(t)]:
         p = PN.get(e["playerId"], {})
         pr = p.get("projected_week") or 0.0
         reason = None
         if e.get("proTeamId") in bye: reason = "bye week"
-        elif e["injuryStatus"] in ("OUT",): reason = "out"
-        elif e["injuryStatus"] in ("INJURY_RESERVE",): reason = "on IR"
+        elif e["injuryStatus"] == "OUT": reason = "out"
+        elif e["injuryStatus"] == "INJURY_RESERVE": reason = "on IR"
         elif pr <= 0: reason = "projected 0"
-        rows.append(dict(id=e["playerId"], name=e["name"], pos=pos_of(e), slot=e["lineupSlot"], inj=e["injuryStatus"],
-                         proj=round(pr, 1), ready=reason is None, reason=reason,
-                         value=max(pr, (p.get("season_points") or 0) / 13.0)))
-    starters = [r for r in rows if r["slot"] not in ("BE", "IR")]
-    total_slots = sum(slots.get(k, 0) for k in ("QB", "RB", "WR", "TE", "FLEX", "D/ST", "K"))
-    ready_n = sum(1 for r in starters if r["ready"])
-    # optimal lineup from ready players
+        ps = perf_stats(H.get(str(e["playerId"])), upto)
+        a = adjust(pr, ps) if reason is None else 0.0
+        out.append(dict(id=e["playerId"], name=e["name"], pos=pos_of(e), slot=e["lineupSlot"], inj=e["injuryStatus"], team=e.get("proTeamId"),
+                        proj=round(pr, 1), adj=round(a, 1), ready=reason is None, reason=reason,
+                        value=max(pr, (p.get("season_points") or 0) / 13.0), season=p.get("season_points") or 0))
+    return out
+
+
+def optimize(rows, slots):
+    """Best lineup by trend-adjusted projection. Returns (slot list, used ids, total)."""
     pool = [r for r in rows if r["ready"] and r["slot"] != "IR"]
     opt, used = [], set()
     for pos in ("QB", "RB", "WR", "TE", "D/ST", "K"):
-        c = sorted([r for r in pool if r["pos"] == pos], key=lambda r: -r["proj"])
+        c = sorted([r for r in pool if r["pos"] == pos], key=lambda r: -r["adj"])
         for k in range(slots.get(pos, 0)):
             if k < len(c): opt.append(dict(c[k], slot=pos)); used.add(c[k]["id"])
-            else: opt.append(dict(slot=pos, name=None, pos=pos, proj=0.0, id=None))
-    fl = sorted([r for r in pool if r["pos"] in ("RB", "WR", "TE") and r["id"] not in used], key=lambda r: -r["proj"])
+            else: opt.append(dict(slot=pos, name=None, pos=pos, proj=0.0, adj=0.0, id=None))
+    fl = sorted([r for r in pool if r["pos"] in ("RB", "WR", "TE") and r["id"] not in used], key=lambda r: -r["adj"])
     for k in range(slots.get("FLEX", 0)):
         if k < len(fl): opt.append(dict(fl[k], slot="FLEX")); used.add(fl[k]["id"])
-        else: opt.append(dict(slot="FLEX", name=None, pos="FLEX", proj=0.0, id=None))
+        else: opt.append(dict(slot="FLEX", name=None, pos="FLEX", proj=0.0, adj=0.0, id=None))
+    return opt, used, sum(o["adj"] for o in opt)
+
+
+def build_lineup(me, opp, rosters, PN, fa_next, slots, bye, deadline_ms, week, H, upto, T, race_p):
+    rows = team_rows(me, rosters, PN, bye, H, upto)
+    starters = [r for r in rows if r["slot"] not in ("BE", "IR")]
+    total_slots = sum(slots.get(k, 0) for k in ("QB", "RB", "WR", "TE", "FLEX", "D/ST", "K"))
+    capacity = total_slots + slots.get("BE", 0) + slots.get("IR", 0)
+    ready_n = sum(1 for r in starters if r["ready"])
+    opt, used, opt_total = optimize(rows, slots)
     cur_ids = {r["id"] for r in starters}
     for o in opt:
         o["change"] = "new" if o["id"] is not None and o["id"] not in cur_ids else ""
-    cur_total = sum(r["proj"] for r in starters if r["ready"])
-    opt_total = sum(o["proj"] for o in opt)
+    cur_total = sum(r["adj"] for r in starters if r["ready"])
     ins = [o for o in opt if o["change"] == "new"]
     outs = [r for r in starters if r["id"] not in used]
     swaps = []
-    for o in sorted(ins, key=lambda o: -o["proj"]):
+    for o in sorted(ins, key=lambda o: -o["adj"]):
         same = [r for r in outs if r["pos"] == o["pos"]] or outs
         out = same[0] if same else None
         if out: outs.remove(out)
-        swaps.append({"in": o["name"], "in_proj": o["proj"], "out": out["name"] if out else None, "out_proj": out["proj"] if out else 0,
+        swaps.append({"in": o["name"], "in_proj": o["adj"], "out": out["name"] if out else None, "out_proj": out["adj"] if out else 0,
                       "out_reason": out["reason"] if out else None, "slot": o["slot"]})
     holes = [o["slot"] for o in opt if o["id"] is None]
-    # free-agent pickups
-    # drop candidates: lowest long-term value (not just this week's projection, so a bye-week star is protected)
-    bench = sorted([r for r in rows if r["slot"] == "BE" and r["id"] not in used], key=lambda r: r["value"])
-    capacity = total_slots + slots.get("BE", 0) + slots.get("IR", 0)
-    fas = [f for f in fa_next if (f["projected_week"] or 0) > 0 and f["injuryStatus"] not in ("OUT", "INJURY_RESERVE", "SUSPENSION")]
-    picks, taken, drops = [], set(), []
-    for o in sorted(opt, key=lambda o: o["proj"]):
-        elig = ("RB", "WR", "TE") if o["slot"] == "FLEX" else (o["slot"],)
-        c = [f for f in fas if f["pos"] in elig and f["playerId"] not in taken]
-        if not c: continue
-        f = max(c, key=lambda f: f["projected_week"])
-        gain = f["projected_week"] - o["proj"]
-        if o["id"] is None or gain >= (3.5 if o["slot"] in ("QB", "K", "D/ST") else 1.9):
-            d = None
-            if len(rows) + len(picks) >= capacity:
-                d = next((b for b in bench if b["id"] not in drops), None)
-                if d: drops.append(d["id"])
-            picks.append({"slot": o["slot"], "add": f["name"], "add_pos": f["pos"], "add_proj": round(f["projected_week"], 1), "add_team": f.get("proTeamId"),
-                          "replaces": o["name"], "gain": round(gain, 1), "kind": "free agent" if f["status"] == "FREEAGENT" else "waiver claim",
-                          "drop": d["name"] if d else None, "fills_hole": o["id"] is None})
-            taken.add(f["playerId"])
-    picks.sort(key=lambda p: -p["gain"])
-    unfixed = [h for h in holes if not any(p["slot"] == h and p["fills_hole"] for p in picks)]
+
+    # matchup check: both teams start their best players
+    opp_total = None; p_win = None
+    if opp is not None:
+        _, _, opp_total = optimize(team_rows(opp, rosters, PN, bye, H, upto), slots)
+        p_win = phi((opt_total - opp_total) / (TEAM_SD * math.sqrt(2)))
+    TARGET = 0.60
+    margin = 0.2533 * TEAM_SD * math.sqrt(2)  # points ahead needed for a 60% chance
+    short = opp_total is not None and p_win < TARGET
+    short_by = round(opp_total - opt_total + margin, 1) if short else 0.0
+
+    # pickups: real lineup gain from adding each free agent (greedy, up to 3)
+    fa_rows = []
+    for f in fa_next:
+        pr = f.get("projected_week") or 0
+        if pr <= 0 or f.get("injuryStatus") in ("OUT", "INJURY_RESERVE", "SUSPENSION") or f.get("proTeamId") in bye:
+            continue
+        ps = perf_stats(H.get(str(f["playerId"])), upto)
+        fa_rows.append(dict(id=f["playerId"], name=f["name"], pos=f["pos"], slot="BE", inj=f.get("injuryStatus"), team=f.get("proTeamId"),
+                            proj=round(pr, 1), adj=round(adjust(pr, ps), 1), ready=True, reason=None, value=pr, season=f.get("season_points") or 0,
+                            kind="free agent" if f.get("status") == "FREEAGENT" else "waiver claim"))
+    fa_rows = sorted(fa_rows, key=lambda r: -r["adj"])[:60]
+    picks, cur_rows, base = [], list(rows), opt_total
+    for _ in range(3):
+        best = None
+        for f in fa_rows:
+            if any(p_["id"] == f["id"] for p_ in picks): continue
+            _, u2, t2 = optimize(cur_rows + [f], slots)
+            if f["id"] not in u2: continue
+            g = t2 - base
+            if best is None or g > best[1]: best = (f, g, t2)
+        if not best: break
+        f, g, t2 = best
+        hole = any(o["id"] is None and (o["slot"] == f["pos"] or (o["slot"] == "FLEX" and f["pos"] in ("RB", "WR", "TE"))) for o in optimize(cur_rows, slots)[0])
+        need = 0.0 if hole else (1.0 if short else (3.5 if f["pos"] in ("QB", "K", "D/ST") else 1.9))
+        if g <= need: break
+        _, u_now, _ = optimize(cur_rows + [f], slots)
+        bench = sorted([r for r in cur_rows if r["slot"] == "BE" and r["id"] not in u_now], key=lambda r: r["value"])
+        d = bench[0] if (len(cur_rows) >= capacity and bench) else None
+        picks.append({"slot": f["pos"], "add": f["name"], "add_pos": f["pos"], "add_team": f["team"], "add_proj": f["adj"],
+                      "replaces": None, "gain": round(g, 1), "kind": f["kind"], "drop": d["name"] if d else None, "fills_hole": hole, "id": f["id"]})
+        cur_rows = [r for r in cur_rows if not d or r["id"] != d["id"]] + [f]
+        base = t2
+    pick_gain = round(sum(p_["gain"] for p_ in picks), 1)
+
+    # trade ideas (only while the deadline is open): 1-for-1, my bench player for one of theirs
     deadline_open = bool(deadline_ms) and deadline_ms > time.time() * 1000
+    trades = []
+    if deadline_open:
+        give_pool = [r for r in rows if r["slot"] != "IR" and r["id"] not in used and r["season"] > 0]
+        for t in T:
+            if t == me: continue
+            their = team_rows(t, rosters, PN, bye, H, upto)
+            _, _, their_base = optimize(their, slots)
+            for g in their:
+                if not g["ready"] or g["adj"] <= 0: continue
+                for b in give_pool:
+                    mine2 = [r for r in rows if r["id"] != b["id"]] + [dict(g, slot="BE")]
+                    _, _, m2 = optimize(mine2, slots)
+                    my_gain = m2 - opt_total
+                    if my_gain < 3: continue
+                    their2 = [r for r in their if r["id"] != g["id"]] + [dict(b, slot="BE")]
+                    _, _, t2 = optimize(their2, slots)
+                    their_gain = t2 - their_base
+                    fair = (b["season"] + 1) / (g["season"] + 1)
+                    if their_gain < -3 or fair < 0.7: continue
+                    score = my_gain + 0.5 * their_gain + 3 * min(fair, 1.3)
+                    trades.append({"team": t, "give": b["name"], "give_pos": b["pos"], "give_team": b["team"], "get": g["name"], "get_pos": g["pos"],
+                                   "get_team": g["team"], "my_gain": round(my_gain, 1), "their_gain": round(their_gain, 1),
+                                   "fair": round(fair, 2), "rival": 0.05 < race_p.get(t, 0) < 0.95, "score": score})
+        trades.sort(key=lambda x: -x["score"])
+        seen, top = set(), []
+        for x in trades:
+            if x["team"] in seen or x["get"] in {y["get"] for y in top}: continue
+            seen.add(x["team"]); top.append(x)
+            if len(top) == 3: break
+        trades = top
+
     not_ready = [r for r in starters if not r["ready"]]
-    if unfixed or len(not_ready) - len(swaps) >= 2:
-        trade = {"recommended": deadline_open, "deadline_open": deadline_open,
-                 "reason": ("No usable free agent for " + ", ".join(unfixed) if unfixed else "Several starters can't play") + ("; try a trade." if deadline_open else "; trade deadline has passed.")}
-    else:
-        trade = {"recommended": False, "deadline_open": deadline_open, "reason": "Free agents and your bench cover it." if picks or swaps else "No trade needed."}
+    unfixed = [h for h in holes if not any(p_["fills_hole"] and (p_["slot"] == h or h == "FLEX") for p_ in picks)]
+    fix = None
+    if short:
+        fix = "pickup" if pick_gain >= short_by else ("trade" if trades else ("pickup" if picks else None))
+    trade = {"recommended": bool(trades) and (short and pick_gain < short_by or bool(unfixed)), "deadline_open": deadline_open,
+             "reason": ("No usable free agent for " + ", ".join(unfixed)) if unfixed else ("Pickups don't close the gap" if short and pick_gain < short_by else "Not needed for this week")}
     swap_gain = round(opt_total - cur_total, 1)
-    if not_ready or holes:
-        status = "red"
-    elif swap_gain >= 0.5:
-        status = "yellow"
-    else:
-        status = "green"
-    if status == "green":
-        head, action = "Lineup is optimized", "lineup"
-    elif holes and picks and any(p["fills_hole"] for p in picks):
+    status = "red" if (not_ready or holes or short) else ("yellow" if swap_gain >= 0.5 else "green")
+    if holes and any(p_["fills_hole"] for p_ in picks):
         head, action = f"Needs a pickup: {', '.join(holes)}", "pickups"
-    elif unfixed and trade["recommended"]:
-        head, action = "Try a trade to fill " + ", ".join(unfixed), "trade"
-    elif status == "red":
+    elif not_ready:
         head, action = f"{len(not_ready)} starter{'s' if len(not_ready) != 1 else ''} can't play: fix lineup", "lineup"
-    else:
+    elif swap_gain >= 0.5:
         head, action = f"Lineup not optimized (+{swap_gain} pts)", "lineup"
+    elif short:
+        head, action = f"Best lineup still ~{short_by} pts short", "fix"
+    else:
+        head, action = "Lineup is optimized", "lineup"
     return {"week": week, "slots": total_slots, "ready": ready_n, "status": status, "headline": head, "action": action,
             "not_ready": [{"name": r["name"], "slot": r["slot"], "reason": r["reason"]} for r in not_ready],
-            "current": [{k: v for k, v in r.items() if k != "value"} for r in starters], "optimal": [{k: v for k, v in o.items() if k != "value"} for o in opt], "current_total": round(cur_total, 1), "optimal_total": round(opt_total, 1),
-            "swaps": swaps, "holes": holes, "pickups": picks, "trade": trade}
+            "optimal": [{k: v for k, v in o.items() if k not in ("value", "season")} for o in opt],
+            "current_total": round(cur_total, 1), "optimal_total": round(opt_total, 1),
+            "swaps": swaps, "holes": holes, "pickups": picks, "pickup_gain": pick_gain, "trade": trade, "trades": trades,
+            "matchup": {"opp": opp, "my_best": round(opt_total, 1), "opp_best": round(opt_total if opp_total is None else opp_total, 1),
+                        "p_win": round(p_win, 3) if p_win is not None else None, "target": TARGET, "short": short, "short_by": short_by, "fix": fix},
+            "method": "Trend-adjusted projection = ESPN projection + 30% of the player's average miss over his last 6 games (max ±4)."}
 
 
 def run(slug):
@@ -222,21 +309,8 @@ def run(slug):
         w13[(h["teamId"], a["teamId"])] = dict(h=h, a=a, sh=sh, sa=sa, p=p, status=status)
 
     # ---- next-week projections (optimal lineup from ESPN projections)
-    def proj_rows(t):
-        out = []
-        for e in rosters[str(t)]:
-            p = PN.get(e["playerId"], {})
-            pr = p.get("projected_week") or 0.0
-            if e.get("proTeamId") in gN["bye"]:
-                pr = 0.0
-            out.append(dict(id=e["playerId"], pos=pos_of(e), slot=e["lineupSlot"], inj=e["injuryStatus"], proj=pr))
-        return out
-    mu = {t: best_lineup(proj_rows(t), slots) for t in T}
-
-    try:
-        my_lineup = build_lineup(me, rosters, pnext, J("free_agents_next"), slots, gN["bye"], (league.get("trade") or {}).get("deadlineDate"), NXT) if me is not None else None
-    except Exception as ex:
-        import traceback; traceback.print_exc(); my_lineup = None
+    H = J("player_history") if (d / "player_history.json").exists() else {}
+    mu = {t: optimize(team_rows(t, rosters, PN, gN["bye"], H, W - 1), slots)[2] for t in T}
 
     # ---- schedule by week
     weeks = {}
@@ -272,6 +346,23 @@ def run(slug):
         race["teams"].append({"id": t, "name": T[t]["name"].strip(), "p_playoffs": round(sum(1 for s in sims if s[2][t] <= CUT) / N, 3),
                               "exp_wins": round(sum(s[0][t] for s in sims) / N, 2)})
     race["teams"].sort(key=lambda r: -r["p_playoffs"])
+
+    try:
+        opp = next((g["away"]["teamId"] if g["home"]["teamId"] == me else g["home"]["teamId"] for g in weeks.get(NXT, []) if me in (g["home"]["teamId"], g["away"]["teamId"])), None) if me is not None else None
+        rp = {r["id"]: r["p_playoffs"] for r in race["teams"]}
+        my_lineup = build_lineup(me, opp, rosters, PN, J("free_agents_next"), slots, gN["bye"], (league.get("trade") or {}).get("deadlineDate"), NXT, H, W - 1, T, rp) if me is not None else None
+    except Exception as ex:
+        import traceback; traceback.print_exc(); my_lineup = None
+
+    # player performance for the Players tab (my roster + free agents in the history file)
+    perf = {}
+    FAP = {f["playerId"]: f.get("projected_week") or 0 for f in J("free_agents_next")}
+    for pid, h in H.items():
+        ps = perf_stats(h, W)
+        perf[pid] = {"name": h["name"], "pos": h["pos"], "team": h["team"], "w": h["w"], "stats": ps,
+                     "proj_next": round((PN.get(int(pid), {}) or {}).get("projected_week") or FAP.get(int(pid), 0), 1)}
+    (d / "performance.json").write_text(json.dumps(perf))
+
     my = {}
     if me is not None and g14:
         mk = lambda s: s[2][me] <= CUT

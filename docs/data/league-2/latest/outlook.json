@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-07T18:06:33.770883Z",
+ "generated_utc": "2026-12-07T18:10:25.345734Z",
  "current_week": 13,
  "next_week": 14,
  "final_regular_week": 14,
@@ -602,8 +602,8 @@
     "as": 0.0,
     "winner": "UNDECIDED",
     "proj": true,
-    "mu_home": 117.5,
-    "mu_away": 127.3,
+    "mu_home": 117.6,
+    "mu_away": 127.4,
     "p_home": 0.376
    },
    {
@@ -614,8 +614,8 @@
     "winner": "UNDECIDED",
     "proj": true,
     "mu_home": 105.7,
-    "mu_away": 130.5,
-    "p_home": 0.213
+    "mu_away": 130.6,
+    "p_home": 0.212
    },
    {
     "home": 1,
@@ -624,9 +624,9 @@
     "as": 0.0,
     "winner": "UNDECIDED",
     "proj": true,
-    "mu_home": 105.9,
-    "mu_away": 127.0,
-    "p_home": 0.248
+    "mu_home": 106.0,
+    "mu_away": 126.9,
+    "p_home": 0.251
    },
    {
     "home": 5,
@@ -635,9 +635,9 @@
     "as": 0.0,
     "winner": "UNDECIDED",
     "proj": true,
-    "mu_home": 101.4,
+    "mu_home": 101.5,
     "mu_away": 111.3,
-    "p_home": 0.375
+    "p_home": 0.376
    },
    {
     "home": 3,
@@ -646,9 +646,9 @@
     "as": 0.0,
     "winner": "UNDECIDED",
     "proj": true,
-    "mu_home": 108.6,
-    "mu_away": 113.4,
-    "p_home": 0.439
+    "mu_home": 108.7,
+    "mu_away": 113.6,
+    "p_home": 0.437
    }
   ]
  },
@@ -675,31 +675,31 @@
    {
     "id": 8,
     "name": "Baby Back Gibbs",
-    "p_playoffs": 0.863,
+    "p_playoffs": 0.864,
     "exp_wins": 6.79
    },
    {
     "id": 3,
     "name": "I Chase Brown Kids",
-    "p_playoffs": 0.816,
-    "exp_wins": 7.11
+    "p_playoffs": 0.815,
+    "exp_wins": 7.1
    },
    {
     "id": 4,
     "name": "Jaron",
-    "p_playoffs": 0.768,
+    "p_playoffs": 0.766,
     "exp_wins": 6.75
    },
    {
     "id": 5,
     "name": "Frick Colston Loveland",
-    "p_playoffs": 0.304,
+    "p_playoffs": 0.305,
     "exp_wins": 6.71
    },
    {
     "id": 2,
     "name": "Jake's Scary Team",
-    "p_playoffs": 0.259,
+    "p_playoffs": 0.26,
     "exp_wins": 6.56
    },
    {
@@ -728,7 +728,7 @@
    {
     "w13_win": true,
     "w14_win": false,
-    "share": 0.434,
+    "share": 0.435,
     "p_playoffs": 1.0
    },
    {
@@ -766,25 +766,25 @@
     "lo": 0,
     "hi": 100,
     "p_playoffs": 1.0,
-    "n": 249
+    "n": 243
    },
    {
     "lo": 100,
     "hi": 115,
     "p_playoffs": 1.0,
-    "n": 811
+    "n": 807
    },
    {
     "lo": 115,
     "hi": 130,
     "p_playoffs": 1.0,
-    "n": 1383
+    "n": 1380
    },
    {
     "lo": 130,
     "hi": null,
     "p_playoffs": 1.0,
-    "n": 1760
+    "n": 1753
    }
   ],
   "rooting": [
@@ -858,98 +858,6 @@
     "reason": "out"
    }
   ],
-  "current": [
-   {
-    "id": 4430807,
-    "name": "Bijan Robinson",
-    "pos": "RB",
-    "slot": "RB",
-    "inj": "ACTIVE",
-    "proj": 18.9,
-    "ready": true,
-    "reason": null
-   },
-   {
-    "id": 4361307,
-    "name": "Trey McBride",
-    "pos": "TE",
-    "slot": "TE",
-    "inj": "ACTIVE",
-    "proj": 0.0,
-    "ready": false,
-    "reason": "bye week"
-   },
-   {
-    "id": 4239993,
-    "name": "Tee Higgins",
-    "pos": "WR",
-    "slot": "WR",
-    "inj": "OUT",
-    "proj": 13.4,
-    "ready": false,
-    "reason": "out"
-   },
-   {
-    "id": 4360310,
-    "name": "Trevor Lawrence",
-    "pos": "QB",
-    "slot": "QB",
-    "inj": "ACTIVE",
-    "proj": 15.7,
-    "ready": true,
-    "reason": null
-   },
-   {
-    "id": 3916148,
-    "name": "Tony Pollard",
-    "pos": "RB",
-    "slot": "RB",
-    "inj": "ACTIVE",
-    "proj": 17.4,
-    "ready": true,
-    "reason": null
-   },
-   {
-    "id": 2976212,
-    "name": "Stefon Diggs",
-    "pos": "WR",
-    "slot": "FLEX",
-    "inj": "ACTIVE",
-    "proj": 10.6,
-    "ready": true,
-    "reason": null
-   },
-   {
-    "id": 4701936,
-    "name": "Matthew Golden",
-    "pos": "WR",
-    "slot": "WR",
-    "inj": "ACTIVE",
-    "proj": 15.7,
-    "ready": true,
-    "reason": null
-   },
-   {
-    "id": 4689936,
-    "name": "Jake Bates",
-    "pos": "K",
-    "slot": "K",
-    "inj": "ACTIVE",
-    "proj": 11.3,
-    "ready": true,
-    "reason": null
-   },
-   {
-    "id": -16002,
-    "name": "Bills D/ST",
-    "pos": "D/ST",
-    "slot": "D/ST",
-    "inj": null,
-    "proj": 6.4,
-    "ready": true,
-    "reason": null
-   }
-  ],
   "optimal": [
    {
     "id": 4360310,
@@ -957,7 +865,9 @@
     "pos": "QB",
     "slot": "QB",
     "inj": "ACTIVE",
+    "team": 30,
     "proj": 15.7,
+    "adj": 15.7,
     "ready": true,
     "reason": null,
     "change": ""
@@ -968,7 +878,9 @@
     "pos": "RB",
     "slot": "RB",
     "inj": "ACTIVE",
+    "team": 1,
     "proj": 18.9,
+    "adj": 18.9,
     "ready": true,
     "reason": null,
     "change": ""
@@ -979,7 +891,9 @@
     "pos": "RB",
     "slot": "RB",
     "inj": "ACTIVE",
+    "team": 10,
     "proj": 17.4,
+    "adj": 17.4,
     "ready": true,
     "reason": null,
     "change": ""
@@ -990,7 +904,9 @@
     "pos": "WR",
     "slot": "WR",
     "inj": "ACTIVE",
+    "team": 9,
     "proj": 15.7,
+    "adj": 15.7,
     "ready": true,
     "reason": null,
     "change": ""
@@ -1001,7 +917,9 @@
     "pos": "WR",
     "slot": "WR",
     "inj": "ACTIVE",
+    "team": 28,
     "proj": 10.6,
+    "adj": 10.6,
     "ready": true,
     "reason": null,
     "change": ""
@@ -1011,6 +929,7 @@
     "name": null,
     "pos": "TE",
     "proj": 0.0,
+    "adj": 0.0,
     "id": null,
     "change": ""
    },
@@ -1020,7 +939,9 @@
     "pos": "D/ST",
     "slot": "D/ST",
     "inj": null,
+    "team": 2,
     "proj": 6.4,
+    "adj": 6.4,
     "ready": true,
     "reason": null,
     "change": ""
@@ -1031,7 +952,9 @@
     "pos": "K",
     "slot": "K",
     "inj": "ACTIVE",
+    "team": 8,
     "proj": 11.3,
+    "adj": 11.3,
     "ready": true,
     "reason": null,
     "change": ""
@@ -1042,7 +965,9 @@
     "pos": "WR",
     "slot": "FLEX",
     "inj": "ACTIVE",
+    "team": 23,
     "proj": 9.7,
+    "adj": 9.7,
     "ready": true,
     "reason": null,
     "change": "new"
@@ -1055,7 +980,7 @@
     "in": "DK Metcalf",
     "in_proj": 9.7,
     "out": "Tee Higgins",
-    "out_proj": 13.4,
+    "out_proj": 0.0,
     "out_reason": "out",
     "slot": "FLEX"
    }
@@ -1068,32 +993,60 @@
     "slot": "TE",
     "add": "Colby Parkinson",
     "add_pos": "TE",
-    "add_proj": 7.9,
     "add_team": 14,
+    "add_proj": 7.9,
     "replaces": null,
     "gain": 7.9,
     "kind": "free agent",
     "drop": null,
-    "fills_hole": true
+    "fills_hole": true,
+    "id": 4242557
    },
    {
-    "slot": "FLEX",
-    "add": "KC Concepcion",
-    "add_pos": "WR",
-    "add_proj": 11.7,
-    "add_team": 5,
-    "replaces": "DK Metcalf",
-    "gain": 2.0,
+    "slot": "QB",
+    "add": "Fernando Mendoza",
+    "add_pos": "QB",
+    "add_team": 13,
+    "add_proj": 18.5,
+    "replaces": null,
+    "gain": 2.8,
     "kind": "free agent",
     "drop": "Tyjae Spears",
-    "fills_hole": false
+    "fills_hole": false,
+    "id": 4837248
+   },
+   {
+    "slot": "WR",
+    "add": "KC Concepcion",
+    "add_pos": "WR",
+    "add_team": 5,
+    "add_proj": 11.7,
+    "replaces": null,
+    "gain": 2.0,
+    "kind": "free agent",
+    "drop": "Rachaad White",
+    "fills_hole": false,
+    "id": 4870653
    }
   ],
+  "pickup_gain": 12.7,
   "trade": {
    "recommended": false,
    "deadline_open": false,
-   "reason": "Free agents and your bench cover it."
-  }
+   "reason": "Pickups don't close the gap"
+  },
+  "trades": [],
+  "matchup": {
+   "opp": 8,
+   "my_best": 105.7,
+   "opp_best": 130.6,
+   "p_win": 0.212,
+   "target": 0.6,
+   "short": true,
+   "short_by": 32.8,
+   "fix": "pickup"
+  },
+  "method": "Trend-adjusted projection = ESPN projection + 30% of the player's average miss over his last 6 games (max \u00b14)."
  },
  "assumptions": {
   "remaining_player_sd": {

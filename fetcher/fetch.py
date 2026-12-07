@@ -277,11 +277,46 @@ def history_section(week, ids):
             out[str(entry.get("id") or pl.get("id"))] = {"name": pl.get("fullName"), "pos": POS.get(pl.get("defaultPositionId")),
                                                        "team": pl.get("proTeamId"), "w": w}
         time.sleep(1)
-    if not out:
-        return out
-    if not any(v["w"] for v in out.values()):
+    # ESPN's player card has no past-week projections; those live in each week's box scores.
+    proj = weekly_projections(week)
+    for pid, h in out.items():
+        for wk, pts in proj.items():
+            if pid in pts:
+                h["w"].setdefault(wk, [None, None])[0] = pts[pid]
+    if out and not any(v["w"] for v in out.values()):
         PROBLEMS.append("player_history: no weekly stats in response")
     return out
+
+
+def weekly_projections(week):
+    """{week: {playerId: ESPN projection}} for every rostered player, read from each week's box scores.
+    Completed weeks never change, so they are cached in data/<slug>/proj_cache.json and fetched once."""
+    cache_f = OUT.parent / "proj_cache.json"
+    cache = json.loads(cache_f.read_text()) if cache_f.exists() else {}
+    for wk in range(1, week + 1):
+        if str(wk) in cache and wk < week:
+            continue
+        try:
+            d = get({"view": ["mMatchupScore", "mBoxscore"], "scoringPeriodId": wk})
+        except AuthError:
+            raise
+        except Exception as e:
+            PROBLEMS.append(f"proj week {wk}: {type(e).__name__}")
+            continue
+        pts = {}
+        for g in (d.get("schedule") or []):
+            if g.get("matchupPeriodId") != wk: continue
+            for side in ("home", "away"):
+                for e in ((g.get(side) or {}).get("rosterForCurrentScoringPeriod") or {}).get("entries", []):
+                    pl = e.get("playerPoolEntry", {}).get("player", {})
+                    for st in pl.get("stats", []):
+                        if st.get("statSourceId") == 1 and st.get("scoringPeriodId") == wk:
+                            pts[str(e.get("playerId"))] = round(st.get("appliedTotal") or 0, 2)
+        if pts:
+            cache[str(wk)] = pts
+        time.sleep(1)
+    cache_f.write_text(json.dumps(cache))
+    return cache
 
 
 def transactions_section(week):

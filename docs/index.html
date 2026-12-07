@@ -9,12 +9,12 @@
 <style>
 :root{
   --bg:#f5f6f8;--card:#fff;--ink:#12151c;--mute:#6b7280;--line:#e6e8ec;--soft:#eef0f4;
-  --accent:#3b6df6;--good:#16a34a;--warn:#d97706;--bad:#dc2626;
+  --accent:#3b6df6;--s1:#257de0;--s2:#ec4647;--mid:#efefef;--good:#16a34a;--warn:#d97706;--bad:#dc2626;
   --ease:cubic-bezier(.23,1,.32,1);
 }
 @media (prefers-color-scheme:dark){:root{
   --bg:#0b0d12;--card:#14171f;--ink:#eceef3;--mute:#8b93a3;--line:#242834;--soft:#1b1f2a;
-  --accent:#6b93ff;--good:#34d27b;--warn:#f5a524;--bad:#ff6b6b;}}
+  --accent:#6b93ff;--s1:#338ced;--s2:#eb6263;--mid:#383838;--good:#34d27b;--warn:#f5a524;--bad:#ff6b6b;}}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;overscroll-behavior:none}
 body{background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
@@ -183,6 +183,30 @@ tr.hole td{color:var(--bad);font-weight:650}
 @keyframes fade{from{opacity:0}}@keyframes up{from{transform:translateY(100%)}}
 @media (hover:hover) and (pointer:fine){.tab:hover{color:var(--ink)}.md a:hover{text-decoration:underline}}
 @media (prefers-reduced-motion:reduce){.sheet,.sheet-bg{animation:none}.view,.pill,.tab{animation:none;transition:none}.skel{animation:none}}
+
+.pl-grp{margin:18px 0 6px;display:flex;justify-content:space-between;align-items:baseline}
+.pl{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:8px 0}
+.pl-h{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.pl-n{font-weight:650}
+.pl-k{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0 6px}
+.pl-k div{background:var(--soft);border-radius:10px;padding:6px 8px;font-size:12px;color:var(--mute)}
+.pl-k b{display:block;font-size:16px;color:var(--ink);font-variant-numeric:tabular-nums}
+.ch{width:100%;height:auto;display:block;touch-action:manipulation}
+.ch text{font-size:10px;fill:var(--mute);font-variant-numeric:tabular-nums}
+.ch .hit{fill:transparent;cursor:pointer}
+.ch .sel{fill:var(--soft)}
+.ch-cap{font-size:12px;color:var(--mute);min-height:18px;margin-top:2px;font-variant-numeric:tabular-nums}
+.lg{display:flex;gap:14px;font-size:12px;color:var(--mute);margin:2px 0 4px;flex-wrap:wrap}
+.lg i{display:inline-block;vertical-align:middle;margin-right:5px}
+.tg{display:flex;gap:6px;margin:12px 0 4px;flex-wrap:wrap}
+.tg button{border:1px solid var(--line);background:var(--card);color:var(--mute);border-radius:999px;padding:6px 12px;min-height:36px;font:inherit;font-size:14px;cursor:pointer}
+.tg button[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.vs{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;text-align:center;margin:6px 0 10px}
+.vs b{display:block;font-size:24px;font-variant-numeric:tabular-nums}
+.vs span{font-size:12px;color:var(--mute)}
+.tr{border-top:1px solid var(--line);padding:10px 0}
+.tr .gv{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center}
+.tr .gv div:last-child{text-align:right}
 </style>
 </head>
 <body>
@@ -235,8 +259,8 @@ const clinch={PLAYOFFS:['Playoffs ✓','good'],TOP_SEED_BYE:['#1 seed + bye','go
 async function load(l){
   if(cache[l.slug])return cache[l.slug];
   const b=`data/${l.slug}/latest/`;
-  const [meta,teams,ros,pn,league,md,out]=await Promise.all([J(b+'meta.json'),J(b+'teams.json'),J(b+'rosters.json'),J(b+'players_next.json'),J(b+'league.json'),TX(`dashboards/${l.slug}.md`),J(b+'outlook.json')]);
-  return cache[l.slug]={meta,teams,ros,pn,league,md,out};
+  const [meta,teams,ros,pn,league,md,out,perf]=await Promise.all([J(b+'meta.json'),J(b+'teams.json'),J(b+'rosters.json'),J(b+'players_next.json'),J(b+'league.json'),TX(`dashboards/${l.slug}.md`),J(b+'outlook.json'),J(b+'performance.json')]);
+  return cache[l.slug]={meta,teams,ros,pn,league,md,out,perf};
 }
 
 /* ---------- helpers ---------- */
@@ -290,6 +314,7 @@ function lineupView(d){
   let h=`<div class="card"><div class="ready" style="margin:0 0 4px"><span class="dot ${L.status}"></span>${esc(L.headline)}</div>
    <div class="muted" style="font-size:13px">Week ${L.week} · ${L.ready}/${L.slots} ready · proj ${L.optimal_total}${L.optimal_total!==L.current_total?` (now ${L.current_total})`:''}</div></div>`;
   const nr=L.not_ready||[];
+  h+=checkView(d);
   if(L.swaps.length||L.pickups.length){
     h+=`<div class="sec">Do this</div><div class="card" id="lineup-pickups">`;
     L.swaps.forEach(w=>{const r=w.out_reason&&REASON[w.out_reason];h+=`<div class="act"><span class="ico g">↑</span><div><b>Start ${esc(w.in)}</b><div class="muted">bench ${esc(w.out||'–')}${r?` <span class="badge ${r[1]}">${r[0]}</span>`:''}</div></div><span class="gain">${plus(w.in_proj-(w.out_reason?0:w.out_proj))}</span></div>`});
@@ -297,13 +322,95 @@ function lineupView(d){
     h+=`</div>`;
   }
   h+=`<div class="sec">Best lineup</div><div class="card"><table>`+L.optimal.map(o=>{const e=B[o.id]||{};
-    return o.name?`<tr><td class="slot">${esc(o.slot)}</td><td>${esc(o.name)} ${tag(o.pos,e.proTeamId)} ${o.change?'<span class="badge good">IN</span>':''}</td><td class="r">${o.proj.toFixed(1)}</td></tr>`
-     :`<tr class="hole"><td class="slot">${esc(o.slot)}</td><td>Empty — need a pickup</td><td class="r">0</td></tr>`}).join('')+`</table>`;
+    return o.name?`<tr><td class="slot">${esc(o.slot)}</td><td>${esc(o.name)} ${tag(o.pos,e.proTeamId)} ${o.change?'<span class="badge good">IN</span>':''}</td><td class="r">${(o.adj??o.proj).toFixed(1)}</td></tr>`
+     :`<tr class="hole"><td class="slot">${esc(o.slot)}</td><td>Empty — need a pickup</td><td class="r">0</td></tr>`}).join('')+`</table><p class="note">Points = ESPN projection, nudged by how each player has beaten or missed it lately. <button class="link" data-tab="players">See charts ›</button></p>`;
   if(nr.length)h+=`<div class="muted" style="font-size:13px;margin-top:10px">Can't play: ${nr.map(x=>{const r=REASON[x.reason]||[x.reason,''];return `${esc(x.name)} <span class="badge ${r[1]}">${r[0]}</span>`}).join(' ')}</div>`;
   h+=`</div>`;
   const dl=deadlineLeft(d.league?.trade?.deadlineDate);
   h+=`<div class="sec">Trade</div><div class="card"><div class="act" style="border:0;padding:0"><span class="ico ${L.trade.recommended?'r':''}">⇄</span><div><b>${L.trade.recommended?'Try a trade':dl?'Not needed for lineup':'Deadline passed'}</b><div class="muted">${dl?`Window closes in ${dl.txt}`:'No more trades this season'}</div></div>${dl?`<button class="link" data-go="trade">Ideas ›</button>`:''}</div></div>`;
   return h;
+}
+
+
+/* ---------- matchup check (lineup tab) ---------- */
+function checkView(d){
+  const L=d.out?.lineup,M=L?.matchup;if(!M||M.opp==null)return '';
+  const T={};(d.teams||[]).forEach(t=>T[t.id]=t);
+  const ok=!M.short;
+  let h=`<div class="sec">Matchup check</div><div class="card" id="matchup-check">
+   <div class="vs"><div><b>${M.my_best.toFixed(1)}</b><span>You · best lineup</span></div><span class="muted">vs</span><div><b>${M.opp_best.toFixed(1)}</b><span>${nm(T,M.opp)} · best</span></div></div>
+   <div class="bar"><i style="width:${(M.p_win*100).toFixed(1)}%"></i><i class="o" style="width:${(100-M.p_win*100).toFixed(1)}%"></i></div>
+   <div class="ready" style="margin:10px 0 0"><span class="dot ${ok?'':'red'}"></span>${ok?`${pct(M.p_win)} to win. Good enough.`:`${pct(M.p_win)} to win. Need ~${M.short_by} more pts.`}</div>`;
+  if(!ok){
+    const pg=L.pickup_gain||0;
+    if(L.pickups.length)h+=`<div class="act"><span class="ico y">+</span><div><b>Pickups add ${plus(pg)}</b><div class="muted">${L.pickups.map(p=>esc(p.add)).join(', ')}${pg>=M.short_by?' · enough':' · not enough alone'}</div></div><button class="link" data-go="pickups">See ›</button></div>`;
+    else h+=`<div class="act"><span class="ico">+</span><div><b>No free agent helps</b><div class="muted">Nobody available beats your starters</div></div></div>`;
+    if(L.trades?.length){
+      h+=`<div class="muted" style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin:14px 0 2px">Trades to propose</div>`;
+      L.trades.forEach(x=>{h+=`<div class="tr"><div class="gv"><div><span class="muted" style="font-size:12px">You give</span><br><b>${esc(x.give)}</b> ${tag(x.give_pos,x.give_team)}</div><span class="muted">⇄</span><div><span class="muted" style="font-size:12px">You get</span><br><b>${esc(x.get)}</b> ${tag(x.get_pos,x.get_team)}</div></div>
+        <div class="muted" style="font-size:13px;margin-top:6px">To ${nm(T,x.team)} · you <b style="color:var(--ink)">${plus(x.my_gain)}</b> this week · them ${plus(x.their_gain)}${x.fair>=1?' · they get more season points':''}${x.rival?' · <span class="badge warn">playoff rival</span>':''}</div></div>`});
+      h+=`<p class="note">1-for-1 swaps of your bench for their players. You'd still have to send these in the ESPN app.</p>`;
+    } else if(!L.trade.deadline_open)h+=`<div class="act"><span class="ico">⇄</span><div><b>Trades closed</b><div class="muted">Pickups are the only fix</div></div></div>`;
+  }
+  return h+`</div>`;
+}
+
+/* ---------- players tab ---------- */
+const plSel={},plPos={};
+function chart(p,maxW){
+  const w={...(p.w||{})};if(p.proj_next>0)w[maxW]=[p.proj_next,null];const wk=Array.from({length:maxW},(_,i)=>i+1);
+  const vals=wk.flatMap(k=>(w[k]||[]).filter(v=>v!=null));const top=Math.max(10,...vals);
+  const W=320,H=120,padL=22,padB=16,pw=(W-padL)/maxW,bw=Math.min(14,pw*.6),y=v=>H-padB-(Math.max(0,v)/top)*(H-padB-6);
+  const tick=Math.ceil(top/2/5)*5;
+  let g=`<svg class="ch" viewBox="0 0 ${W} ${H+(wk.some(k=>w[k]&&w[k][0]!=null&&w[k][1]!=null)?44:4)}" role="img" aria-label="Weekly points for ${esc(p.name)}">`;
+  [0,tick,tick*2].filter(t=>t<=top*1.05).forEach(t=>g+=`<line x1="${padL}" x2="${W}" y1="${y(t)}" y2="${y(t)}" stroke="var(--line)" stroke-width="1"/><text x="${padL-4}" y="${y(t)+3}" text-anchor="end">${t}</text>`);
+  // residual strip, diverging around a gray midline
+  const rs=wk.map(k=>{const r=w[k];return r&&r[0]!=null&&r[1]!=null?r[1]-r[0]:null});
+  const hasR=rs.some(v=>v!=null),rmax=Math.max(5,...rs.filter(v=>v!=null).map(Math.abs)),R0=H+22,rh=v=>Math.abs(v)/rmax*16;
+  if(hasR)g+=`<line x1="${padL}" x2="${W}" y1="${R0}" y2="${R0}" stroke="var(--mid)" stroke-width="2"/><text x="${padL-4}" y="${R0+3}" text-anchor="end">±</text>`;
+  wk.forEach((k,i)=>{const x=padL+i*pw+(pw-bw)/2,r=w[k],cx=x+bw/2;
+    g+=`<rect class="hit" data-k="${k}" x="${padL+i*pw}" y="0" width="${pw}" height="${H+44}"/>`;
+    if(r&&r[1]!=null){const a=Math.max(0,r[1]),yy=y(a),hh=H-padB-yy;
+      if(hh>0)g+=`<path d="M${x},${H-padB} v${-(hh-Math.min(4,hh))} q0,${-Math.min(4,hh)} ${Math.min(4,bw/2)},${-Math.min(4,hh)} h${bw-2*Math.min(4,bw/2)} q${Math.min(4,bw/2)},0 ${Math.min(4,bw/2)},${Math.min(4,hh)} V${H-padB} Z" fill="var(--s1)" pointer-events="none"/>`;}
+    if(r&&r[0]!=null)g+=`<line x1="${x-3}" x2="${x+bw+3}" y1="${y(r[0])}" y2="${y(r[0])}" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" ${r[1]==null?'stroke-dasharray="3 3"':''} pointer-events="none"/>`;
+    const v=rs[i];if(v!=null&&Math.abs(v)>=.05){const hh=rh(v);g+=`<rect x="${x}" y="${v>0?R0-1-hh:R0+1}" width="${bw}" height="${hh}" rx="2" fill="var(--${v>0?'s1':'s2'})" pointer-events="none"/>`}
+    if(maxW<=15||k%2===1||k===maxW)g+=`<text x="${cx}" y="${H-3}" text-anchor="middle" ${w[k]&&w[k][1]==null&&w[k][0]!=null?'style="fill:var(--ink);font-weight:700"':''}>${k}</text>`;
+  });
+  return g+`</svg>`;
+}
+function plCard(p,id,role,nxt){
+  const s=p.stats||{},maxW=nxt;
+  const chip=role==='start'?'<span class="badge good">Start</span>':role==='bench'?'<span class="badge">Bench</span>':role==='add'?'<span class="badge warn">Pick up</span>':'';
+  const miss=s.resid6;
+  return `<div class="pl" data-pid="${esc(id)}"><div class="pl-h"><div><div class="pl-n">${esc(p.name)}</div>${tag(p.pos,p.team)}</div><div style="text-align:right">${chip}<div class="muted num" style="font-size:12px;margin-top:4px">Next: ${p.proj_next.toFixed(1)}</div></div></div>
+   <div class="pl-k"><div><b>${s.avg4!=null?s.avg4.toFixed(1):'–'}</b>last 4 avg</div><div><b>${s.n6?`${s.beat6}/${s.n6}`:'–'}</b>beat proj</div><div><b style="color:var(--${miss==null?'ink':miss>=0?'s1':'s2'})">${miss==null?'–':plus(miss)}</b>vs proj</div></div>
+   ${chart(p,maxW)}<div class="ch-cap">Tap a week</div></div>`;
+}
+function playersTab(d,l){
+  const P=d.perf,L=d.out?.lineup;if(!P)return '<div class="empty">Player history shows up after the next data refresh.</div>';
+  const mode=plSel[l.slug]||'mine',pos=plPos[l.slug]||'All',nxt=d.out?.next_week||14;
+  const me=d.meta.my_team_id,mine=(d.ros?.[me]||[]);
+  const start=new Set((L?.optimal||[]).map(o=>String(o.id))),add=new Set((L?.pickups||[]).map(p=>String(p.id)));
+  const rostered=new Set(Object.values(d.ros||{}).flat().map(e=>String(e.playerId)));
+  let h=`<div class="tg"><button data-go="pf" data-v="mine" aria-pressed="${mode==='mine'}">My team</button><button data-go="pf" data-v="fa" aria-pressed="${mode==='fa'}">Free agents</button></div>
+   <div class="lg"><span><i style="width:10px;height:10px;border-radius:3px;background:var(--s1)"></i>Actual pts</span><span><i style="width:14px;height:2px;background:var(--ink)"></i>ESPN projection</span><span><i style="width:10px;height:10px;border-radius:2px;background:var(--s2)"></i>Missed proj</span></div>`;
+  const order=['QB','RB','WR','TE','D/ST','K'];
+  if(mode==='mine'){
+    order.forEach(ps=>{const g=mine.filter(e=>e.pos===ps&&P[e.playerId]).sort((a,b)=>(start.has(String(b.playerId))-start.has(String(a.playerId)))||(P[b.playerId].proj_next-P[a.playerId].proj_next));
+      if(!g.length)return;const n=g.filter(e=>start.has(String(e.playerId))).length;
+      h+=`<div class="pl-grp"><div class="sec" style="margin:0">${ps}</div><span class="muted" style="font-size:13px">start ${n}</span></div>`+g.map(e=>plCard(P[e.playerId],e.playerId,start.has(String(e.playerId))?'start':'bench',nxt)).join('');});
+  } else {
+    h+=`<div class="tg">${['All',...order].map(x=>`<button data-go="pp" data-v="${x}" aria-pressed="${pos===x}">${x}</button>`).join('')}</div>`;
+    const fa=Object.entries(P).filter(([id,p])=>!rostered.has(id)&&(pos==='All'||p.pos===pos)).sort((a,b)=>(add.has(b[0])-add.has(a[0]))||(b[1].proj_next-a[1].proj_next)).slice(0,pos==='All'?12:8);
+    h+=fa.length?fa.map(([id,p])=>plCard(p,id,add.has(id)?'add':'',nxt)).join(''):'<div class="empty">No free agents tracked here.</div>';
+  }
+  return h+`<p class="note">Blue bar = what he scored. Dark line = what ESPN projected. Bottom strip: blue up = beat it, red down = missed it. "vs proj" is his average miss over the last 6 games.</p>`;
+}
+function plTap(e,d){
+  const r=e.target.closest('.hit');if(!r)return false;const card=r.closest('.pl'),p=d.perf[card.dataset.pid],k=r.dataset.k,v=(p.w||{})[k];
+  card.querySelectorAll('.hit').forEach(x=>x.classList.toggle('sel',x===r));
+  card.querySelector('.ch-cap').innerHTML=v&&v[1]==null&&v[0]!=null?`Week ${k} (next): ESPN projects <b style="color:var(--ink)">${v[0].toFixed(1)}</b>`:!v||v[1]==null?`Week ${k}: no game`:`Week ${k}: <b style="color:var(--ink)">${v[1].toFixed(1)}</b> pts${v[0]!=null?` · proj ${v[0].toFixed(1)} · <b style="color:var(--${v[1]-v[0]>=0?'s1':'s2'})">${plus(v[1]-v[0])}</b>`:''}`;
+  return true;
 }
 
 /* ---------- playoffs tab ---------- */
@@ -341,7 +448,7 @@ function oddsView(d){
 }
 
 /* ---------- overview ---------- */
-const TABS=[['overview','Home'],['lineup','Lineup'],['matchups','Matchups'],['playoffs','Playoffs'],['roster','Roster'],['standings','Standings'],['report','Details']];
+const TABS=[['overview','Home'],['lineup','Lineup'],['players','Players'],['matchups','Matchups'],['playoffs','Playoffs'],['roster','Roster'],['standings','Standings'],['report','Details']];
 const subSel={};
 const mineOf=(out,wk,me)=>(out?.matchups?.[wk]||[]).find(r=>r.home===me||r.away===me);
 function heroHtml(d,l){
@@ -404,7 +511,7 @@ function standingsTab(d){
     h+=`<tr class="${t.id===meta.my_team_id?'me':''} ${k+1===cut?'cut':''}"><td>${t.playoffSeed??''}</td><td>${esc(t.name.trim())}${c?` <span class="badge ${c[1]}">${c[0]}</span>`:''}<div class="muted" style="font-size:12px">${Math.round(r.pointsFor)} pts</div></td><td class="r">${r.wins}-${r.losses}</td><td class="r">${P[t.id]!=null?pct(P[t.id]):''}</td></tr>`});
   return h+`</table><p class="note">Above the dashed line = in the playoffs today. Ties go to total points.</p></div>`;
 }
-const TAB_FN={overview:overviewTab,lineup:d=>lineupView(d)||'<div class="empty">No lineup data yet.</div>',matchups:matchupsTab,
+const TAB_FN={overview:overviewTab,players:playersTab,lineup:d=>lineupView(d)||'<div class="empty">No lineup data yet.</div>',matchups:matchupsTab,
   playoffs:d=>(raceView(d)+seqView(d)+oddsView(d))||'<div class="empty">No playoff data yet.</div>',roster:rosterTab,report:reportTab,standings:standingsTab};
 
 function renderTab(d,l,tab,anchor){
@@ -422,11 +529,15 @@ function renderTab(d,l,tab,anchor){
       const t=$('#wkview');t.innerHTML=weekView(d,w);t.firstElementChild.style.animation='in .2s var(--ease)'};
   }
   v.onclick=e=>{
+    if(plTap(e,d))return;
     const b=e.target.closest('[data-go],[data-tab]');if(!b)return;
     const g=b.dataset.go||b.dataset.tab;
     if(g==='trade')renderTab(d,l,'report','md-trade');
     else if(g==='pickups')renderTab(d,l,'lineup','lineup-pickups');
     else if(g==='lineup')renderTab(d,l,'lineup');
+    else if(g==='fix')renderTab(d,l,'lineup','matchup-check');
+    else if(g==='pf'){plSel[l.slug]=b.dataset.v;renderTab(d,l,'players')}
+    else if(g==='pp'){plPos[l.slug]=b.dataset.v;renderTab(d,l,'players')}
     else renderTab(d,l,g);
   };
   if(anchor){const t=v.querySelector('#'+anchor)||v.querySelector('[id^='+anchor+']');
