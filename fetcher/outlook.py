@@ -312,6 +312,43 @@ def run(slug):
         my["rooting"] = root[:6]
         my["cut_gap"] = {"my_pf": round(T[me]["record"]["pointsFor"], 1), "sixth_pf": next(round(T[t]["record"]["pointsFor"], 1) for t in sorted(T, key=lambda t: T[t]["playoffSeed"]) if T[t]["playoffSeed"] == CUT)}
 
+    # ---- "what needs to happen": the sequence that gets me in (or, if I'm likely in, the sequence that knocks me out)
+    if me is not None and g14:
+        pm = my_p = next(r["p_playoffs"] for r in race["teams"] if r["id"] == me)
+        mk = lambda s_: s_[2][me] <= CUT
+        if pm >= 0.999: seq = {"mode": "clinched", "steps": [], "facts": []}
+        elif pm <= 0.001: seq = {"mode": "out", "steps": [], "facts": []}
+        else:
+            mode = "need" if pm < 0.5 else "avoid"
+            S = [s_ for s_ in sims if mk(s_) == (mode == "need")]
+            keys = list(sims[0][3].keys())
+            facts, steps = [], []
+            for k in keys:
+                b = sum(1 for s_ in sims if s_[3][k]) / N
+                f = sum(1 for s_ in S if s_[3][k]) / len(S)
+                involves_me = me in (k[1], k[2])
+                if k[0] == "w13" and (k[1], k[2]) in w13 and w13[(k[1], k[2])]["status"] != "open" and involves_me:
+                    facts.append({"week": 13, "home": k[1], "away": k[2], "winner": k[1] if w13[(k[1], k[2])]["status"] == "win_home" else k[2]})
+                    continue
+                if max(f, 1 - f) >= 0.8 and abs(f - b) >= 0.1:
+                    winner = k[1] if f >= 0.5 else k[2]
+                    steps.append({"week": int(k[0][1:]), "home": k[1], "away": k[2], "winner": winner, "p_given": round(max(f, 1 - f), 3),
+                                  "mine": involves_me, "i_win": winner == me})
+            steps.sort(key=lambda x: (x["week"], not x["mine"], -x["p_given"]))
+            sc = sorted(s_[4][me] for s_ in S if s_[3][("w14",) + key14] == (key14[0] == me)) if key14 else []
+            score = round(sc[len(sc) // 4], 0) if sc else None
+            # chance that the whole listed sequence happens, and my odds if it does
+            def ok(s_):
+                for x in steps:
+                    k = ("w%d" % x["week"], x["home"], x["away"])
+                    if s_[3][k] != (x["winner"] == x["home"]): return False
+                return score is None or s_[4].get(me, 0) >= score or mode == "avoid"
+            allm = [s_ for s_ in sims if ok(s_)]
+            seq = {"mode": mode, "share_of_outcomes": round(len(S) / N, 3), "facts": facts, "steps": steps,
+                   "my_score_typical": score, "all_steps_share": round(len(allm) / N, 3),
+                   "p_result_if_all": round(sum(1 for s_ in allm if mk(s_) == (mode == "need")) / len(allm), 3) if allm else None}
+        my["sequence"] = seq
+
     # ---- assemble per-week matchup lists
     mw = {}
     for wk, gs in sorted(weeks.items()):

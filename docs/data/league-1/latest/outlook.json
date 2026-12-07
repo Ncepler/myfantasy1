@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-07T17:24:18.705947Z",
+ "generated_utc": "2026-12-07T17:23:53.729777Z",
  "current_week": 13,
  "next_week": 14,
  "final_regular_week": 14,
@@ -936,6 +936,32 @@
   "cut_gap": {
    "my_pf": 1371.9,
    "sixth_pf": 1388.8
+  },
+  "sequence": {
+   "mode": "need",
+   "share_of_outcomes": 0.119,
+   "facts": [
+    {
+     "week": 13,
+     "home": 4,
+     "away": 1,
+     "winner": 1
+    }
+   ],
+   "steps": [
+    {
+     "week": 14,
+     "home": 7,
+     "away": 4,
+     "winner": 4,
+     "p_given": 1.0,
+     "mine": true,
+     "i_win": true
+    }
+   ],
+   "my_score_typical": 130.0,
+   "all_steps_share": 0.193,
+   "p_result_if_all": 0.459
   }
  },
  "lineup": {

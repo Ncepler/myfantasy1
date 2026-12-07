@@ -233,6 +233,30 @@ function weekView(d,wk){
   return h+'</div>';
 }
 
+function seqView(d){
+  const {out,teams,meta}=d,q=out?.my?.sequence;if(!q)return '';
+  const T={};(teams||[]).forEach(t=>T[t.id]=t);const me=meta.my_team_id;
+  const w=x=>`Wk ${x.week}`;
+  let h=`<div class="card" id="seq-card">`;
+  if(q.mode==='clinched')return h+`<h2>What could knock you out</h2><p style="margin:0"><b style="color:var(--good)">Nothing.</b> You're in the playoffs in every simulation I ran.</p></div>`;
+  if(q.mode==='out')return h+`<h2>Path to the playoffs</h2><p style="margin:0"><b style="color:var(--bad)">No path left.</b> I found no way to finish in the top ${out.race.cut}.</p></div>`;
+  const need=q.mode==='need';
+  h+=`<h2>${need?'What needs to happen to make the playoffs':'What would knock you out'}</h2>`;
+  h+=`<ol style="padding-left:20px;margin:0">`;
+  (q.facts||[]).forEach(f=>h+=`<li style="margin:8px 0"><span class="badge ${f.winner===me?'good':'bad'}">Already decided</span> Wk ${f.week}: ${nm(T,f.winner)} beat ${nm(T,f.winner===f.home?f.away:f.home)} (locked, counts as a ${f.winner===me?'win':'loss'})</li>`);
+  (q.steps||[]).forEach(x=>{
+    const lose=nm(T,x.winner===x.home?x.away:x.home);
+    h+=`<li style="margin:8px 0"><b>${w(x)}: ${x.i_win?'You beat '+lose:x.mine?'You lose to '+nm(T,x.winner):nm(T,x.winner)+' beats '+lose}</b> <span class="muted">${x.p_given>=.995?'(required)':'('+pct(x.p_given)+' of '+(need?'paths in':'ways out')+')'}</span></li>`});
+  if(need&&q.my_score_typical)h+=`<li style="margin:8px 0"><b>Score about ${q.my_score_typical}+ in week ${out.next_week}</b> <span class="muted">(ties on record go to total points; you're ${Math.round(out.my.cut_gap.sixth_pf-out.my.cut_gap.my_pf)} behind seed ${out.race.cut})</span></li>`;
+  h+=`</ol>`;
+  const rt=need?(out.my.rooting||[]).filter(x=>x.swing>=.03).slice(0,4):[];
+  if(rt.length)h+=`<h3>Then you need help</h3>`+rt.map(x=>{const good=x.if_home_wins>x.if_away_wins?x.home:x.away;
+    return `<p style="margin:6px 0">Wk ${x.week}: <b>${nm(T,good)}</b> beats ${nm(T,good===x.home?x.away:x.home)} <span class="muted">+${Math.round(x.swing*100)} pts to your odds</span></p>`}).join('');
+  const mp=out.race.teams.find(t=>t.id===me)?.p_playoffs;
+  if(q.p_result_if_all!=null)h+=`<p class="note">Do all of the above and ${need?'you make it':'you miss it'} in about <b>${pct(q.p_result_if_all)}</b> of simulations. That whole sequence happens about <b>${pct(q.all_steps_share)}</b> of the time. Your overall playoff odds right now: <b>${pct(mp)}</b>.</p>`;
+  return h+`</div>`;
+}
+
 function raceView(d){
   const {out,teams,meta,league}=d,T={};(teams||[]).forEach(t=>T[t.id]=t);const me=meta.my_team_id;
   const r=out.race;if(!r||!out.my||!out.my.scenarios)return '';
@@ -295,7 +319,7 @@ async function show(i){
   if(out){
     const wmax=league?.finalScoringPeriod||17,sel=selWeek[l.slug]??out.current_week;
     h+=`<div class="weeks" id="weeks">`+Array.from({length:wmax},(_,k)=>k+1).map(w=>`<button class="wk ${w===out.current_week?'now':''}" aria-pressed="${w===sel}" data-w="${w}">W${w}<small>${w>out.final_regular_week?'playoffs':w<out.current_week?'final':w===out.current_week?'live':''}</small></button>`).join('')+`</div><div id="wkview">${weekView(d,sel)}</div>`;
-    h+=lineupView(d)+raceView(d);
+    h+=lineupView(d)+seqView(d)+raceView(d);
   }
   if(md)h+=`<div class="card md">${marked.parse(stripMd(md))}</div>`.replace(/<table>/g,'<div class="scroll"><table>').replace(/<\/table>/g,'</table></div>');
   if(ros&&me){
