@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-07T18:10:25.345734Z",
+ "generated_utc": "2026-12-07T18:12:52.810289Z",
  "current_week": 13,
  "next_week": 14,
  "final_regular_week": 14,
@@ -602,9 +602,9 @@
     "as": 0.0,
     "winner": "UNDECIDED",
     "proj": true,
-    "mu_home": 117.6,
-    "mu_away": 127.4,
-    "p_home": 0.376
+    "mu_home": 119.3,
+    "mu_away": 133.2,
+    "p_home": 0.328
    },
    {
     "home": 7,
@@ -613,9 +613,9 @@
     "as": 0.0,
     "winner": "UNDECIDED",
     "proj": true,
-    "mu_home": 105.7,
-    "mu_away": 130.6,
-    "p_home": 0.212
+    "mu_home": 106.8,
+    "mu_away": 130.1,
+    "p_home": 0.227
    },
    {
     "home": 1,
@@ -624,9 +624,9 @@
     "as": 0.0,
     "winner": "UNDECIDED",
     "proj": true,
-    "mu_home": 106.0,
-    "mu_away": 126.9,
-    "p_home": 0.251
+    "mu_home": 103.5,
+    "mu_away": 127.8,
+    "p_home": 0.217
    },
    {
     "home": 5,
@@ -635,9 +635,9 @@
     "as": 0.0,
     "winner": "UNDECIDED",
     "proj": true,
-    "mu_home": 101.5,
-    "mu_away": 111.3,
-    "p_home": 0.376
+    "mu_home": 100.6,
+    "mu_away": 112.8,
+    "p_home": 0.347
    },
    {
     "home": 3,
@@ -646,9 +646,9 @@
     "as": 0.0,
     "winner": "UNDECIDED",
     "proj": true,
-    "mu_home": 108.7,
-    "mu_away": 113.6,
-    "p_home": 0.437
+    "mu_home": 107.7,
+    "mu_away": 110.0,
+    "p_home": 0.471
    }
   ]
  },
@@ -658,61 +658,61 @@
     "id": 7,
     "name": "Fresca",
     "p_playoffs": 1.0,
-    "exp_wins": 10.76
+    "exp_wins": 10.78
    },
    {
     "id": 10,
     "name": "Commisioners List",
     "p_playoffs": 1.0,
-    "exp_wins": 8.37
+    "exp_wins": 8.33
    },
    {
     "id": 6,
     "name": "bathroom method",
-    "p_playoffs": 0.99,
-    "exp_wins": 7.63
+    "p_playoffs": 0.991,
+    "exp_wins": 7.67
    },
    {
     "id": 8,
     "name": "Baby Back Gibbs",
-    "p_playoffs": 0.864,
-    "exp_wins": 6.79
+    "p_playoffs": 0.854,
+    "exp_wins": 6.78
    },
    {
     "id": 3,
     "name": "I Chase Brown Kids",
-    "p_playoffs": 0.815,
-    "exp_wins": 7.1
+    "p_playoffs": 0.826,
+    "exp_wins": 7.14
    },
    {
     "id": 4,
     "name": "Jaron",
-    "p_playoffs": 0.766,
-    "exp_wins": 6.75
+    "p_playoffs": 0.8,
+    "exp_wins": 6.78
    },
    {
     "id": 5,
     "name": "Frick Colston Loveland",
-    "p_playoffs": 0.305,
-    "exp_wins": 6.71
+    "p_playoffs": 0.29,
+    "exp_wins": 6.68
    },
    {
     "id": 2,
     "name": "Jake's Scary Team",
-    "p_playoffs": 0.26,
-    "exp_wins": 6.56
+    "p_playoffs": 0.238,
+    "exp_wins": 6.53
    },
    {
     "id": 1,
     "name": "Drizzy Drez On Top",
     "p_playoffs": 0.0,
-    "exp_wins": 5.25
+    "exp_wins": 5.22
    },
    {
     "id": 9,
     "name": "Daddy Jonah\u2019s Team",
     "p_playoffs": 0.0,
-    "exp_wins": 4.07
+    "exp_wins": 4.1
    }
   ],
   "cut": 6
@@ -722,42 +722,42 @@
    {
     "w13_win": true,
     "w14_win": true,
-    "share": 0.117,
+    "share": 0.125,
     "p_playoffs": 1.0
    },
    {
     "w13_win": true,
     "w14_win": false,
-    "share": 0.435,
+    "share": 0.426,
     "p_playoffs": 1.0
    },
    {
     "w13_win": false,
     "w14_win": true,
-    "share": 0.093,
+    "share": 0.1,
     "p_playoffs": 1.0
    },
    {
     "w13_win": false,
     "w14_win": false,
-    "share": 0.356,
+    "share": 0.349,
     "p_playoffs": 1.0
    }
   ],
   "by_wins": [
    {
     "wins": 10.0,
-    "share": 0.356,
+    "share": 0.349,
     "p_playoffs": 1.0
    },
    {
     "wins": 11.0,
-    "share": 0.527,
+    "share": 0.526,
     "p_playoffs": 1.0
    },
    {
     "wins": 12.0,
-    "share": 0.117,
+    "share": 0.125,
     "p_playoffs": 1.0
    }
   ],
@@ -766,25 +766,25 @@
     "lo": 0,
     "hi": 100,
     "p_playoffs": 1.0,
-    "n": 243
+    "n": 233
    },
    {
     "lo": 100,
     "hi": 115,
     "p_playoffs": 1.0,
-    "n": 807
+    "n": 846
    },
    {
     "lo": 115,
     "hi": 130,
     "p_playoffs": 1.0,
-    "n": 1380
+    "n": 1491
    },
    {
     "lo": 130,
     "hi": null,
     "p_playoffs": 1.0,
-    "n": 1753
+    "n": 1922
    }
   ],
   "rooting": [
@@ -867,20 +867,7 @@
     "inj": "ACTIVE",
     "team": 30,
     "proj": 15.7,
-    "adj": 15.7,
-    "ready": true,
-    "reason": null,
-    "change": ""
-   },
-   {
-    "id": 4430807,
-    "name": "Bijan Robinson",
-    "pos": "RB",
-    "slot": "RB",
-    "inj": "ACTIVE",
-    "team": 1,
-    "proj": 18.9,
-    "adj": 18.9,
+    "adj": 15.4,
     "ready": true,
     "reason": null,
     "change": ""
@@ -893,7 +880,20 @@
     "inj": "ACTIVE",
     "team": 10,
     "proj": 17.4,
-    "adj": 17.4,
+    "adj": 18.9,
+    "ready": true,
+    "reason": null,
+    "change": ""
+   },
+   {
+    "id": 4430807,
+    "name": "Bijan Robinson",
+    "pos": "RB",
+    "slot": "RB",
+    "inj": "ACTIVE",
+    "team": 1,
+    "proj": 18.9,
+    "adj": 18.0,
     "ready": true,
     "reason": null,
     "change": ""
@@ -906,7 +906,7 @@
     "inj": "ACTIVE",
     "team": 9,
     "proj": 15.7,
-    "adj": 15.7,
+    "adj": 15.9,
     "ready": true,
     "reason": null,
     "change": ""
@@ -919,7 +919,7 @@
     "inj": "ACTIVE",
     "team": 28,
     "proj": 10.6,
-    "adj": 10.6,
+    "adj": 11.0,
     "ready": true,
     "reason": null,
     "change": ""
@@ -941,7 +941,7 @@
     "inj": null,
     "team": 2,
     "proj": 6.4,
-    "adj": 6.4,
+    "adj": 7.3,
     "ready": true,
     "reason": null,
     "change": ""
@@ -954,7 +954,7 @@
     "inj": "ACTIVE",
     "team": 8,
     "proj": 11.3,
-    "adj": 11.3,
+    "adj": 11.2,
     "ready": true,
     "reason": null,
     "change": ""
@@ -967,18 +967,18 @@
     "inj": "ACTIVE",
     "team": 23,
     "proj": 9.7,
-    "adj": 9.7,
+    "adj": 9.1,
     "ready": true,
     "reason": null,
     "change": "new"
    }
   ],
-  "current_total": 96.0,
-  "optimal_total": 105.7,
+  "current_total": 97.7,
+  "optimal_total": 106.8,
   "swaps": [
    {
     "in": "DK Metcalf",
-    "in_proj": 9.7,
+    "in_proj": 9.1,
     "out": "Tee Higgins",
     "out_proj": 0.0,
     "out_reason": "out",
@@ -1003,33 +1003,33 @@
     "id": 4242557
    },
    {
+    "slot": "WR",
+    "add": "KC Concepcion",
+    "add_pos": "WR",
+    "add_team": 5,
+    "add_proj": 12.6,
+    "replaces": null,
+    "gain": 3.5,
+    "kind": "free agent",
+    "drop": "Tyjae Spears",
+    "fills_hole": false,
+    "id": 4870653
+   },
+   {
     "slot": "QB",
     "add": "Fernando Mendoza",
     "add_pos": "QB",
     "add_team": 13,
     "add_proj": 18.5,
     "replaces": null,
-    "gain": 2.8,
-    "kind": "free agent",
-    "drop": "Tyjae Spears",
-    "fills_hole": false,
-    "id": 4837248
-   },
-   {
-    "slot": "WR",
-    "add": "KC Concepcion",
-    "add_pos": "WR",
-    "add_team": 5,
-    "add_proj": 11.7,
-    "replaces": null,
-    "gain": 2.0,
+    "gain": 3.1,
     "kind": "free agent",
     "drop": "Rachaad White",
     "fills_hole": false,
-    "id": 4870653
+    "id": 4837248
    }
   ],
-  "pickup_gain": 12.7,
+  "pickup_gain": 14.5,
   "trade": {
    "recommended": false,
    "deadline_open": false,
@@ -1038,12 +1038,12 @@
   "trades": [],
   "matchup": {
    "opp": 8,
-   "my_best": 105.7,
-   "opp_best": 130.6,
-   "p_win": 0.212,
+   "my_best": 106.8,
+   "opp_best": 130.1,
+   "p_win": 0.227,
    "target": 0.6,
    "short": true,
-   "short_by": 32.8,
+   "short_by": 31.2,
    "fix": "pickup"
   },
   "method": "Trend-adjusted projection = ESPN projection + 30% of the player's average miss over his last 6 games (max \u00b14)."
