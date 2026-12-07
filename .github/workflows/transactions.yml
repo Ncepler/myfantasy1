@@ -4,9 +4,9 @@
 # State is kept in the Actions cache, so this job never commits to the repo.
 name: Hourly trade and injury check
 
+# Hourly schedule turned off at Noah's request (Dec 7 2026). Run it by hand from the Actions tab,
+# or put back:  schedule: [{cron: "17 * * * *"}]
 on:
-  schedule:
-    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:

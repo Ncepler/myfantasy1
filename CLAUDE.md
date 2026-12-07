@@ -47,7 +47,7 @@ ESPN's endpoints are undocumented and may change. Validate response shape; if a 
 - Thursday 3:00 PM: full analysis (lineup, waivers, trade ideas) ahead of Thursday night.
 - Saturday 8:00 PM: refreshed lineup with latest injuries, weather, and lines.
 - Sunday about 11:30 AM: lighter check once inactives are known (about 90 min before the 1 PM games). Compare against Saturday's report. Only push-notify me if a recommendation changed or a starter is out.
-- Hourly: transactions check. Push-notify me on any completed trade anywhere in the league, and on anything affecting my roster (a player of mine hurt, a pending offer to me).
+- Hourly: transactions check. TURNED OFF by Noah (Dec 7 2026); manual run only (transactions.yml). Push-notify me on any completed trade anywhere in the league, and on anything affecting my roster (a player of mine hurt, a pending offer to me).
 Each fetch should run shortly BEFORE its analysis time. Convert to UTC cron carefully and note the DST shift; GitHub cron timing is approximate.
 
 ## Start/sit method
