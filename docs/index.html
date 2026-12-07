@@ -169,20 +169,52 @@ tr.hole td{color:var(--bad);font-weight:650}
 .link{border:0;background:none;color:var(--accent);font:600 14px inherit;font-family:inherit;cursor:pointer;min-height:44px}
 .buckets{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center}
 .buckets b{display:block;font-size:20px}.buckets span{font-size:12px;color:var(--mute)}
+
+.rf{border:0;cursor:pointer;font-family:inherit;color:var(--accent);background:color-mix(in srgb,var(--accent) 14%,transparent);min-height:32px}
+.rf[disabled]{opacity:.6;cursor:default}
+.rf.spin::first-letter{display:inline-block}
+.rfmsg{font-size:13px;color:var(--mute);margin-top:8px;min-height:0}
+.rfmsg:empty{display:none}
+.sheet-bg{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.45);display:flex;align-items:flex-end;justify-content:center;animation:fade .2s var(--ease)}
+.sheet-bg[hidden]{display:none}
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:20px 20px 0 0;padding:20px 18px calc(20px + env(safe-area-inset-bottom));width:100%;max-width:560px;animation:up .28s var(--ease)}
+.sheet input{width:100%;font-size:16px;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.sheet a{color:var(--accent)}
+@keyframes fade{from{opacity:0}}@keyframes up{from{transform:translateY(100%)}}
 @media (hover:hover) and (pointer:fine){.tab:hover{color:var(--ink)}.md a:hover{text-decoration:underline}}
-@media (prefers-reduced-motion:reduce){.view,.pill,.tab{animation:none;transition:none}.skel{animation:none}}
+@media (prefers-reduced-motion:reduce){.sheet,.sheet-bg{animation:none}.view,.pill,.tab{animation:none;transition:none}.skel{animation:none}}
 </style>
 </head>
 <body>
 <header><div class="tabs" id="tabs" role="tablist"><div class="pill" id="pill"></div></div><div class="sub" id="sub" role="tablist"></div></header>
 <main id="view"><div class="skel"></div><div class="skel"></div></main>
+<div class="sheet-bg" id="sheet" hidden><div class="sheet" role="dialog" aria-label="Set up refresh">
+ <h2 style="margin:0 0 6px;font-size:18px">Set up the refresh button</h2>
+ <p class="muted" style="margin:0 0 12px;font-size:14px">One time. The button asks GitHub to re-read ESPN (about a minute). It needs a GitHub key that can only do that for this repo. It's saved on this device only.</p>
+ <ol style="padding-left:20px;margin:0 0 12px;font-size:14px;line-height:1.6">
+  <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → new fine-grained token</a></li>
+  <li>Repository access: <b>Only select repositories → myfantasy1</b></li>
+  <li>Permissions: <b>Actions: Read and write</b>, <b>Contents: Read-only</b></li>
+  <li>Generate, copy, paste below</li>
+ </ol>
+ <input id="tokin" type="password" placeholder="github_pat_…" autocomplete="off" spellcheck="false">
+ <div style="display:flex;gap:8px;margin-top:12px"><button class="lu-btn green" id="toksave" style="margin:0;justify-content:center">Save & refresh</button><button class="lu-btn" id="tokcancel" style="margin:0;justify-content:center;width:auto;border-color:var(--line);color:var(--mute);background:var(--soft)">Cancel</button></div>
+ <button class="link" id="tokclear" style="margin-top:6px;font-size:13px">Remove saved key from this device</button>
+</div></div>
 <footer>Read-only assistant. Recommendations only; you make the moves in ESPN.</footer>
 <script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
 <script>
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const J=async p=>{try{const r=await fetch(p);return r.ok?await r.json():null}catch(e){return null}};
-const TX=async p=>{try{const r=await fetch(p);return r.ok?await r.text():null}catch(e){return null}};
+const REPO='Ncepler/myfantasy1',TOKEN_KEY='ghToken',LAST_KEY='lastRefresh',COOLDOWN=3*60e3;
+const tok=()=>localStorage.getItem(TOKEN_KEY);
+const fresh=()=>sessionStorage.getItem('fresh')==='1'&&tok();
+async function get(p){
+  if(fresh()){const r=await fetch(`https://api.github.com/repos/${REPO}/contents/docs/${p}?ref=main&t=${Date.now()}`,{headers:{Authorization:'Bearer '+tok(),Accept:'application/vnd.github.raw+json'}});if(r.ok)return r}
+  return fetch(p,{cache:'no-cache'});
+}
+const J=async p=>{try{const r=await get(p);return r.ok?await r.json():null}catch(e){return null}};
+const TX=async p=>{try{const r=await get(p);return r.ok?await r.text():null}catch(e){return null}};
 const ago=iso=>{const m=Math.max(0,(Date.now()-new Date(iso))/6e4);return m<60?`${Math.round(m)}m ago`:m<1440?`${Math.round(m/60)}h ago`:`${Math.round(m/1440)}d ago`};
 const inj={OUT:['OUT','bad'],INJURY_RESERVE:['IR','bad'],QUESTIONABLE:['Q','warn'],DOUBTFUL:['D','warn'],SUSPENSION:['SUSP','bad']};
 const SLOTS=['QB','RB','WR','TE','FLEX','D/ST','K','BE','IR'];
@@ -319,7 +351,7 @@ function heroHtml(d,l){
   if(me){const r=me.record;h+=`<div class="stats"><div class="stat"><b class="num">${r.wins}-${r.losses}${r.ties?'-'+r.ties:''}</b><span>Record</span></div>
    <div class="stat"><b class="num">#${me.playoffSeed??'–'}</b><span>Seed · top ${cut} in</span></div>
    <button class="stat" data-tab="playoffs" style="text-align:left;font:inherit;color:inherit;cursor:pointer"><b class="num" style="color:var(--${mp==null?'ink':mp>=.995?'good':mp>=.5?'warn':'bad'})">${mp==null?'–':mp>=.995?'In':pct(mp)}</b><span>Playoff odds ›</span></button></div>`}
-  return h+`<div class="chips"><span class="chip">Updated ${ago(meta.fetched_at_utc)}</span></div></div>`;
+  return h+`<div class="chips"><span class="chip">Updated ${ago(meta.fetched_at_utc)}</span><button class="chip rf" id="rf" data-refresh="1">↻ Refresh from ESPN</button></div><div id="rfmsg" class="rfmsg"></div></div>`;
 }
 function todo(d){
   const L=d.out?.lineup,q=d.out?.my?.sequence,acts=[];
@@ -415,6 +447,53 @@ async function show(i,tab){
   renderTab(d,l,tab||subSel[l.slug]||'overview');
   sub.querySelector('[aria-selected=true]')?.scrollIntoView({inline:'center',block:'nearest'});
 }
+
+/* ---------- refresh: GitHub Actions re-reads ESPN, then we read the new data straight from the repo ---------- */
+const msg=t=>{const m=$('#rfmsg');if(m)m.innerHTML=t};
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+async function gh(path,opt={}){return fetch(`https://api.github.com/repos/${REPO}/${path}`,{...opt,headers:{Authorization:'Bearer '+tok(),Accept:'application/vnd.github+json',...(opt.headers||{})}})}
+let refreshing=false;
+async function doRefresh(){
+  if(refreshing)return;
+  if(!tok()){openSheet();return}
+  const last=+localStorage.getItem(LAST_KEY)||0;
+  if(Date.now()-last<COOLDOWN){msg(`Just refreshed. Try again in ${Math.ceil((COOLDOWN-(Date.now()-last))/60e3)} min (keeps ESPN polling gentle).`);return}
+  refreshing=true;const b=$('#rf');if(b){b.disabled=true;b.textContent='↻ Refreshing…'}
+  try{
+    const t0=Date.now();
+    msg('Asking GitHub to re-read ESPN…');
+    const r=await gh('actions/workflows/fetch.yml/dispatches',{method:'POST',body:JSON.stringify({ref:'main'})});
+    if(r.status===401||r.status===403||r.status===404){msg('Your GitHub key was rejected. Tap Refresh to set it up again.');localStorage.removeItem(TOKEN_KEY);return}
+    if(!r.ok){msg('GitHub said no ('+r.status+'). Try again in a minute.');return}
+    localStorage.setItem(LAST_KEY,String(Date.now()));
+    let run=null;
+    for(let k=0;k<60;k++){ // up to ~5 min
+      await sleep(5000);
+      const q=await gh('actions/workflows/fetch.yml/runs?event=workflow_dispatch&per_page=3');
+      const js=q.ok?await q.json():{};
+      run=(js.workflow_runs||[]).find(x=>new Date(x.created_at).getTime()>=t0-60e3);
+      const secs=Math.round((Date.now()-t0)/1000);
+      if(!run){msg(`Waiting for GitHub to start… ${secs}s`);continue}
+      if(run.status!=='completed'){msg(`Reading ESPN and recomputing… ${secs}s (usually about a minute)`);continue}
+      break;
+    }
+    if(!run||run.status!=='completed'){msg('Still running. Check back in a minute.');return}
+    if(run.conclusion!=='success'){msg(`Fetch failed. ESPN cookies may have expired. <a href="${run.html_url}" target="_blank" rel="noopener" style="color:var(--accent)">See run</a>`);return}
+    sessionStorage.setItem('fresh','1');
+    for(const k in cache)delete cache[k];
+    await show(current,subSel[leagues[current].slug]);
+    msg('✓ Updated from ESPN just now.');
+  }catch(e){msg('Refresh failed: '+esc(e.message))}
+  finally{refreshing=false;const b=$('#rf');if(b){b.disabled=false;b.textContent='↻ Refresh from ESPN'}}
+}
+function openSheet(){$('#sheet').hidden=false;setTimeout(()=>$('#tokin').focus(),50)}
+function closeSheet(){$('#sheet').hidden=true;$('#tokin').value=''}
+document.addEventListener('click',e=>{if(e.target.closest('[data-refresh]'))doRefresh()});
+$('#toksave').onclick=()=>{const v=$('#tokin').value.trim();if(!v)return;localStorage.setItem(TOKEN_KEY,v);closeSheet();doRefresh()};
+$('#tokcancel').onclick=closeSheet;
+$('#tokclear').onclick=()=>{localStorage.removeItem(TOKEN_KEY);sessionStorage.removeItem('fresh');closeSheet();msg('Key removed from this device.')};
+$('#sheet').onclick=e=>{if(e.target.id==='sheet')closeSheet()};
+
 (async()=>{
   leagues=await J('leagues.json')||[];
   const t=$('#tabs');
