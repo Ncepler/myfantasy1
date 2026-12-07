@@ -3,7 +3,7 @@
   {
    "playerId": 3918298,
    "name": "Josh Allen",
-   "pos": null,
+   "pos": "QB",
    "proTeamId": 2,
    "lineupSlot": "QB",
    "injuryStatus": "ACTIVE",
@@ -41,7 +41,7 @@
   {
    "playerId": 4366031,
    "name": "Tank Dell",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 34,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -62,7 +62,7 @@
   {
    "playerId": 4241389,
    "name": "CeeDee Lamb",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 6,
    "lineupSlot": "WR",
    "injuryStatus": "ACTIVE",
@@ -103,7 +103,7 @@
   {
    "playerId": 3915416,
    "name": "DJ Moore",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 2,
    "lineupSlot": "WR",
    "injuryStatus": "ACTIVE",
@@ -165,7 +165,7 @@
   {
    "playerId": 4431459,
    "name": "Tyler Warren",
-   "pos": "WR",
+   "pos": "TE",
    "proTeamId": 11,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -205,7 +205,7 @@
   {
    "playerId": 4688813,
    "name": "Josh Downs",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 12,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -243,7 +243,7 @@
   {
    "playerId": 3116164,
    "name": "Mike Gesicki",
-   "pos": "WR",
+   "pos": "TE",
    "proTeamId": 4,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -263,7 +263,7 @@
   {
    "playerId": 5220680,
    "name": "Ted Hurst III",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 27,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -285,7 +285,7 @@
   {
    "playerId": 4243331,
    "name": "Cade Otton",
-   "pos": "WR",
+   "pos": "TE",
    "proTeamId": 27,
    "lineupSlot": "TE",
    "injuryStatus": "ACTIVE",
@@ -305,7 +305,7 @@
   {
    "playerId": 5082424,
    "name": "Dominic Zvada",
-   "pos": null,
+   "pos": "K",
    "proTeamId": 19,
    "lineupSlot": "K",
    "injuryStatus": "ACTIVE",
@@ -365,7 +365,7 @@
   {
    "playerId": 4360248,
    "name": "Kyle Pitts Sr.",
-   "pos": "WR",
+   "pos": "TE",
    "proTeamId": 1,
    "lineupSlot": "TE",
    "injuryStatus": "ACTIVE",
@@ -385,7 +385,7 @@
   {
    "playerId": 4715355,
    "name": "Darius Cooper",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 21,
    "lineupSlot": "FLEX",
    "injuryStatus": "ACTIVE",
@@ -406,7 +406,7 @@
   {
    "playerId": 4426515,
    "name": "Puka Nacua",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 14,
    "lineupSlot": "BE",
    "injuryStatus": "INJURY_RESERVE",
@@ -427,7 +427,7 @@
   {
    "playerId": 4432665,
    "name": "Brock Bowers",
-   "pos": "WR",
+   "pos": "TE",
    "proTeamId": 13,
    "lineupSlot": "BE",
    "injuryStatus": "OUT",
@@ -447,7 +447,7 @@
   {
    "playerId": 4262921,
    "name": "Justin Jefferson",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 16,
    "lineupSlot": "WR",
    "injuryStatus": "ACTIVE",
@@ -468,7 +468,7 @@
   {
    "playerId": 4361741,
    "name": "Brock Purdy",
-   "pos": null,
+   "pos": "QB",
    "proTeamId": 25,
    "lineupSlot": "QB",
    "injuryStatus": "ACTIVE",
@@ -486,7 +486,7 @@
   {
    "playerId": 15818,
    "name": "Keenan Allen",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 25,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -524,7 +524,7 @@
   {
    "playerId": 4432620,
    "name": "Parker Washington",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 30,
    "lineupSlot": "BE",
    "injuryStatus": "OUT",
@@ -545,7 +545,7 @@
   {
    "playerId": 3150744,
    "name": "Chase McLaughlin",
-   "pos": null,
+   "pos": "K",
    "proTeamId": 27,
    "lineupSlot": "K",
    "injuryStatus": "ACTIVE",
@@ -562,7 +562,7 @@
   {
    "playerId": 4429086,
    "name": "Michael Mayer",
-   "pos": "WR",
+   "pos": "TE",
    "proTeamId": 13,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -582,7 +582,7 @@
   {
    "playerId": 5081432,
    "name": "Antonio Williams",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 28,
    "lineupSlot": "BE",
    "injuryStatus": "OUT",
@@ -604,7 +604,7 @@
   {
    "playerId": 4837248,
    "name": "Fernando Mendoza",
-   "pos": null,
+   "pos": "QB",
    "proTeamId": 13,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -623,7 +623,7 @@
   {
    "playerId": 4426354,
    "name": "George Pickens",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 6,
    "lineupSlot": "WR",
    "injuryStatus": "ACTIVE",
@@ -686,7 +686,7 @@
   {
    "playerId": 4431299,
    "name": "Rome Odunze",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 3,
    "lineupSlot": "WR",
    "injuryStatus": "ACTIVE",
@@ -707,7 +707,7 @@
   {
    "playerId": 4569587,
    "name": "Wan'Dale Robinson",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 10,
    "lineupSlot": "BE",
    "injuryStatus": "INJURY_RESERVE",
@@ -748,7 +748,7 @@
   {
    "playerId": 4870653,
    "name": "KC Concepcion",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 5,
    "lineupSlot": "FLEX",
    "injuryStatus": "ACTIVE",
@@ -790,7 +790,7 @@
   {
    "playerId": 4686361,
    "name": "Cam Little",
-   "pos": null,
+   "pos": "K",
    "proTeamId": 30,
    "lineupSlot": "K",
    "injuryStatus": "ACTIVE",
@@ -807,7 +807,7 @@
   {
    "playerId": 4832800,
    "name": "Denzel Boston",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 5,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -846,7 +846,7 @@
   {
    "playerId": 4685720,
    "name": "Bryce Young",
-   "pos": null,
+   "pos": "QB",
    "proTeamId": 29,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -864,7 +864,7 @@
   {
    "playerId": 4036133,
    "name": "T.J. Hockenson",
-   "pos": "WR",
+   "pos": "TE",
    "proTeamId": 16,
    "lineupSlot": "TE",
    "injuryStatus": "ACTIVE",
@@ -904,7 +904,7 @@
   {
    "playerId": 3916433,
    "name": "Jakobi Meyers",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 30,
    "lineupSlot": "WR",
    "injuryStatus": "ACTIVE",
@@ -925,7 +925,7 @@
   {
    "playerId": 16800,
    "name": "Davante Adams",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 14,
    "lineupSlot": "BE",
    "injuryStatus": "INJURY_RESERVE",
@@ -946,7 +946,7 @@
   {
    "playerId": 4360635,
    "name": "Chig Okonkwo",
-   "pos": "WR",
+   "pos": "TE",
    "proTeamId": 28,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -966,7 +966,7 @@
   {
    "playerId": 3052587,
    "name": "Baker Mayfield",
-   "pos": null,
+   "pos": "QB",
    "proTeamId": 27,
    "lineupSlot": "QB",
    "injuryStatus": "ACTIVE",
@@ -986,7 +986,7 @@
   {
    "playerId": 4374302,
    "name": "Amon-Ra St. Brown",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 8,
    "lineupSlot": "WR",
    "injuryStatus": "ACTIVE",
@@ -1028,7 +1028,7 @@
   {
    "playerId": 4429615,
    "name": "Zay Flowers",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 33,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -1069,7 +1069,7 @@
   {
    "playerId": 4430027,
    "name": "Sam LaPorta",
-   "pos": "WR",
+   "pos": "TE",
    "proTeamId": 8,
    "lineupSlot": "TE",
    "injuryStatus": "ACTIVE",
@@ -1109,7 +1109,7 @@
   {
    "playerId": 2577417,
    "name": "Dak Prescott",
-   "pos": null,
+   "pos": "QB",
    "proTeamId": 6,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -1147,7 +1147,7 @@
   {
    "playerId": 4361050,
    "name": "Isaiah Likely",
-   "pos": "WR",
+   "pos": "TE",
    "proTeamId": 19,
    "lineupSlot": "FLEX",
    "injuryStatus": "ACTIVE",
@@ -1167,7 +1167,7 @@
   {
    "playerId": 4360310,
    "name": "Trevor Lawrence",
-   "pos": null,
+   "pos": "QB",
    "proTeamId": 30,
    "lineupSlot": "QB",
    "injuryStatus": "ACTIVE",
@@ -1185,7 +1185,7 @@
   {
    "playerId": 4241463,
    "name": "Jerry Jeudy",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 5,
    "lineupSlot": "WR",
    "injuryStatus": "ACTIVE",
@@ -1206,7 +1206,7 @@
   {
    "playerId": 4362081,
    "name": "Cameron Dicker",
-   "pos": null,
+   "pos": "K",
    "proTeamId": 24,
    "lineupSlot": "K",
    "injuryStatus": "ACTIVE",
@@ -1223,7 +1223,7 @@
   {
    "playerId": 4360939,
    "name": "Rashod Bateman",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 33,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -1244,7 +1244,7 @@
   {
    "playerId": 3929645,
    "name": "Juwan Johnson",
-   "pos": "WR",
+   "pos": "TE",
    "proTeamId": 18,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -1323,7 +1323,7 @@
   {
    "playerId": 4685472,
    "name": "Tetairoa McMillan",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 29,
    "lineupSlot": "WR",
    "injuryStatus": "ACTIVE",
@@ -1364,7 +1364,7 @@
   {
    "playerId": 3040151,
    "name": "George Kittle",
-   "pos": "WR",
+   "pos": "TE",
    "proTeamId": 25,
    "lineupSlot": "TE",
    "injuryStatus": "ACTIVE",
@@ -1384,7 +1384,7 @@
   {
    "playerId": 4567104,
    "name": "Will Reichard",
-   "pos": null,
+   "pos": "K",
    "proTeamId": 16,
    "lineupSlot": "K",
    "injuryStatus": "ACTIVE",
@@ -1401,7 +1401,7 @@
   {
    "playerId": 4869645,
    "name": "Caleb Douglas",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 15,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -1423,7 +1423,7 @@
   {
    "playerId": 4428718,
    "name": "Tre Tucker",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 13,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -1444,7 +1444,7 @@
   {
    "playerId": 2991662,
    "name": "Mack Hollins",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 17,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -1505,7 +1505,7 @@
   {
    "playerId": 2976212,
    "name": "Stefon Diggs",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 28,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -1526,7 +1526,7 @@
   {
    "playerId": 4428331,
    "name": "Rashee Rice",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 12,
    "lineupSlot": "WR",
    "injuryStatus": "ACTIVE",
@@ -1567,7 +1567,7 @@
   {
    "playerId": 4036378,
    "name": "Jordan Love",
-   "pos": null,
+   "pos": "QB",
    "proTeamId": 9,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -1585,7 +1585,7 @@
   {
    "playerId": 4360698,
    "name": "Joe Milton III",
-   "pos": null,
+   "pos": "QB",
    "proTeamId": 21,
    "lineupSlot": "QB",
    "injuryStatus": "ACTIVE",
@@ -1620,7 +1620,7 @@
   {
    "playerId": 4688380,
    "name": "Cam Ward",
-   "pos": null,
+   "pos": "QB",
    "proTeamId": 10,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -1660,7 +1660,7 @@
   {
    "playerId": 4569618,
    "name": "Garrett Wilson",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 20,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -1681,7 +1681,7 @@
   {
    "playerId": 4871023,
    "name": "Carnell Tate",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 10,
    "lineupSlot": "WR",
    "injuryStatus": "ACTIVE",
@@ -1723,7 +1723,7 @@
   {
    "playerId": 4431611,
    "name": "Caleb Williams",
-   "pos": null,
+   "pos": "QB",
    "proTeamId": 3,
    "lineupSlot": "QB",
    "injuryStatus": "QUESTIONABLE",
@@ -1741,7 +1741,7 @@
   {
    "playerId": 4683062,
    "name": "Xavier Worthy",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 12,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -1762,7 +1762,7 @@
   {
    "playerId": 4361432,
    "name": "Romeo Doubs",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 17,
    "lineupSlot": "IR",
    "injuryStatus": "ACTIVE",
@@ -1783,7 +1783,7 @@
   {
    "playerId": 4361411,
    "name": "Pat Freiermuth",
-   "pos": "WR",
+   "pos": "TE",
    "proTeamId": 23,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -1803,7 +1803,7 @@
   {
    "playerId": 4363538,
    "name": "Chad Ryland",
-   "pos": null,
+   "pos": "K",
    "proTeamId": 22,
    "lineupSlot": "K",
    "injuryStatus": "ACTIVE",
@@ -1840,7 +1840,7 @@
   {
    "playerId": 4685261,
    "name": "Germie Bernard",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 23,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -1862,7 +1862,7 @@
   {
    "playerId": 4576297,
    "name": "AJ Barner",
-   "pos": "WR",
+   "pos": "TE",
    "proTeamId": 26,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -1902,7 +1902,7 @@
   {
    "playerId": 4701936,
    "name": "Matthew Golden",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 9,
    "lineupSlot": "WR",
    "injuryStatus": "ACTIVE",
@@ -1923,7 +1923,7 @@
   {
    "playerId": 5083076,
    "name": "Harold Fannin Jr.",
-   "pos": "WR",
+   "pos": "TE",
    "proTeamId": 5,
    "lineupSlot": "TE",
    "injuryStatus": "ACTIVE",
@@ -1960,7 +1960,7 @@
   {
    "playerId": 3912547,
    "name": "Sam Darnold",
-   "pos": null,
+   "pos": "QB",
    "proTeamId": 26,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -2000,7 +2000,7 @@
   {
    "playerId": 4047646,
    "name": "A.J. Brown",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 17,
    "lineupSlot": "BE",
    "injuryStatus": "INJURY_RESERVE",
@@ -2021,7 +2021,7 @@
   {
    "playerId": 4258173,
    "name": "Nico Collins",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 34,
    "lineupSlot": "WR",
    "injuryStatus": "ACTIVE",
@@ -2042,7 +2042,7 @@
   {
    "playerId": 3916387,
    "name": "Lamar Jackson",
-   "pos": null,
+   "pos": "QB",
    "proTeamId": 33,
    "lineupSlot": "IR",
    "injuryStatus": "INJURY_RESERVE",
@@ -2060,7 +2060,7 @@
   {
    "playerId": 4372016,
    "name": "Jaylen Waddle",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 7,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -2101,7 +2101,7 @@
   {
    "playerId": 4047650,
    "name": "DK Metcalf",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 23,
    "lineupSlot": "FLEX",
    "injuryStatus": "ACTIVE",
@@ -2122,7 +2122,7 @@
   {
    "playerId": 3121023,
    "name": "Dallas Goedert",
-   "pos": "WR",
+   "pos": "TE",
    "proTeamId": 21,
    "lineupSlot": "BE",
    "injuryStatus": "OUT",
@@ -2162,7 +2162,7 @@
   {
    "playerId": 3139477,
    "name": "Patrick Mahomes",
-   "pos": null,
+   "pos": "QB",
    "proTeamId": 12,
    "lineupSlot": "QB",
    "injuryStatus": "ACTIVE",
@@ -2180,7 +2180,7 @@
   {
    "playerId": 4695883,
    "name": "Jalen Coker",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 29,
    "lineupSlot": "WR",
    "injuryStatus": "ACTIVE",
@@ -2201,7 +2201,7 @@
   {
    "playerId": 4427095,
    "name": "DeMario Douglas",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 17,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -2222,7 +2222,7 @@
   {
    "playerId": 3917232,
    "name": "Tyler Bass",
-   "pos": null,
+   "pos": "K",
    "proTeamId": 2,
    "lineupSlot": "K",
    "injuryStatus": "ACTIVE",
@@ -2259,7 +2259,7 @@
   {
    "playerId": 2576925,
    "name": "Darren Waller",
-   "pos": "WR",
+   "pos": "TE",
    "proTeamId": 29,
    "lineupSlot": "TE",
    "injuryStatus": "ACTIVE",
@@ -2279,7 +2279,7 @@
   {
    "playerId": 4686422,
    "name": "Xavier Hutchinson",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 34,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -2339,7 +2339,7 @@
   {
    "playerId": 4426502,
    "name": "Drake London",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 1,
    "lineupSlot": "WR",
    "injuryStatus": "ACTIVE",
@@ -2380,7 +2380,7 @@
   {
    "playerId": 4612826,
    "name": "Ladd McConkey",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 24,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -2401,7 +2401,7 @@
   {
    "playerId": 4426348,
    "name": "Jayden Daniels",
-   "pos": null,
+   "pos": "QB",
    "proTeamId": 28,
    "lineupSlot": "QB",
    "injuryStatus": "QUESTIONABLE",
@@ -2419,7 +2419,7 @@
   {
    "playerId": 4248528,
    "name": "Christian Watson",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 9,
    "lineupSlot": "WR",
    "injuryStatus": "ACTIVE",
@@ -2457,7 +2457,7 @@
   {
    "playerId": 4682648,
    "name": "Malachi Fields",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 19,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -2519,7 +2519,7 @@
   {
    "playerId": 4426388,
    "name": "Jameson Williams",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 8,
    "lineupSlot": "FLEX",
    "injuryStatus": "ACTIVE",
@@ -2540,7 +2540,7 @@
   {
    "playerId": 4385690,
    "name": "Dalton Kincaid",
-   "pos": "WR",
+   "pos": "TE",
    "proTeamId": 2,
    "lineupSlot": "TE",
    "injuryStatus": "ACTIVE",
@@ -2580,7 +2580,7 @@
   {
    "playerId": 4431268,
    "name": "Chimere Dike",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 10,
    "lineupSlot": "IR",
    "injuryStatus": "INJURY_RESERVE",
@@ -2601,7 +2601,7 @@
   {
    "playerId": 5081335,
    "name": "Drew Stevens",
-   "pos": null,
+   "pos": "K",
    "proTeamId": 28,
    "lineupSlot": "K",
    "injuryStatus": "ACTIVE",
@@ -2619,7 +2619,7 @@
   {
    "playerId": 4685504,
    "name": "Sam Roush",
-   "pos": "WR",
+   "pos": "TE",
    "proTeamId": 3,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -2662,7 +2662,7 @@
   {
    "playerId": 4567750,
    "name": "Emeka Egbuka",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 27,
    "lineupSlot": "WR",
    "injuryStatus": "ACTIVE",
@@ -2683,7 +2683,7 @@
   {
    "playerId": 4239993,
    "name": "Tee Higgins",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 4,
    "lineupSlot": "BE",
    "injuryStatus": "OUT",
@@ -2704,7 +2704,7 @@
   {
    "playerId": 15847,
    "name": "Travis Kelce",
-   "pos": "WR",
+   "pos": "TE",
    "proTeamId": 12,
    "lineupSlot": "TE",
    "injuryStatus": "ACTIVE",
@@ -2724,7 +2724,7 @@
   {
    "playerId": 4430539,
    "name": "Brenton Strange",
-   "pos": "WR",
+   "pos": "TE",
    "proTeamId": 30,
    "lineupSlot": "BE",
    "injuryStatus": "OUT",
@@ -2744,7 +2744,7 @@
   {
    "playerId": 3953687,
    "name": "Brandon Aubrey",
-   "pos": null,
+   "pos": "K",
    "proTeamId": 6,
    "lineupSlot": "K",
    "injuryStatus": "ACTIVE",
@@ -2761,7 +2761,7 @@
   {
    "playerId": 4432577,
    "name": "C.J. Stroud",
-   "pos": null,
+   "pos": "QB",
    "proTeamId": 34,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -2799,7 +2799,7 @@
   {
    "playerId": 4241478,
    "name": "DeVonta Smith",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 21,
    "lineupSlot": "WR",
    "injuryStatus": "ACTIVE",
@@ -2840,7 +2840,7 @@
   {
    "playerId": 4880281,
    "name": "Jordyn Tyson",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 18,
    "lineupSlot": "FLEX",
    "injuryStatus": "ACTIVE",
@@ -2883,7 +2883,7 @@
   {
    "playerId": 4597500,
    "name": "Adonai Mitchell",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 20,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -2921,7 +2921,7 @@
   {
    "playerId": 4433970,
    "name": "J.J. McCarthy",
-   "pos": null,
+   "pos": "QB",
    "proTeamId": 19,
    "lineupSlot": "QB",
    "injuryStatus": "ACTIVE",
@@ -2979,7 +2979,7 @@
   {
    "playerId": 4362628,
    "name": "Ja'Marr Chase",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 4,
    "lineupSlot": "WR",
    "injuryStatus": "ACTIVE",
@@ -3000,7 +3000,7 @@
   {
    "playerId": 4361307,
    "name": "Trey McBride",
-   "pos": "WR",
+   "pos": "TE",
    "proTeamId": 22,
    "lineupSlot": "TE",
    "injuryStatus": "ACTIVE",
@@ -3020,7 +3020,7 @@
   {
    "playerId": 4595348,
    "name": "Malik Nabers",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 19,
    "lineupSlot": "WR",
    "injuryStatus": "ACTIVE",
@@ -3061,7 +3061,7 @@
   {
    "playerId": 3915511,
    "name": "Joe Burrow",
-   "pos": null,
+   "pos": "QB",
    "proTeamId": 4,
    "lineupSlot": "QB",
    "injuryStatus": "ACTIVE",
@@ -3079,7 +3079,7 @@
   {
    "playerId": 16737,
    "name": "Mike Evans",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 25,
    "lineupSlot": "FLEX",
    "injuryStatus": "ACTIVE",
@@ -3100,7 +3100,7 @@
   {
    "playerId": 4373678,
    "name": "Khalil Shakir",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 2,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -3202,7 +3202,7 @@
   {
    "playerId": 17372,
    "name": "Chris Boswell",
-   "pos": null,
+   "pos": "K",
    "proTeamId": 23,
    "lineupSlot": "K",
    "injuryStatus": "ACTIVE",
@@ -3219,7 +3219,7 @@
   {
    "playerId": 4603186,
    "name": "Jack Bech",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 13,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -3240,7 +3240,7 @@
   {
    "playerId": 4360438,
    "name": "Brandon Aiyuk",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 0,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -3261,7 +3261,7 @@
   {
    "playerId": 4879194,
    "name": "Josh Cameron",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 30,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -3322,7 +3322,7 @@
   {
    "playerId": 4431452,
    "name": "Drake Maye",
-   "pos": null,
+   "pos": "QB",
    "proTeamId": 17,
    "lineupSlot": "IR",
    "injuryStatus": "OUT",
@@ -3340,7 +3340,7 @@
   {
    "playerId": 4572680,
    "name": "Tucker Kraft",
-   "pos": "WR",
+   "pos": "TE",
    "proTeamId": 9,
    "lineupSlot": "TE",
    "injuryStatus": "ACTIVE",
@@ -3380,7 +3380,7 @@
   {
    "playerId": 3046779,
    "name": "Jared Goff",
-   "pos": null,
+   "pos": "QB",
    "proTeamId": 8,
    "lineupSlot": "QB",
    "injuryStatus": "ACTIVE",
@@ -3438,7 +3438,7 @@
   {
    "playerId": 4571557,
    "name": "Spencer Shrader",
-   "pos": null,
+   "pos": "K",
    "proTeamId": 11,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -3455,7 +3455,7 @@
   {
    "playerId": 3126486,
    "name": "Deebo Samuel Sr.",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 25,
    "lineupSlot": "BE",
    "injuryStatus": "OUT",
@@ -3476,7 +3476,7 @@
   {
    "playerId": 5083754,
    "name": "Ryan Flournoy",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 6,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -3497,7 +3497,7 @@
   {
    "playerId": 4430878,
    "name": "Jaxon Smith-Njigba",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 26,
    "lineupSlot": "WR",
    "injuryStatus": "ACTIVE",
@@ -3518,7 +3518,7 @@
   {
    "playerId": 3046439,
    "name": "Hunter Henry",
-   "pos": "WR",
+   "pos": "TE",
    "proTeamId": 17,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -3555,7 +3555,7 @@
   {
    "playerId": 2473037,
    "name": "Jason Myers",
-   "pos": null,
+   "pos": "K",
    "proTeamId": 26,
    "lineupSlot": "K",
    "injuryStatus": "ACTIVE",
@@ -3592,7 +3592,7 @@
   {
    "playerId": 4883647,
    "name": "Elic Ayomanor",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 10,
    "lineupSlot": "WR",
    "injuryStatus": "ACTIVE",
@@ -3613,7 +3613,7 @@
   {
    "playerId": 3925357,
    "name": "Calvin Ridley",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 10,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -3656,7 +3656,7 @@
   {
    "playerId": 4361370,
    "name": "Chris Olave",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 18,
    "lineupSlot": "WR",
    "injuryStatus": "ACTIVE",
@@ -3697,7 +3697,7 @@
   {
    "playerId": 4685278,
    "name": "Luther Burden III",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 3,
    "lineupSlot": "WR",
    "injuryStatus": "ACTIVE",
@@ -3718,7 +3718,7 @@
   {
    "playerId": 3128429,
    "name": "Courtland Sutton",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 7,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -3759,7 +3759,7 @@
   {
    "playerId": 4569559,
    "name": "Devaughn Vele",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 18,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -3780,7 +3780,7 @@
   {
    "playerId": 4429205,
    "name": "Jordan Addison",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 16,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -3818,7 +3818,7 @@
   {
    "playerId": 4689936,
    "name": "Jake Bates",
-   "pos": null,
+   "pos": "K",
    "proTeamId": 8,
    "lineupSlot": "K",
    "injuryStatus": "ACTIVE",
@@ -3835,7 +3835,7 @@
   {
    "playerId": 4723820,
    "name": "Omar Cooper Jr.",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 20,
    "lineupSlot": "BE",
    "injuryStatus": "OUT",
@@ -3857,7 +3857,7 @@
   {
    "playerId": 4870795,
    "name": "Makai Lemon",
-   "pos": null,
+   "pos": "WR",
    "proTeamId": 21,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
@@ -3899,7 +3899,7 @@
   {
    "playerId": 4723086,
    "name": "Colston Loveland",
-   "pos": "WR",
+   "pos": "TE",
    "proTeamId": 3,
    "lineupSlot": "IR",
    "injuryStatus": "OUT",
@@ -3919,7 +3919,7 @@
   {
    "playerId": 14880,
    "name": "Kirk Cousins",
-   "pos": null,
+   "pos": "QB",
    "proTeamId": 16,
    "lineupSlot": "QB",
    "injuryStatus": "ACTIVE",
@@ -3937,7 +3937,7 @@
   {
    "playerId": 4367209,
    "name": "Greg Dulcich",
-   "pos": "WR",
+   "pos": "TE",
    "proTeamId": 15,
    "lineupSlot": "TE",
    "injuryStatus": "ACTIVE",

@@ -1,8 +1,9 @@
 {
- "fetched_at_utc": "2026-12-07T16:52:06.625409Z",
+ "fetched_at_utc": "2026-12-07T16:56:07.110212Z",
  "year": 2026,
  "league_id": "1454342721",
  "scoring_period": 13,
+ "next_period": 14,
  "my_team_id": 7,
  "my_team_detect": "matched SWID to team owner",
  "status": {
@@ -13,13 +14,14 @@
   "boxscores_current": "ok",
   "free_agents": "ok",
   "players": "ok",
+  "players_next": "ok",
+  "free_agents_next": "ok",
   "transactions": "ok",
   "draft": "ok",
   "pending_trades": "empty",
-  "messages": "failed: HTTPError: 400 Client Error:  for url: https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/1454"
+  "messages": "ok"
  },
  "problems": [
-  "pending_trades: empty",
-  "messages: failed: HTTPError: 400 Client Error:  for url: https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/1454"
+  "pending_trades: empty"
  ]
 }
