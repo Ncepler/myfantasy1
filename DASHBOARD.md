@@ -2,7 +2,7 @@
 
 **[League 1: Noah Cepler](dashboards/league-1.md) · [League 2: Fresca](dashboards/league-2.md)**
 
-_Monday recap. Last updated from the ESPN snapshot of 2026-12-07 19:03 UTC (2:03 PM ET). No alerts._
+_Monday recap, rechecked 5:06 PM ET. Data: ESPN snapshot 2026-12-07 19:03 UTC (2:03 PM ET); the 4:30 PM fetch had not run yet. No games since then, so nothing changed. No alerts._
 
 | League | Record | Seed | Week 13 | Playoffs | Deadline |
 |---|---|---|---|---|---|

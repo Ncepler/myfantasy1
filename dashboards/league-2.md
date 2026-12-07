@@ -2,7 +2,7 @@
 
 # League 2: Fresca (10-2, seed 1 of 10)
 
-_Monday recap. ESPN data from 2026-12-07 19:04 UTC (2:04 PM ET). Lamb's status unverified. Full reasoning: [report](../reports/league-2/2026-12-07-monday.md)._
+_Monday recap, rechecked 5:06 PM ET (no change). ESPN data from 2026-12-07 19:04 UTC (2:04 PM ET). Lamb's status unverified. Full reasoning: [report](../reports/league-2/2026-12-07-monday.md)._
 
 **#1 seed and bye clinched.** Week 15 is the bye; the first playoff game is week 16. Trade deadline passed (Dec 2).
 

@@ -4,7 +4,7 @@
 
 > **TIME-SENSITIVE: trade deadline is Wed Dec 9, 12:00 PM ET.** Send offers by Tuesday.
 
-_Monday recap. ESPN data from 2026-12-07 19:03 UTC (2:03 PM ET). Lamb's status unverified. Full reasoning: [report](../reports/league-1/2026-12-07-monday.md)._
+_Monday recap, rechecked 5:06 PM ET (no change). ESPN data from 2026-12-07 19:03 UTC (2:03 PM ET). Lamb's status unverified. Full reasoning: [report](../reports/league-1/2026-12-07-monday.md)._
 
 ## Right now (week 13)
 **Lost, about 99%.** 98.1 vs Blake Corum's 99.5. I have nobody left; he has CeeDee Lamb tonight. I'll be 6-7.
