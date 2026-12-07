@@ -1,0 +1,326 @@
+#!/usr/bin/env python3
+"""READ-ONLY ESPN fantasy football fetcher. Only HTTP GET requests are made.
+
+Env: ESPN_S2, SWID, LEAGUE_ID, YEAR (default 2026), TEAM_ID (optional; auto-detected from SWID).
+Writes JSON to data/latest/. Cookies are never printed or written anywhere.
+Exit codes: 0 ok (maybe partial), 2 auth failure / empty data (ALERT written).
+"""
+import json, os, sys, time, datetime as dt
+from pathlib import Path
+import requests
+
+try:
+    from dotenv import load_dotenv
+    load_dotenv(Path(__file__).resolve().parent.parent / ".env")
+except ImportError:
+    pass
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "data" / "latest"
+S2, SWID = os.environ.get("ESPN_S2", ""), os.environ.get("SWID", "")
+LEAGUE_ID, YEAR = os.environ.get("LEAGUE_ID", ""), int(os.environ.get("YEAR") or 2026)
+BASE = f"https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/{YEAR}/segments/0/leagues/{LEAGUE_ID}"
+POS = {0: "QB", 2: "RB", 4: "WR", 6: "TE", 16: "D/ST", 17: "K"}
+SLOT = {0: "QB", 2: "RB", 3: "RB/WR", 4: "WR", 5: "WR/TE", 6: "TE", 7: "OP", 16: "D/ST",
+        17: "K", 20: "BE", 21: "IR", 23: "FLEX"}
+STATUS, PROBLEMS = {}, []
+
+
+class AuthError(Exception):
+    pass
+
+
+def log(msg):
+    print(msg, flush=True)
+
+
+def get(params=None, headers=None, path=""):
+    """Single GET, one gentle retry only on 5xx/network. 401/403 -> AuthError (no retry)."""
+    sess = requests.Session()
+    sess.cookies.set("espn_s2", S2); sess.cookies.set("SWID", SWID)
+    for attempt in (1, 2):
+        try:
+            r = sess.get(BASE + path, params=params, headers=headers, timeout=30)
+        except requests.RequestException as e:
+            if attempt == 2: raise
+            time.sleep(3); continue
+        if r.status_code in (401, 403):
+            raise AuthError(f"HTTP {r.status_code}")
+        if r.status_code >= 500 and attempt == 1:
+            time.sleep(3); continue
+        r.raise_for_status()
+        return r.json()
+    time.sleep(0.5)
+
+
+def save(name, data):
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / f"{name}.json").write_text(json.dumps(data, indent=1, default=str))
+
+
+def step(name, fn):
+    """Run one data section; failure of one never kills the rest (except auth)."""
+    try:
+        data = fn()
+        empty = data in (None, [], {})
+        STATUS[name] = "empty" if empty else "ok"
+        if empty: PROBLEMS.append(f"{name}: empty")
+        save(name, data)
+        log(f"[{STATUS[name]}] {name}")
+        return data
+    except AuthError:
+        raise
+    except Exception as e:
+        STATUS[name] = f"failed: {type(e).__name__}: {str(e)[:120]}"
+        PROBLEMS.append(f"{name}: {STATUS[name]}")
+        log(f"[FAIL] {name}: {STATUS[name]}")
+        time.sleep(0.5)
+        return None
+
+
+def need(d, key, where):
+    if not isinstance(d, dict) or key not in d:
+        PROBLEMS.append(f"missing field {where}.{key}")
+        return None
+    return d[key]
+
+
+def alert(msg):
+    dash = ROOT / "DASHBOARD.md"
+    old = dash.read_text() if dash.exists() else "# Fantasy Dashboard\n"
+    line = f"> **ALERT ({dt.datetime.utcnow():%Y-%m-%d %H:%M} UTC):** {msg}\n"
+    lines = [l for l in old.splitlines(True) if not l.startswith("> **ALERT")]
+    dash.write_text(line + "\n" + "".join(lines))
+    log("ALERT: " + msg)
+
+
+# ---------- sections ----------
+def settings_section():
+    d = get({"view": "mSettings"})
+    s = need(d, "settings", "mSettings") or {}
+    sched = s.get("scheduleSettings", {}); trade = s.get("tradeSettings", {})
+    acq = s.get("acquisitionSettings", {}); ros = s.get("rosterSettings", {})
+    return {
+        "name": s.get("name"), "size": s.get("size"), "scoringPeriodId": d.get("scoringPeriodId"),
+        "currentMatchupPeriod": d.get("status", {}).get("currentMatchupPeriod"),
+        "latestScoringPeriod": d.get("status", {}).get("latestScoringPeriod"),
+        "finalScoringPeriod": d.get("status", {}).get("finalScoringPeriod"),
+        "isActive": d.get("status", {}).get("isActive"),
+        "scoring_items": s.get("scoringSettings", {}).get("scoringItems"),
+        "scoring_type": s.get("scoringSettings", {}).get("scoringType"),
+        "roster_slots": {SLOT.get(int(k), k): v for k, v in ros.get("lineupSlotCounts", {}).items() if v},
+        "roster_limits": {k: ros.get(k) for k in ("positionLimits", "rosterLocktimeType")},
+        "playoff": {k: sched.get(k) for k in ("playoffTeamCount", "matchupPeriodCount",
+                    "playoffMatchupPeriodLength", "matchupPeriods", "playoffSeedingRule")},
+        "trade": {"deadlineDate": trade.get("deadlineDate"), "raw": trade},
+        "waivers": {"type": acq.get("acquisitionType"), "budget": acq.get("acquisitionBudget"),
+                    "limit": acq.get("acquisitionLimit"), "waiverHours": acq.get("waiverHours"),
+                    "waiverOrderReset": acq.get("waiverOrderReset"), "raw": acq},
+        "raw_settings_keys": sorted(s.keys()),
+    }
+
+
+def teams_section():
+    d = get({"view": ["mTeam", "mStandings"]})
+    teams = need(d, "teams", "mTeam") or []
+    members = {m["id"]: m for m in d.get("members", [])}
+    out = []
+    for t in teams:
+        owners = [members.get(o, {}).get("displayName") or o for o in t.get("owners", [])]
+        r = t.get("record", {}).get("overall", {})
+        tr = t.get("transactionCounter", {})
+        out.append({"id": t["id"], "name": t.get("name") or f"{t.get('location','')} {t.get('nickname','')}".strip(),
+                    "abbrev": t.get("abbrev"), "owner_ids": t.get("owners"), "owners": owners,
+                    "record": {k: r.get(k) for k in ("wins", "losses", "ties", "pointsFor", "pointsAgainst", "streakLength", "streakType")},
+                    "standing": t.get("playoffSeed") or t.get("rankCalculatedFinal"),
+                    "playoffSeed": t.get("playoffSeed"), "clinch": t.get("playoffClinchType"),
+                    "points": t.get("points"), "waiverRank": t.get("waiverRank"),
+                    "faab_spent": tr.get("acquisitionBudgetSpent"), "acquisitions": tr.get("acquisitions"),
+                    "drops": tr.get("drops"), "trades": tr.get("trades"), "moveToActive": tr.get("moveToActive"),
+                    "faab_remaining": (STATUS.get("_budget") or 0) - (tr.get("acquisitionBudgetSpent") or 0) if STATUS.get("_budget") else None})
+    return out
+
+
+def roster_section(week=None):
+    p = {"view": "mRoster"}
+    if week: p["scoringPeriodId"] = week
+    d = get(p)
+    out = {}
+    for t in need(d, "teams", "mRoster") or []:
+        entries = []
+        for e in t.get("roster", {}).get("entries", []):
+            pl = e.get("playerPoolEntry", {}).get("player", {})
+            entries.append({"playerId": e.get("playerId"), "name": pl.get("fullName"),
+                            "pos": POS.get(pl.get("defaultPositionId")), "proTeamId": pl.get("proTeamId"),
+                            "lineupSlot": SLOT.get(e.get("lineupSlotId"), e.get("lineupSlotId")),
+                            "injuryStatus": pl.get("injuryStatus"), "active": pl.get("active"),
+                            "acquisitionType": e.get("acquisitionType"), "acquisitionDate": e.get("acquisitionDate"),
+                            "eligibleSlots": [SLOT.get(s, s) for s in pl.get("eligibleSlots", [])],
+                            "status": e.get("status")})
+        out[str(t["id"])] = entries
+    return out
+
+
+def matchups_section():
+    d = get({"view": ["mMatchupScore", "mScoreboard"]})
+    sched = need(d, "schedule", "mMatchupScore") or []
+    games = []
+    for g in sched:
+        row = {"matchupPeriodId": g.get("matchupPeriodId"), "playoffTierType": g.get("playoffTierType"),
+               "winner": g.get("winner")}
+        for side in ("home", "away"):
+            s = g.get(side)
+            if s: row[side] = {"teamId": s.get("teamId"), "totalPoints": s.get("totalPoints"),
+                               "pointsByScoringPeriod": s.get("pointsByScoringPeriod")}
+        games.append(row)
+    return games
+
+
+def boxscores_section(week):
+    d = get({"view": ["mMatchupScore", "mBoxscore"], "scoringPeriodId": week})
+    out = []
+    for g in need(d, "schedule", "mBoxscore") or []:
+        if g.get("matchupPeriodId") != week: continue
+        row = {"matchupPeriodId": week}
+        for side in ("home", "away"):
+            s = g.get(side)
+            if not s: continue
+            ents = s.get("rosterForCurrentScoringPeriod", {}).get("entries", [])
+            row[side] = {"teamId": s.get("teamId"), "totalPoints": s.get("totalPoints"),
+                         "lineup": [{"name": e.get("playerPoolEntry", {}).get("player", {}).get("fullName"),
+                                     "slot": SLOT.get(e.get("lineupSlotId")), "points": e.get("playerPoolEntry", {}).get("appliedStatTotal")}
+                                    for e in ents]}
+        out.append(row)
+    return out
+
+
+def player_filter(status, limit, offset=0, extra=None):
+    f = {"players": {"filterStatus": {"value": status}, "limit": limit, "offset": offset,
+                     "sortPercOwned": {"sortPriority": 1, "sortAsc": False}}}
+    if extra: f["players"].update(extra)
+    return {"x-fantasy-filter": json.dumps(f)}
+
+
+def summarize_player(entry, week):
+    pl = entry.get("player", {})
+    own = pl.get("ownership", {})
+    proj = actual = season = None
+    for st in pl.get("stats", []):
+        if st.get("scoringPeriodId") == week and st.get("statSourceId") == 1: proj = st.get("appliedTotal")
+        if st.get("scoringPeriodId") == week and st.get("statSourceId") == 0: actual = st.get("appliedTotal")
+        if st.get("scoringPeriodId") == 0 and st.get("statSourceId") == 0 and st.get("seasonId") == YEAR: season = st.get("appliedTotal")
+    return {"playerId": entry.get("id"), "name": pl.get("fullName"), "pos": POS.get(pl.get("defaultPositionId")),
+            "proTeamId": pl.get("proTeamId"), "injuryStatus": pl.get("injuryStatus"),
+            "percentOwned": own.get("percentOwned"), "percentOwnedChange": own.get("percentChange"),
+            "percentStarted": own.get("percentStarted"), "auctionValueAverage": own.get("auctionValueAverage"),
+            "projected_week": proj, "actual_week": actual, "season_points": season,
+            "onTeamId": entry.get("onTeamId"), "status": entry.get("status")}
+
+
+def free_agents_section(week):
+    out, offset = [], 0
+    while offset < 300:  # gentle: 3 requests max
+        d = get({"view": "kona_player_info", "scoringPeriodId": week},
+                player_filter(["FREEAGENT", "WAIVERS"], 100, offset))
+        rows = d.get("players", []) if isinstance(d, dict) else d
+        out += [summarize_player(r, week) for r in rows]
+        if len(rows) < 100: break
+        offset += 100; time.sleep(1)
+    return out
+
+
+def players_section(week, rostered_ids):
+    """Rostered players with weekly projection + season stats."""
+    ids = list(rostered_ids)
+    out = []
+    for i in range(0, len(ids), 100):
+        d = get({"view": "kona_player_info", "scoringPeriodId": week},
+                player_filter(["ONTEAM"], 100, 0, {"filterIds": {"value": ids[i:i+100]}}))
+        rows = d.get("players", []) if isinstance(d, dict) else d
+        out += [summarize_player(r, week) for r in rows]
+        time.sleep(1)
+    return out
+
+
+def transactions_section(week):
+    out = {"mTransactions2": None, "activity_feed": None}
+    d = get({"view": "mTransactions2", "scoringPeriodId": week})
+    out["mTransactions2"] = d.get("transactions", [])
+    try:
+        f = {"topics": {"filterType": {"value": ["ACTIVITY_TRANSACTIONS"]}, "limit": 100, "limitPerMessageSet": {"value": 100},
+                        "offset": 0, "sortMessageDate": {"sortPriority": 1, "sortAsc": False},
+                        "sortFor": {"sortPriority": 2, "sortAsc": False},
+                        "filterIncludeMessageTypeIds": {"value": [178, 180, 179, 239, 181, 244, 183, 184, 185]}}}
+        a = get({"view": "kona_league_communication"}, {"x-fantasy-filter": json.dumps(f)}, path="/communication/")
+        out["activity_feed"] = a.get("topics", a)
+    except AuthError:
+        raise
+    except Exception as e:
+        PROBLEMS.append(f"activity_feed: {type(e).__name__}")
+    return out
+
+
+def draft_section():
+    d = get({"view": "mDraftDetail"})
+    return need(d, "draftDetail", "mDraftDetail")
+
+
+def pending_section():
+    d = get({"view": "mPendingTransactions"})
+    return d.get("pendingTransactions", d.get("transactions", []))
+
+
+def messages_section():
+    f = {"topics": {"filterType": {"value": ["USER_MESSAGE"]}, "limit": 50, "limitPerMessageSet": {"value": 25}}}
+    d = get({"view": "kona_league_communication"}, {"x-fantasy-filter": json.dumps(f)}, path="/communication/")
+    return d.get("topics", d)
+
+
+def detect_team(teams):
+    if os.environ.get("TEAM_ID"):
+        return int(os.environ["TEAM_ID"]), "env TEAM_ID"
+    swid = SWID.strip().lower()
+    for t in teams or []:
+        if swid and swid in [o.lower() for o in (t.get("owner_ids") or [])]:
+            return t["id"], "matched SWID to team owner"
+    return None, "could not detect"
+
+
+def main():
+    if not (S2 and SWID and LEAGUE_ID):
+        log("Missing ESPN_S2 / SWID / LEAGUE_ID in environment (.env or secrets). Nothing fetched.")
+        sys.exit(1)
+    try:
+        s = step("league", settings_section)
+        if not s:
+            raise AuthError("league settings empty/failed")
+        week = s.get("scoringPeriodId") or 1
+        STATUS["_budget"] = (s.get("waivers") or {}).get("budget")
+        teams = step("teams", teams_section)
+        if not teams:
+            raise AuthError("no teams returned")
+        rosters = step("rosters", roster_section)
+        step("matchups", matchups_section)
+        step("boxscores_current", lambda: boxscores_section(s.get("currentMatchupPeriod") or week))
+        step("free_agents", lambda: free_agents_section(week))
+        ids = {e["playerId"] for r in (rosters or {}).values() for e in r}
+        step("players", lambda: players_section(week, ids))
+        step("transactions", lambda: transactions_section(week))
+        step("draft", draft_section)
+        step("pending_trades", pending_section)
+        step("messages", messages_section)
+    except AuthError as e:
+        STATUS.pop("_budget", None)
+        alert("ESPN cookies expired, refresh them. (fetch auth/empty failure: %s)" % e)
+        sys.exit(2)
+    team_id, how = detect_team(teams)
+    STATUS.pop("_budget", None)
+    save("meta", {"fetched_at_utc": dt.datetime.utcnow().isoformat() + "Z", "year": YEAR, "league_id": LEAGUE_ID,
+                  "scoring_period": week, "my_team_id": team_id, "my_team_detect": how,
+                  "status": STATUS, "problems": PROBLEMS})
+    log(f"my team id: {team_id} ({how}); week {week}")
+    log("problems: " + (", ".join(PROBLEMS) or "none"))
+
+
+if __name__ == "__main__":
+    main()
