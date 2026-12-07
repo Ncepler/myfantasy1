@@ -30,7 +30,8 @@ OUT = ROOT / "data" / LG["slug"] / "latest"
 LEAGUE_ID, YEAR = str(LG["league_id"]), int(LG.get("year") or 2026)
 os.environ.setdefault("TEAM_ID", str(LG.get("team_id") or ""))
 BASE = f"https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/{YEAR}/segments/0/leagues/{LEAGUE_ID}"
-POS = {0: "QB", 2: "RB", 4: "WR", 6: "TE", 16: "D/ST", 17: "K"}
+# defaultPositionId (NOT the same ids as lineup slots)
+POS = {1: "QB", 2: "RB", 3: "WR", 4: "TE", 5: "K", 16: "D/ST"}
 SLOT = {0: "QB", 2: "RB", 3: "RB/WR", 4: "WR", 5: "WR/TE", 6: "TE", 7: "OP", 16: "D/ST",
         17: "K", 20: "BE", 21: "IR", 23: "FLEX"}
 STATUS, PROBLEMS = {}, []
@@ -281,9 +282,9 @@ def pending_section():
 
 
 def messages_section():
-    f = {"topics": {"filterType": {"value": ["USER_MESSAGE"]}, "limit": 50, "limitPerMessageSet": {"value": 25}}}
-    d = get({"view": "kona_league_communication"}, {"x-fantasy-filter": json.dumps(f)}, path="/communication/")
-    return d.get("topics", d)
+    # espn-api style: plain view, no filter header (the filtered form returned HTTP 400)
+    d = get({"view": "kona_league_messageboard"}, path="/communication")
+    return d.get("topicsByType", d)
 
 
 def detect_team(teams):
