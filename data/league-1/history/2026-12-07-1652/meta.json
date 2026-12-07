@@ -1,0 +1,25 @@
+{
+ "fetched_at_utc": "2026-12-07T16:51:58.509524Z",
+ "year": 2026,
+ "league_id": "2147417687",
+ "scoring_period": 13,
+ "my_team_id": 4,
+ "my_team_detect": "env TEAM_ID",
+ "status": {
+  "league": "ok",
+  "teams": "ok",
+  "rosters": "ok",
+  "matchups": "ok",
+  "boxscores_current": "ok",
+  "free_agents": "ok",
+  "players": "ok",
+  "transactions": "ok",
+  "draft": "ok",
+  "pending_trades": "empty",
+  "messages": "failed: HTTPError: 400 Client Error:  for url: https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/2147"
+ },
+ "problems": [
+  "pending_trades: empty",
+  "messages: failed: HTTPError: 400 Client Error:  for url: https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/segments/0/leagues/2147"
+ ]
+}
