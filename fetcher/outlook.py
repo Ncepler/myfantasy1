@@ -131,7 +131,7 @@ def build_lineup(me, rosters, pnext, fa_next, slots, bye, deadline_ms, week):
             if len(rows) + len(picks) >= capacity:
                 d = next((b for b in bench if b["id"] not in drops), None)
                 if d: drops.append(d["id"])
-            picks.append({"slot": o["slot"], "add": f["name"], "add_pos": f["pos"], "add_proj": round(f["projected_week"], 1),
+            picks.append({"slot": o["slot"], "add": f["name"], "add_pos": f["pos"], "add_proj": round(f["projected_week"], 1), "add_team": f.get("proTeamId"),
                           "replaces": o["name"], "gain": round(gain, 1), "kind": "free agent" if f["status"] == "FREEAGENT" else "waiver claim",
                           "drop": d["name"] if d else None, "fills_hole": o["id"] is None})
             taken.add(f["playerId"])
