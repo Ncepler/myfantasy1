@@ -1,0 +1,1110 @@
+{
+ "generated_utc": "2026-12-07T17:25:16.223621Z",
+ "current_week": 13,
+ "next_week": 14,
+ "final_regular_week": 14,
+ "playoff_weeks": [
+  15,
+  17
+ ],
+ "my_team_id": 7,
+ "matchups": {
+  "1": [
+   {
+    "home": 2,
+    "away": 10,
+    "hs": 126.42,
+    "as": 122.62,
+    "winner": "HOME"
+   },
+   {
+    "home": 3,
+    "away": 9,
+    "hs": 142.56,
+    "as": 129.46,
+    "winner": "HOME"
+   },
+   {
+    "home": 5,
+    "away": 4,
+    "hs": 88.26,
+    "as": 118.36,
+    "winner": "AWAY"
+   },
+   {
+    "home": 1,
+    "away": 8,
+    "hs": 96.86,
+    "as": 159.16,
+    "winner": "AWAY"
+   },
+   {
+    "home": 7,
+    "away": 6,
+    "hs": 121.9,
+    "as": 108.7,
+    "winner": "HOME"
+   }
+  ],
+  "2": [
+   {
+    "home": 10,
+    "away": 9,
+    "hs": 94.02,
+    "as": 156.92,
+    "winner": "AWAY"
+   },
+   {
+    "home": 4,
+    "away": 2,
+    "hs": 156.44,
+    "as": 74.06,
+    "winner": "HOME"
+   },
+   {
+    "home": 8,
+    "away": 3,
+    "hs": 114.32,
+    "as": 138.4,
+    "winner": "AWAY"
+   },
+   {
+    "home": 6,
+    "away": 5,
+    "hs": 131.76,
+    "as": 65.28,
+    "winner": "HOME"
+   },
+   {
+    "home": 7,
+    "away": 1,
+    "hs": 124.58,
+    "as": 107.28,
+    "winner": "HOME"
+   }
+  ],
+  "3": [
+   {
+    "home": 4,
+    "away": 10,
+    "hs": 110.38,
+    "as": 96.36,
+    "winner": "HOME"
+   },
+   {
+    "home": 9,
+    "away": 8,
+    "hs": 142.26,
+    "as": 156.44,
+    "winner": "AWAY"
+   },
+   {
+    "home": 2,
+    "away": 6,
+    "hs": 61.62,
+    "as": 110.9,
+    "winner": "AWAY"
+   },
+   {
+    "home": 3,
+    "away": 7,
+    "hs": 125.34,
+    "as": 170.18,
+    "winner": "AWAY"
+   },
+   {
+    "home": 5,
+    "away": 1,
+    "hs": 108.64,
+    "as": 107.84,
+    "winner": "HOME"
+   }
+  ],
+  "4": [
+   {
+    "home": 10,
+    "away": 8,
+    "hs": 145.38,
+    "as": 142.5,
+    "winner": "HOME"
+   },
+   {
+    "home": 6,
+    "away": 4,
+    "hs": 67.2,
+    "as": 111.32,
+    "winner": "AWAY"
+   },
+   {
+    "home": 7,
+    "away": 9,
+    "hs": 136.48,
+    "as": 131.42,
+    "winner": "HOME"
+   },
+   {
+    "home": 1,
+    "away": 2,
+    "hs": 88.86,
+    "as": 110.92,
+    "winner": "AWAY"
+   },
+   {
+    "home": 5,
+    "away": 3,
+    "hs": 105.46,
+    "as": 150.28,
+    "winner": "AWAY"
+   }
+  ],
+  "5": [
+   {
+    "home": 6,
+    "away": 10,
+    "hs": 125.34,
+    "as": 104.14,
+    "winner": "HOME"
+   },
+   {
+    "home": 8,
+    "away": 7,
+    "hs": 133.48,
+    "as": 137.74,
+    "winner": "AWAY"
+   },
+   {
+    "home": 4,
+    "away": 1,
+    "hs": 120.66,
+    "as": 131.74,
+    "winner": "AWAY"
+   },
+   {
+    "home": 9,
+    "away": 5,
+    "hs": 133.1,
+    "as": 144.3,
+    "winner": "AWAY"
+   },
+   {
+    "home": 2,
+    "away": 3,
+    "hs": 137.48,
+    "as": 104.96,
+    "winner": "HOME"
+   }
+  ],
+  "6": [
+   {
+    "home": 10,
+    "away": 7,
+    "hs": 138.2,
+    "as": 108.78,
+    "winner": "HOME"
+   },
+   {
+    "home": 1,
+    "away": 6,
+    "hs": 100.34,
+    "as": 96.12,
+    "winner": "HOME"
+   },
+   {
+    "home": 5,
+    "away": 8,
+    "hs": 71.94,
+    "as": 91.42,
+    "winner": "AWAY"
+   },
+   {
+    "home": 3,
+    "away": 4,
+    "hs": 92.42,
+    "as": 111.86,
+    "winner": "AWAY"
+   },
+   {
+    "home": 2,
+    "away": 9,
+    "hs": 104.08,
+    "as": 106.3,
+    "winner": "AWAY"
+   }
+  ],
+  "7": [
+   {
+    "home": 1,
+    "away": 10,
+    "hs": 108.66,
+    "as": 117.04,
+    "winner": "AWAY"
+   },
+   {
+    "home": 7,
+    "away": 5,
+    "hs": 141.1,
+    "as": 69.82,
+    "winner": "HOME"
+   },
+   {
+    "home": 6,
+    "away": 3,
+    "hs": 127.12,
+    "as": 125.8,
+    "winner": "HOME"
+   },
+   {
+    "home": 8,
+    "away": 2,
+    "hs": 114.22,
+    "as": 132.88,
+    "winner": "AWAY"
+   },
+   {
+    "home": 4,
+    "away": 9,
+    "hs": 91.82,
+    "as": 60.5,
+    "winner": "HOME"
+   }
+  ],
+  "8": [
+   {
+    "home": 10,
+    "away": 5,
+    "hs": 108.76,
+    "as": 121.78,
+    "winner": "AWAY"
+   },
+   {
+    "home": 3,
+    "away": 1,
+    "hs": 112.6,
+    "as": 124.62,
+    "winner": "AWAY"
+   },
+   {
+    "home": 2,
+    "away": 7,
+    "hs": 90.28,
+    "as": 122.28,
+    "winner": "AWAY"
+   },
+   {
+    "home": 9,
+    "away": 6,
+    "hs": 135.46,
+    "as": 100.1,
+    "winner": "HOME"
+   },
+   {
+    "home": 4,
+    "away": 8,
+    "hs": 86.38,
+    "as": 95.38,
+    "winner": "AWAY"
+   }
+  ],
+  "9": [
+   {
+    "home": 3,
+    "away": 10,
+    "hs": 90.4,
+    "as": 113.06,
+    "winner": "AWAY"
+   },
+   {
+    "home": 5,
+    "away": 2,
+    "hs": 120.72,
+    "as": 86.98,
+    "winner": "HOME"
+   },
+   {
+    "home": 1,
+    "away": 9,
+    "hs": 112.58,
+    "as": 99.96,
+    "winner": "HOME"
+   },
+   {
+    "home": 7,
+    "away": 4,
+    "hs": 148.58,
+    "as": 85.78,
+    "winner": "HOME"
+   },
+   {
+    "home": 6,
+    "away": 8,
+    "hs": 93.8,
+    "as": 147.16,
+    "winner": "AWAY"
+   }
+  ],
+  "10": [
+   {
+    "home": 10,
+    "away": 2,
+    "hs": 96.22,
+    "as": 79.42,
+    "winner": "HOME"
+   },
+   {
+    "home": 9,
+    "away": 3,
+    "hs": 85.34,
+    "as": 125.5,
+    "winner": "AWAY"
+   },
+   {
+    "home": 4,
+    "away": 5,
+    "hs": 122.86,
+    "as": 157.96,
+    "winner": "AWAY"
+   },
+   {
+    "home": 8,
+    "away": 1,
+    "hs": 67.6,
+    "as": 120.5,
+    "winner": "AWAY"
+   },
+   {
+    "home": 6,
+    "away": 7,
+    "hs": 113.64,
+    "as": 119.48,
+    "winner": "AWAY"
+   }
+  ],
+  "11": [
+   {
+    "home": 9,
+    "away": 10,
+    "hs": 84.76,
+    "as": 134.26,
+    "winner": "AWAY"
+   },
+   {
+    "home": 2,
+    "away": 4,
+    "hs": 103.52,
+    "as": 100.1,
+    "winner": "HOME"
+   },
+   {
+    "home": 3,
+    "away": 8,
+    "hs": 134.8,
+    "as": 83.94,
+    "winner": "HOME"
+   },
+   {
+    "home": 5,
+    "away": 6,
+    "hs": 99.5,
+    "as": 147.3,
+    "winner": "AWAY"
+   },
+   {
+    "home": 1,
+    "away": 7,
+    "hs": 37.1,
+    "as": 83.14,
+    "winner": "AWAY"
+   }
+  ],
+  "12": [
+   {
+    "home": 10,
+    "away": 4,
+    "hs": 179.02,
+    "as": 175.8,
+    "winner": "HOME"
+   },
+   {
+    "home": 8,
+    "away": 9,
+    "hs": 132.3,
+    "as": 90.74,
+    "winner": "HOME"
+   },
+   {
+    "home": 6,
+    "away": 2,
+    "hs": 131.04,
+    "as": 121.42,
+    "winner": "HOME"
+   },
+   {
+    "home": 7,
+    "away": 3,
+    "hs": 89.62,
+    "as": 115.34,
+    "winner": "AWAY"
+   },
+   {
+    "home": 1,
+    "away": 5,
+    "hs": 72.7,
+    "as": 99.04,
+    "winner": "AWAY"
+   }
+  ],
+  "13": [
+   {
+    "home": 8,
+    "away": 10,
+    "hs": 118.46,
+    "as": 155.52,
+    "winner": "UNDECIDED",
+    "live": true,
+    "p_home": 0.0,
+    "status": "win_away",
+    "rem_home": [],
+    "rem_away": [
+     {
+      "name": "Javonte Williams",
+      "pos": "RB",
+      "team": 6,
+      "mean": 14.9,
+      "when": "12/7 - 8:15 PM EST",
+      "state": "pre"
+     }
+    ]
+   },
+   {
+    "home": 4,
+    "away": 6,
+    "hs": 62.3,
+    "as": 47.0,
+    "winner": "UNDECIDED",
+    "live": true,
+    "p_home": 0.004,
+    "status": "win_away",
+    "rem_home": [],
+    "rem_away": [
+     {
+      "name": "Jaxon Smith-Njigba",
+      "pos": "WR",
+      "team": 26,
+      "mean": 24.9,
+      "when": "12/7 - 8:15 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Dak Prescott",
+      "pos": "QB",
+      "team": 6,
+      "mean": 17.3,
+      "when": "12/7 - 8:15 PM EST",
+      "state": "pre"
+     }
+    ]
+   },
+   {
+    "home": 9,
+    "away": 7,
+    "hs": 72.08,
+    "as": 93.46,
+    "winner": "UNDECIDED",
+    "live": true,
+    "p_home": 0.449,
+    "status": "open",
+    "rem_home": [
+     {
+      "name": "CeeDee Lamb",
+      "pos": "WR",
+      "team": 6,
+      "mean": 20.4,
+      "when": "12/7 - 8:15 PM EST",
+      "state": "pre"
+     }
+    ],
+    "rem_away": []
+   },
+   {
+    "home": 2,
+    "away": 1,
+    "hs": 96.62,
+    "as": 82.56,
+    "winner": "UNDECIDED",
+    "live": true,
+    "p_home": 0.999,
+    "status": "win_home",
+    "rem_home": [
+     {
+      "name": "AJ Barner",
+      "pos": "TE",
+      "team": 26,
+      "mean": 9.5,
+      "when": "12/7 - 8:15 PM EST",
+      "state": "pre"
+     }
+    ],
+    "rem_away": [
+     {
+      "name": "Seahawks D/ST",
+      "pos": "D/ST",
+      "team": 26,
+      "mean": 4.7,
+      "when": "12/7 - 8:15 PM EST",
+      "state": "pre"
+     }
+    ]
+   },
+   {
+    "home": 3,
+    "away": 5,
+    "hs": 70.48,
+    "as": 77.24,
+    "winner": "UNDECIDED",
+    "live": true,
+    "p_home": 0.667,
+    "status": "open",
+    "rem_home": [
+     {
+      "name": "Brandon Aubrey",
+      "pos": "K",
+      "team": 6,
+      "mean": 10.0,
+      "when": "12/7 - 8:15 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Zach Charbonnet",
+      "pos": "RB",
+      "team": 26,
+      "mean": 16.1,
+      "when": "12/7 - 8:15 PM EST",
+      "state": "pre"
+     }
+    ],
+    "rem_away": [
+     {
+      "name": "George Pickens",
+      "pos": "WR",
+      "team": 6,
+      "mean": 14.9,
+      "when": "12/7 - 8:15 PM EST",
+      "state": "pre"
+     }
+    ]
+   }
+  ],
+  "14": [
+   {
+    "home": 10,
+    "away": 6,
+    "hs": 0.0,
+    "as": 0.0,
+    "winner": "UNDECIDED",
+    "proj": true,
+    "mu_home": 117.5,
+    "mu_away": 127.3,
+    "p_home": 0.376
+   },
+   {
+    "home": 7,
+    "away": 8,
+    "hs": 0.0,
+    "as": 0.0,
+    "winner": "UNDECIDED",
+    "proj": true,
+    "mu_home": 105.7,
+    "mu_away": 130.5,
+    "p_home": 0.213
+   },
+   {
+    "home": 1,
+    "away": 4,
+    "hs": 0.0,
+    "as": 0.0,
+    "winner": "UNDECIDED",
+    "proj": true,
+    "mu_home": 105.9,
+    "mu_away": 127.0,
+    "p_home": 0.248
+   },
+   {
+    "home": 5,
+    "away": 9,
+    "hs": 0.0,
+    "as": 0.0,
+    "winner": "UNDECIDED",
+    "proj": true,
+    "mu_home": 101.4,
+    "mu_away": 111.3,
+    "p_home": 0.375
+   },
+   {
+    "home": 3,
+    "away": 2,
+    "hs": 0.0,
+    "as": 0.0,
+    "winner": "UNDECIDED",
+    "proj": true,
+    "mu_home": 108.6,
+    "mu_away": 113.4,
+    "p_home": 0.439
+   }
+  ]
+ },
+ "race": {
+  "teams": [
+   {
+    "id": 7,
+    "name": "Fresca",
+    "p_playoffs": 1.0,
+    "exp_wins": 10.76
+   },
+   {
+    "id": 10,
+    "name": "Commisioners List",
+    "p_playoffs": 1.0,
+    "exp_wins": 8.37
+   },
+   {
+    "id": 6,
+    "name": "bathroom method",
+    "p_playoffs": 0.99,
+    "exp_wins": 7.63
+   },
+   {
+    "id": 8,
+    "name": "Baby Back Gibbs",
+    "p_playoffs": 0.863,
+    "exp_wins": 6.79
+   },
+   {
+    "id": 3,
+    "name": "I Chase Brown Kids",
+    "p_playoffs": 0.816,
+    "exp_wins": 7.11
+   },
+   {
+    "id": 4,
+    "name": "Jaron",
+    "p_playoffs": 0.768,
+    "exp_wins": 6.75
+   },
+   {
+    "id": 5,
+    "name": "Frick Colston Loveland",
+    "p_playoffs": 0.304,
+    "exp_wins": 6.71
+   },
+   {
+    "id": 2,
+    "name": "Jake's Scary Team",
+    "p_playoffs": 0.259,
+    "exp_wins": 6.56
+   },
+   {
+    "id": 1,
+    "name": "Drizzy Drez On Top",
+    "p_playoffs": 0.0,
+    "exp_wins": 5.25
+   },
+   {
+    "id": 9,
+    "name": "Daddy Jonah\u2019s Team",
+    "p_playoffs": 0.0,
+    "exp_wins": 4.07
+   }
+  ],
+  "cut": 6
+ },
+ "my": {
+  "scenarios": [
+   {
+    "w13_win": true,
+    "w14_win": true,
+    "share": 0.117,
+    "p_playoffs": 1.0
+   },
+   {
+    "w13_win": true,
+    "w14_win": false,
+    "share": 0.434,
+    "p_playoffs": 1.0
+   },
+   {
+    "w13_win": false,
+    "w14_win": true,
+    "share": 0.093,
+    "p_playoffs": 1.0
+   },
+   {
+    "w13_win": false,
+    "w14_win": false,
+    "share": 0.356,
+    "p_playoffs": 1.0
+   }
+  ],
+  "by_wins": [
+   {
+    "wins": 10.0,
+    "share": 0.356,
+    "p_playoffs": 1.0
+   },
+   {
+    "wins": 11.0,
+    "share": 0.527,
+    "p_playoffs": 1.0
+   },
+   {
+    "wins": 12.0,
+    "share": 0.117,
+    "p_playoffs": 1.0
+   }
+  ],
+  "w14_win_by_score": [
+   {
+    "lo": 0,
+    "hi": 100,
+    "p_playoffs": 1.0,
+    "n": 249
+   },
+   {
+    "lo": 100,
+    "hi": 115,
+    "p_playoffs": 1.0,
+    "n": 811
+   },
+   {
+    "lo": 115,
+    "hi": 130,
+    "p_playoffs": 1.0,
+    "n": 1383
+   },
+   {
+    "lo": 130,
+    "hi": null,
+    "p_playoffs": 1.0,
+    "n": 1760
+   }
+  ],
+  "rooting": [
+   {
+    "week": "13",
+    "home": 3,
+    "away": 5,
+    "if_home_wins": 1.0,
+    "if_away_wins": 1.0,
+    "swing": 0.0
+   },
+   {
+    "week": "14",
+    "home": 10,
+    "away": 6,
+    "if_home_wins": 1.0,
+    "if_away_wins": 1.0,
+    "swing": 0.0
+   },
+   {
+    "week": "14",
+    "home": 1,
+    "away": 4,
+    "if_home_wins": 1.0,
+    "if_away_wins": 1.0,
+    "swing": 0.0
+   },
+   {
+    "week": "14",
+    "home": 5,
+    "away": 9,
+    "if_home_wins": 1.0,
+    "if_away_wins": 1.0,
+    "swing": 0.0
+   },
+   {
+    "week": "14",
+    "home": 3,
+    "away": 2,
+    "if_home_wins": 1.0,
+    "if_away_wins": 1.0,
+    "swing": 0.0
+   }
+  ],
+  "cut_gap": {
+   "my_pf": 1503.9,
+   "sixth_pf": 1353.0
+  },
+  "sequence": {
+   "mode": "clinched",
+   "steps": [],
+   "facts": []
+  }
+ },
+ "lineup": {
+  "week": 14,
+  "slots": 9,
+  "ready": 7,
+  "status": "red",
+  "headline": "Needs a pickup: TE",
+  "action": "pickups",
+  "not_ready": [
+   {
+    "name": "Trey McBride",
+    "slot": "TE",
+    "reason": "bye week"
+   },
+   {
+    "name": "Tee Higgins",
+    "slot": "WR",
+    "reason": "out"
+   }
+  ],
+  "current": [
+   {
+    "id": 4430807,
+    "name": "Bijan Robinson",
+    "pos": "RB",
+    "slot": "RB",
+    "inj": "ACTIVE",
+    "proj": 18.9,
+    "ready": true,
+    "reason": null
+   },
+   {
+    "id": 4361307,
+    "name": "Trey McBride",
+    "pos": "TE",
+    "slot": "TE",
+    "inj": "ACTIVE",
+    "proj": 0.0,
+    "ready": false,
+    "reason": "bye week"
+   },
+   {
+    "id": 4239993,
+    "name": "Tee Higgins",
+    "pos": "WR",
+    "slot": "WR",
+    "inj": "OUT",
+    "proj": 13.4,
+    "ready": false,
+    "reason": "out"
+   },
+   {
+    "id": 4360310,
+    "name": "Trevor Lawrence",
+    "pos": "QB",
+    "slot": "QB",
+    "inj": "ACTIVE",
+    "proj": 15.7,
+    "ready": true,
+    "reason": null
+   },
+   {
+    "id": 3916148,
+    "name": "Tony Pollard",
+    "pos": "RB",
+    "slot": "RB",
+    "inj": "ACTIVE",
+    "proj": 17.4,
+    "ready": true,
+    "reason": null
+   },
+   {
+    "id": 2976212,
+    "name": "Stefon Diggs",
+    "pos": "WR",
+    "slot": "FLEX",
+    "inj": "ACTIVE",
+    "proj": 10.6,
+    "ready": true,
+    "reason": null
+   },
+   {
+    "id": 4701936,
+    "name": "Matthew Golden",
+    "pos": "WR",
+    "slot": "WR",
+    "inj": "ACTIVE",
+    "proj": 15.7,
+    "ready": true,
+    "reason": null
+   },
+   {
+    "id": 4689936,
+    "name": "Jake Bates",
+    "pos": "K",
+    "slot": "K",
+    "inj": "ACTIVE",
+    "proj": 11.3,
+    "ready": true,
+    "reason": null
+   },
+   {
+    "id": -16002,
+    "name": "Bills D/ST",
+    "pos": "D/ST",
+    "slot": "D/ST",
+    "inj": null,
+    "proj": 6.4,
+    "ready": true,
+    "reason": null
+   }
+  ],
+  "optimal": [
+   {
+    "id": 4360310,
+    "name": "Trevor Lawrence",
+    "pos": "QB",
+    "slot": "QB",
+    "inj": "ACTIVE",
+    "proj": 15.7,
+    "ready": true,
+    "reason": null,
+    "change": ""
+   },
+   {
+    "id": 4430807,
+    "name": "Bijan Robinson",
+    "pos": "RB",
+    "slot": "RB",
+    "inj": "ACTIVE",
+    "proj": 18.9,
+    "ready": true,
+    "reason": null,
+    "change": ""
+   },
+   {
+    "id": 3916148,
+    "name": "Tony Pollard",
+    "pos": "RB",
+    "slot": "RB",
+    "inj": "ACTIVE",
+    "proj": 17.4,
+    "ready": true,
+    "reason": null,
+    "change": ""
+   },
+   {
+    "id": 4701936,
+    "name": "Matthew Golden",
+    "pos": "WR",
+    "slot": "WR",
+    "inj": "ACTIVE",
+    "proj": 15.7,
+    "ready": true,
+    "reason": null,
+    "change": ""
+   },
+   {
+    "id": 2976212,
+    "name": "Stefon Diggs",
+    "pos": "WR",
+    "slot": "WR",
+    "inj": "ACTIVE",
+    "proj": 10.6,
+    "ready": true,
+    "reason": null,
+    "change": ""
+   },
+   {
+    "slot": "TE",
+    "name": null,
+    "pos": "TE",
+    "proj": 0.0,
+    "id": null,
+    "change": ""
+   },
+   {
+    "id": -16002,
+    "name": "Bills D/ST",
+    "pos": "D/ST",
+    "slot": "D/ST",
+    "inj": null,
+    "proj": 6.4,
+    "ready": true,
+    "reason": null,
+    "change": ""
+   },
+   {
+    "id": 4689936,
+    "name": "Jake Bates",
+    "pos": "K",
+    "slot": "K",
+    "inj": "ACTIVE",
+    "proj": 11.3,
+    "ready": true,
+    "reason": null,
+    "change": ""
+   },
+   {
+    "id": 4047650,
+    "name": "DK Metcalf",
+    "pos": "WR",
+    "slot": "FLEX",
+    "inj": "ACTIVE",
+    "proj": 9.7,
+    "ready": true,
+    "reason": null,
+    "change": "new"
+   }
+  ],
+  "current_total": 96.0,
+  "optimal_total": 105.7,
+  "swaps": [
+   {
+    "in": "DK Metcalf",
+    "in_proj": 9.7,
+    "out": "Tee Higgins",
+    "out_proj": 13.4,
+    "out_reason": "out",
+    "slot": "FLEX"
+   }
+  ],
+  "holes": [
+   "TE"
+  ],
+  "pickups": [
+   {
+    "slot": "TE",
+    "add": "Colby Parkinson",
+    "add_pos": "TE",
+    "add_proj": 7.9,
+    "replaces": null,
+    "gain": 7.9,
+    "kind": "free agent",
+    "drop": null,
+    "fills_hole": true
+   },
+   {
+    "slot": "FLEX",
+    "add": "KC Concepcion",
+    "add_pos": "WR",
+    "add_proj": 11.7,
+    "replaces": "DK Metcalf",
+    "gain": 2.0,
+    "kind": "free agent",
+    "drop": "Tyjae Spears",
+    "fills_hole": false
+   }
+  ],
+  "trade": {
+   "recommended": false,
+   "deadline_open": false,
+   "reason": "Free agents and your bench cover it."
+  }
+ },
+ "assumptions": {
+  "remaining_player_sd": {
+   "QB": 7.5,
+   "RB": 6.5,
+   "WR": 7.0,
+   "TE": 5.5,
+   "K": 3.5,
+   "D/ST": 4.5
+  },
+  "team_sd_future_week": 22.0,
+  "lock_threshold": 0.99,
+  "sims": 20000,
+  "notes": "Win >=99% counts as a win. Players never score below 0. Week-14+ scores use ESPN projections, so they are rough."
+ }
+}
