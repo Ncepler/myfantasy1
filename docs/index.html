@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fantasy Assistant</title>
+<style>
+body{font:15px/1.4 system-ui,sans-serif;margin:0;background:#0f1115;color:#e6e6e6}
+nav{display:flex;gap:4px;background:#171a21;padding:8px 8px 0;position:sticky;top:0;overflow-x:auto}
+nav button{background:#232733;color:#aaa;border:0;padding:10px 16px;border-radius:8px 8px 0 0;font-size:15px;cursor:pointer;white-space:nowrap}
+nav button.on{background:#0f1115;color:#fff;font-weight:600}
+main{padding:12px;max-width:900px;margin:auto}
+table{border-collapse:collapse;width:100%;margin:8px 0 18px;font-size:14px}
+th,td{padding:6px 8px;border-bottom:1px solid #2a2f3a;text-align:left}th{color:#9aa}
+.alert{background:#5a1d1d;border-left:4px solid #e55;padding:8px 12px;margin:8px 0;border-radius:4px}
+.muted{color:#889}h2{margin:18px 0 4px}pre{white-space:pre-wrap}
+</style></head><body>
+<nav id="tabs"></nav><main id="view">Loading…</main>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script>
+const J=async p=>{try{const r=await fetch(p,{cache:'no-store'});return r.ok?await r.json():null}catch(e){return null}};
+const T=async p=>{try{const r=await fetch(p,{cache:'no-store'});return r.ok?await r.text():null}catch(e){return null}};
+const tbl=(h,rows)=>`<table><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr>${rows.map(r=>`<tr>${r.map(c=>`<td>${c??''}</td>`).join('')}</tr>`).join('')}</table>`;
+async function show(l,btn){
+ document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b===btn));
+ const v=document.getElementById('view');v.innerHTML='Loading…';
+ const b=`data/${l.slug}/latest/`;
+ const [meta,teams,ros,fa]=await Promise.all(['meta','teams','rosters','free_agents'].map(n=>J(b+n+'.json')));
+ const md=await T(`dashboards/${l.slug}.md`);
+ let h=`<h2>${l.name}</h2>`;
+ if(!meta){v.innerHTML=h+'<p class="muted">No data yet. Run the fetch workflow.</p>';return}
+ h+=`<p class="muted">Data fetched ${meta.fetched_at_utc} (UTC), week ${meta.scoring_period}</p>`;
+ if(meta.problems&&meta.problems.length)h+=`<div class="alert">Fetch issues: ${meta.problems.join('; ')}</div>`;
+ if(md)h+=marked.parse(md);
+ if(teams){const mine=meta.my_team_id;
+  h+='<h2>Standings</h2>'+tbl(['Team','Owner','W-L-T','PF','PA'],[...teams].sort((a,b)=>(b.record.wins-a.record.wins)||(b.record.pointsFor-a.record.pointsFor)).map(t=>[(t.id===mine?'⭐ ':'')+t.name,(t.owners||[]).join(', '),`${t.record.wins}-${t.record.losses}-${t.record.ties}`,t.record.pointsFor,t.record.pointsAgainst]))}
+ if(ros&&meta.my_team_id!=null)h+='<h2>My roster</h2>'+tbl(['Slot','Player','Pos','Injury'],(ros[meta.my_team_id]||[]).map(p=>[p.lineupSlot,p.name,p.pos,p.injuryStatus||'']));
+ if(fa)h+='<h2>Top free agents (by ownership)</h2>'+tbl(['Player','Pos','Own%','Proj'],fa.slice(0,15).map(p=>[p.name,p.pos,p.percentOwned?.toFixed(1),p.projected_week?.toFixed?.(1)]));
+ v.innerHTML=h}
+(async()=>{const L=await J('leagues.json');const nav=document.getElementById('tabs');
+ L.forEach((l,i)=>{const b=document.createElement('button');b.textContent=l.name;b.onclick=()=>show(l,b);nav.appendChild(b);if(i===0)show(l,b)})})();
+</script></body></html>
