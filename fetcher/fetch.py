@@ -256,6 +256,34 @@ def players_section(week, rostered_ids):
     return out
 
 
+def history_section(week, ids):
+    """Week-by-week projected vs actual points for the given players (kona_playercard, like espn-api's player_info)."""
+    ids = [i for i in ids if i is not None]
+    out = {}
+    for i in range(0, len(ids), 50):
+        f = {"players": {"filterIds": {"value": ids[i:i + 50]},
+                         "filterStatsForTopScoringPeriodIds": {"value": week, "additionalValue": [f"00{YEAR}", f"10{YEAR}"]}}}
+        d = get({"view": "kona_playercard"}, {"x-fantasy-filter": json.dumps(f)})
+        for entry in (d.get("players", []) if isinstance(d, dict) else d):
+            pl = entry.get("player", {})
+            w = {}
+            for st in pl.get("stats", []):
+                sp = st.get("scoringPeriodId") or 0
+                if st.get("seasonId") != YEAR or st.get("statSplitTypeId") != 1 or not (1 <= sp <= week):
+                    continue
+                row = w.setdefault(str(sp), [None, None])
+                if st.get("statSourceId") == 1: row[0] = round(st.get("appliedTotal") or 0, 2)
+                if st.get("statSourceId") == 0: row[1] = round(st.get("appliedTotal") or 0, 2)
+            out[str(entry.get("id") or pl.get("id"))] = {"name": pl.get("fullName"), "pos": POS.get(pl.get("defaultPositionId")),
+                                                       "team": pl.get("proTeamId"), "w": w}
+        time.sleep(1)
+    if not out:
+        return out
+    if not any(v["w"] for v in out.values()):
+        PROBLEMS.append("player_history: no weekly stats in response")
+    return out
+
+
 def transactions_section(week):
     out = {"mTransactions2": None, "activity_feed": None}
     d = get({"view": "mTransactions2", "scoringPeriodId": week})
@@ -327,6 +355,12 @@ def main():
         nxt = min(week + 1, s.get("finalScoringPeriod") or week + 1)
         step("players_next", lambda: players_section(nxt, ids))
         step("free_agents_next", lambda: free_agents_section(nxt))
+        # history for every rostered player + the best few free agents at each position
+        fa_n = json.loads((OUT / "free_agents_next.json").read_text()) if (OUT / "free_agents_next.json").exists() else []
+        fa_ids = []
+        for pos in POS.values():
+            fa_ids += [p["playerId"] for p in sorted([p for p in fa_n if p["pos"] == pos], key=lambda p: -(p["projected_week"] or 0))[:6]]
+        step("player_history", lambda: history_section(week, list(ids) + fa_ids))
         step("transactions", lambda: transactions_section(week))
         step("draft", draft_section)
         step("pending_trades", pending_section)
