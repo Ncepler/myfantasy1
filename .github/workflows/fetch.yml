@@ -37,7 +37,7 @@ jobs:
             find "$d/history" -mindepth 1 -maxdepth 1 -type d -mtime +42 -exec rm -rf {} +
           done
           mkdir -p docs/data && rm -rf docs/data/* && cp -r data/* docs/data/ 2>/dev/null || true
-          rm -rf docs/data/*/history; cp leagues.json docs/leagues.json
+          rm -rf docs/data/*/history; cp leagues.json docs/leagues.json; mkdir -p docs/dashboards && cp dashboards/*.md docs/dashboards/
       - name: Commit data
         if: always()
         run: |
