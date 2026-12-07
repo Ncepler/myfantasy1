@@ -293,6 +293,10 @@ def detect_team(teams):
     for t in teams or []:
         if swid and swid in [o.lower() for o in (t.get("owner_ids") or [])]:
             return t["id"], "matched SWID to team owner"
+    hint = (LG.get("team_name") or "").lower()
+    for t in teams or []:
+        if hint and hint in (t.get("name") or "").lower():
+            return t["id"], "matched team name hint"
     return None, "could not detect"
 
 
