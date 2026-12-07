@@ -16,9 +16,19 @@ except ImportError:
     pass
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "data" / "latest"
 S2, SWID = os.environ.get("ESPN_S2", ""), os.environ.get("SWID", "")
-LEAGUE_ID, YEAR = os.environ.get("LEAGUE_ID", ""), int(os.environ.get("YEAR") or 2026)
+LEAGUES = json.loads((ROOT / "leagues.json").read_text())
+_slug = sys.argv[1] if len(sys.argv) > 1 else None
+if _slug is None:  # no arg: run every league in its own process
+    import subprocess
+    rc = 0
+    for lg in LEAGUES:
+        rc = max(rc, subprocess.call([sys.executable, __file__, lg["slug"]]))
+    sys.exit(rc)
+LG = next(l for l in LEAGUES if l["slug"] == _slug)
+OUT = ROOT / "data" / LG["slug"] / "latest"
+LEAGUE_ID, YEAR = str(LG["league_id"]), int(LG.get("year") or 2026)
+os.environ.setdefault("TEAM_ID", str(LG.get("team_id") or ""))
 BASE = f"https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/{YEAR}/segments/0/leagues/{LEAGUE_ID}"
 POS = {0: "QB", 2: "RB", 4: "WR", 6: "TE", 16: "D/ST", 17: "K"}
 SLOT = {0: "QB", 2: "RB", 3: "RB/WR", 4: "WR", 5: "WR/TE", 6: "TE", 7: "OP", 16: "D/ST",
@@ -86,7 +96,7 @@ def need(d, key, where):
 
 
 def alert(msg):
-    dash = ROOT / "DASHBOARD.md"
+    dash = ROOT / "DASHBOARD.md"  # ALERT lines go to the root dashboard
     old = dash.read_text() if dash.exists() else "# Fantasy Dashboard\n"
     line = f"> **ALERT ({dt.datetime.utcnow():%Y-%m-%d %H:%M} UTC):** {msg}\n"
     lines = [l for l in old.splitlines(True) if not l.startswith("> **ALERT")]
@@ -287,8 +297,8 @@ def detect_team(teams):
 
 
 def main():
-    if not (S2 and SWID and LEAGUE_ID):
-        log("Missing ESPN_S2 / SWID / LEAGUE_ID in environment (.env or secrets). Nothing fetched.")
+    if not (S2 and SWID):
+        log("Missing ESPN_S2 / SWID in environment (.env or secrets). Nothing fetched.")
         sys.exit(1)
     try:
         s = step("league", settings_section)
