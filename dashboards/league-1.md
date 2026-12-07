@@ -4,40 +4,45 @@
 
 > **TIME-SENSITIVE: trade deadline is Wed Dec 9, 12:00 PM ET.** Send offers by Tuesday.
 
-_Updated 2026-12-07 16:55 UTC from ESPN data. Outside news not verified. Full reasoning: [report](../reports/league-1/2026-12-07-monday.md)._
+_Monday recap. ESPN data from 2026-12-07 19:03 UTC (2:03 PM ET). Lamb's status unverified. Full reasoning: [report](../reports/league-1/2026-12-07-monday.md)._
 
 ## Right now (week 13)
-Down **98.1 to 99.5** vs Blake Corum. His CeeDee Lamb plays tonight (MNF, Cowboys at Seahawks, 8:15 PM ET). I'm very likely to lose (about 95%). My lineup is locked.
+**Lost, about 99%.** 98.1 vs Blake Corum's 99.5. I have nobody left; he has CeeDee Lamb tonight. I'll be 6-7.
 
-## Start/Sit, week 14 (vs Chuck, 3-9)
+## Playoff odds: about 11% (model)
+I must **beat Chuck in week 14**, ideally with **130+** (points tiebreak; I'm 17 behind seed 6). I also need help:
+- Tonight: Keenan holds off Noah's Nifty (Javonte Williams under ~13.4)
+- Week 14: Blake Corum beats Noah's Nifty, Garr Bears beat Keenan, Jamarican beats "5"
+
+## Start/Sit, week 14 (vs Chuck; I'm about 45% to win)
 | Slot | Player | Proj | Conf | Why |
 |---|---|---|---|---|
-| QB | Lawrence | 15.7 | High | Prescott shows 0.0 (likely bye) |
-| RB | Warren | 12.9 | Med | |
-| RB | Mason | 10.2 | Med | Sampson 9.3 is close |
+| QB | Lawrence | 15.4 | High | Prescott 0.0 (bye?) |
+| RB | Warren | 11.5 | Med | |
+| RB | Mason | 9.3 | Med | Sampson close |
 | WR | St. Brown | 21.0 | High | |
-| WR | **Flowers** | 14.3 | Med | Start over Jeudy 5.4 (+9) |
-| TE | LaPorta | 11.6 | Med | |
-| FLEX | Likely | 11.0 | Med | |
-| K | Dicker | 9.9 | Med | |
-| D/ST | Bills or Seahawks | 6.4 / 8.0 | Low | See waivers |
+| WR | **Flowers** | 13.9 | Med | Over Jeudy, +7.7 |
+| TE | Likely | 11.0 | Med | |
+| FLEX | LaPorta | 10.4 | Med | |
+| K | Dicker | 10.0 | Med | Sanders +1.4 |
+| D/ST | Bills | 6.9 | Low | Seahawks +1.6 |
 
-Out: Skattebo (OUT), Love (IR). Dowdle is QUESTIONABLE. Chuck's score hinges on Gibbs (QUESTIONABLE).
+Chuck's score hinges on Gibbs (QUESTIONABLE, proj 30).
 
-## Waiver targets
-1. Add Seahawks D/ST (8.0), drop Juwan Johnson. Low confidence, small gain. Free agent, instant.
-2. Nothing at RB beats Mason.
+## Waiver targets (free agents, instant)
+1. Seahawks D/ST, drop Bateman (+1.6)
+2. K Jason Sanders, drop Juwan Johnson (+1.4)
 
 ## Trade ideas
-- **Garr Bears:** Prescott for **Omarion Hampton** (RB 16.0). Fallback: Prescott for D'Andre Swift.
-- **Mix' and Cook:** Prescott for James Cook. Fallback: Etienne or Harvey.
-- Avoid team "5" (direct playoff rival).
-- Bo Nix (QB, free) covers the QB spot if Prescott leaves.
+- **Garr Bears:** Prescott for **Hampton** (RB 16.0); fallback Swift
+- **Mix' and Cook:** Prescott for Cook; fallback Etienne or Harvey
+- Avoid rivals East Hills and "5" unless both fail
 
-## League activity
-1 trade accepted and upheld around Dec 2 (details not exposed by ESPN). 5 trade offers declined this week. 15+ adds/drops.
+## League activity (since Nov 30)
+- **Trade Dec 2:** LosPollosTv got Pickens and Pollard; East Hills got McCaffrey
+- 5 offers declined. Adds: Cousins, Mayfield, McCarthy, Ridley, Darnold
 
-## Standings
+## Standings (before week 13 is final)
 | # | Team | W-L | PF |
 |---|---|---|---|
 | 1 | Jonah And Friends | 8-4 | 1516 |
@@ -53,4 +58,4 @@ Out: Skattebo (OUT), Love (IR). Dowdle is QUESTIONABLE. Chuck's score hinges on 
 | 11 | Garr Bears | 4-8 | 1356 |
 | 12 | Chuck | 3-9 | 1290 |
 
-Top 6 make the playoffs (weeks 15-17); tiebreak is total points. Week 14 is the last regular-season week. Odds are low (my guess, under 25%).
+Top 6 make the playoffs (weeks 15-17). Week 14 is the last regular-season week.
