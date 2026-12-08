@@ -63,6 +63,7 @@ Respect actual roster slot rules from league settings (flex eligibility, number 
 - Only recommend a move with a real edge, not a 1-point projection bump. Backtested on this season: a 0-2 point projection gap is a coin flip (54%). Lineup swap: the new player must outscore the old one at least 60% of the time; pickup: at least 65%, and never drop a player who scores more per game over the season than the one you add (unless filling an empty slot). outlook.json lineup.swaps[].p, pickups[].p and close_calls hold these numbers; say "toss-up" for anything below the bar.
 - Waivers: best available adds, who to drop, FAAB bid suggestion if FAAB is used, and priority order.
 - Trades: first read the trade deadline from settings. If it has passed, say so and skip trades. Otherwise compare every team's roster against mine: find positions where I am thin and they have surplus, and the reverse. Prefer trades that help both sides on paper, since another human has to accept. Give the exact proposal, why they might say yes, my downside, and a fallback. Account for standings (who is contending versus out of the race).
+- outlook.json lineup.trades_by_team has the model's best 1-for-1, 2-for-1 and 1-for-2 ideas per team (week-14 win chance, rest-of-season lineup points per game for both sides, and a fairness check on how the other manager would see it). Start from these; the website's Trade tab lets me build and compare my own.
 - Never suggest anything I cannot actually execute under league rules.
 
 ## Dashboard (DASHBOARD.md) sections

@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-08T07:15:54.933719Z",
+ "generated_utc": "2026-12-08T16:52:29.399615Z",
  "current_week": 13,
  "next_week": 14,
  "final_regular_week": 14,
@@ -780,6 +780,7 @@
     "reason": null,
     "ppg": 18.5,
     "games": 11,
+    "av": 23.113000000000003,
     "change": ""
    },
    {
@@ -795,6 +796,7 @@
     "reason": null,
     "ppg": 20.4,
     "games": 11,
+    "av": 47.715,
     "change": ""
    },
    {
@@ -810,6 +812,7 @@
     "reason": null,
     "ppg": 15.1,
     "games": 11,
+    "av": 19.740000000000002,
     "change": ""
    },
    {
@@ -825,6 +828,7 @@
     "reason": null,
     "ppg": 16.4,
     "games": 11,
+    "av": 23.685000000000002,
     "change": ""
    },
    {
@@ -840,6 +844,7 @@
     "reason": null,
     "ppg": 13.3,
     "games": 10,
+    "av": 14.354999999999999,
     "change": ""
    },
    {
@@ -864,6 +869,7 @@
     "reason": null,
     "ppg": 6.7,
     "games": 10,
+    "av": 7.2250000000000005,
     "change": ""
    },
    {
@@ -879,6 +885,7 @@
     "reason": null,
     "ppg": 9.3,
     "games": 11,
+    "av": 11.115,
     "change": ""
    },
    {
@@ -894,6 +901,7 @@
     "reason": null,
     "ppg": 9.7,
     "games": 11,
+    "av": 12.395,
     "change": "new"
    }
   ],
@@ -1042,6 +1050,8 @@
     "why_not": "beats Trevor Lawrence only 55% of the time"
    }
   ],
+  "trades_by_team": {},
+  "p_now": 0.189,
   "method": "ESPN projection (most accurate of the methods backtested on this season). A move is recommended only if the new player outscores the old one at least 60% of the time (lineup swap) or 65% (pickup), using how far real scores landed from projections this season."
  },
  "assumptions": {

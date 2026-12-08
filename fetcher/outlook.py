@@ -118,7 +118,8 @@ def team_rows(t, rosters, PN, bye, H, upto):
         out.append(dict(id=e["playerId"], name=e["name"], pos=pos_of(e), slot=e["lineupSlot"], inj=e["injuryStatus"], team=e.get("proTeamId"),
                         proj=round(pr, 1), adj=round(a, 1), ready=reason is None, reason=reason,
                         value=max(pr, (p.get("season_points") or 0) / 13.0), season=p.get("season_points") or 0,
-                        ppg=(ps or {}).get("avg") or 0.0, games=(ps or {}).get("games") or 0))
+                        ppg=(ps or {}).get("avg") or 0.0, games=(ps or {}).get("games") or 0,
+                        av=(p.get("season_points") or 0) / 10 + 0.5 * (p.get("auctionValueAverage") or 0)))
     return out
 
 
@@ -225,39 +226,72 @@ def build_lineup(me, opp, rosters, PN, fa_next, slots, bye, deadline_ms, week, H
         base = t2
     pick_gain = round(sum(p_["gain"] for p_ in picks), 1)
 
-    # trade ideas (only while the deadline is open): 1-for-1, my bench player for one of theirs
+    # trade ideas (only while the deadline is open): 1-for-1, 2-for-1 and 1-for-2 with every team.
+    # Judged two ways: this week (best lineup totals -> win chance) and the rest of the season (points per game played).
     deadline_open = bool(deadline_ms) and deadline_ms > time.time() * 1000
-    trades = []
+    trades, by_team = [], {}
+    from itertools import combinations
+
+    def ros_total(rws):
+        """Best lineup using each player's season points per game (healthy players, IR excluded)."""
+        pool = [dict(r, adj=r["ppg"], ready=True) for r in rws if r["slot"] != "IR" and r.get("reason") != "on IR"]
+        return optimize(pool, slots)[2]
+    my_ros0 = ros_total(rows)
+
+    def perceived(side):
+        """How a manager tends to value a package: season points plus name value; a second player counts half."""
+        v = sorted((x["av"] for x in side), reverse=True)
+        return v[0] + 0.5 * sum(v[1:]) if v else 0.0
+    def wp(total):
+        return phi((total - opp_total) / (TEAM_SD * math.sqrt(2))) if opp_total is not None else None
+    p_now = wp(opt_total)
     if deadline_open:
-        give_pool = [r for r in rows if r["slot"] != "IR" and r["id"] not in used and r["season"] > 0]
+        give_pool = [r for r in rows if r["slot"] != "IR" and r["games"] > 0]
+        gives = [(b,) for b in give_pool] + list(combinations(sorted(give_pool, key=lambda r: -r["ppg"])[:10], 2))
         for t in T:
             if t == me: continue
             their = team_rows(t, rosters, PN, bye, H, upto)
             _, _, their_base = optimize(their, slots)
-            for g in their:
-                if not g["ready"] or g["adj"] <= 0: continue
-                for b in give_pool:
-                    mine2 = [r for r in rows if r["id"] != b["id"]] + [dict(g, slot="BE")]
-                    _, _, m2 = optimize(mine2, slots)
+            their_ros0 = ros_total(their)
+            pool = [g for g in their if g["slot"] != "IR" and g["games"] > 0]
+            gets = [(g,) for g in pool] + [c for c in combinations(sorted(pool, key=lambda r: -r["ppg"])[:10], 2)]
+            cands = []
+            for give in gives:
+                gid = {x["id"] for x in give}
+                for get in gets:
+                    if len(give) == 2 and len(get) == 2: continue
+                    mine2 = [r for r in rows if r["id"] not in gid] + [dict(g, slot="BE") for g in get]
+                    _, u2, m2 = optimize(mine2, slots)
                     my_gain = m2 - opt_total
-                    if my_gain < 4: continue
-                    their2 = [r for r in their if r["id"] != g["id"]] + [dict(b, slot="BE")]
-                    _, _, t2 = optimize(their2, slots)
+                    ros = ros_total(mine2) - my_ros0
+                    if (my_gain < 2 and not (ros >= 2 and my_gain >= -0.5)) or ros < -2: continue
+                    their2 = [r for r in their if r["id"] not in {g["id"] for g in get}] + [dict(x, slot="BE") for x in give]
+                    _, tu2, t2 = optimize(their2, slots)
                     their_gain = t2 - their_base
-                    fair = (b["season"] + 1) / (g["season"] + 1)
-                    if their_gain < -3 or fair < 0.7: continue
-                    score = my_gain + 0.5 * their_gain + 3 * min(fair, 1.3)
-                    trades.append({"team": t, "give": b["name"], "give_pos": b["pos"], "give_team": b["team"], "get": g["name"], "get_pos": g["pos"],
-                                   "get_team": g["team"], "my_gain": round(my_gain, 1), "their_gain": round(their_gain, 1),
-                                   "fair": round(fair, 2), "rival": 0.05 < race_p.get(t, 0) < 0.95, "score": score,
-                                   "p_after": round(phi((m2 - opp_total) / (TEAM_SD * math.sqrt(2))), 3) if opp_total is not None else None})
-        trades.sort(key=lambda x: -x["score"])
-        seen, top = set(), []
-        for x in trades:
-            if x["team"] in seen or x["get"] in {y["get"] for y in top}: continue
-            seen.add(x["team"]); top.append(x)
-            if len(top) == 3: break
-        trades = top
+                    their_ros = ros_total(their2) - their_ros0
+                    fair = perceived(give) / max(perceived(get), 0.1)
+                    if their_gain < -3 or their_ros < -1 or fair < 0.85: continue
+                    pa = wp(m2)
+                    dp = (pa - p_now) if pa is not None else my_gain / 40
+                    score = 100 * dp + 0.6 * ros + 0.5 * their_ros + 0.3 * their_gain + 4 * min(fair, 1.2)
+                    cands.append({"team": t, "give": [x["name"] for x in give], "give_ids": [x["id"] for x in give],
+                                  "get": [g["name"] for g in get], "get_ids": [g["id"] for g in get],
+                                  "give_pos": "/".join(x["pos"] for x in give), "get_pos": "/".join(g["pos"] for g in get),
+                                  "my_gain": round(my_gain, 1), "their_gain": round(their_gain, 1), "ros": round(ros, 1), "their_ros": round(their_ros, 1),
+                                  "p_after": round(pa, 3) if pa is not None else None, "fair": round(fair, 2), "rival": 0.05 < race_p.get(t, 0) < 0.95, "score": round(score, 2)})
+            cands.sort(key=lambda x: -x["score"])
+            top, seen = [], set()
+            for x in cands:
+                k = tuple(x["get_ids"])
+                if k in seen: continue
+                seen.add(k); top.append(x)
+                if len(top) == 3: break
+            by_team[str(t)] = top
+            trades += top[:1]
+        trades = sorted([x for x in trades if x["my_gain"] >= 3], key=lambda x: -x["score"])[:3]
+        # keep the old single-name fields the page already reads
+        for x in [y for v in by_team.values() for y in v]:
+            x["give_team"] = None; x["get_team"] = None
 
     not_ready = [r for r in starters if not r["ready"]]
     unfixed = [h for h in holes if not any(p_["fills_hole"] and (p_["slot"] == h or h == "FLEX") for p_ in picks)]
@@ -286,7 +320,7 @@ def build_lineup(me, opp, rosters, PN, fa_next, slots, bye, deadline_ms, week, H
             "swaps": swaps, "holes": holes, "pickups": picks, "pickup_gain": pick_gain, "trade": trade, "trades": trades,
             "matchup": {"opp": opp, "my_best": round(opt_total, 1), "opp_best": round(opt_total if opp_total is None else opp_total, 1),
                         "p_win": round(p_win, 3) if p_win is not None else None, "target": TARGET, "short": short, "short_by": short_by, "fix": fix},
-            "close_calls": close,
+            "close_calls": close, "trades_by_team": by_team, "p_now": round(p_now, 3) if p_now is not None else None,
             "method": "ESPN projection (most accurate of the methods backtested on this season). A move is recommended only if the new player outscores the old one at least 60% of the time (lineup swap) or 65% (pickup), using how far real scores landed from projections this season."}
 
 
@@ -492,6 +526,27 @@ def run(slug):
                 row.update(proj=True, mu_home=round(mu[h], 1), mu_away=round(mu[a], 1), p_home=round(phi((mu[h] - mu[a]) / (TEAM_SD * math.sqrt(2))), 3))
             rows.append(row)
         mw[wk] = rows
+    # everything the page's trade tool needs to re-run the lineup math in the browser
+    try:
+        opp_of = {}
+        for g in weeks.get(NXT, []):
+            opp_of[g["home"]["teamId"]] = g["away"]["teamId"]; opp_of[g["away"]["teamId"]] = g["home"]["teamId"]
+        keep = ("id", "name", "pos", "team", "slot", "proj", "ready", "reason", "ppg", "games", "av", "inj")
+        sc = [x for x in (my or {}).get("scenarios", []) if x.get("p_playoffs") is not None and x.get("share")]
+        def pin(win):
+            v = [x for x in sc if x["w14_win"] == win]
+            tot = sum(x["share"] for x in v)
+            return round(sum(x["share"] * x["p_playoffs"] for x in v) / tot, 3) if tot else None
+        tdata = {"week": NXT, "me": me, "slots": slots, "team_sd": TEAM_SD, "miss_sd": MISS_SD,
+                 "deadline": (league.get("trade") or {}).get("deadlineDate"), "opp_of": {str(k_): v for k_, v in opp_of.items()},
+                 "p_in_if_win": pin(True), "p_in_if_lose": pin(False),
+                 "race": {str(r["id"]): r["p_playoffs"] for r in race["teams"]},
+                 "teams": {str(t): [{k_: (round(v, 2) if isinstance(v, float) else v) for k_, v in r.items() if k_ in keep}
+                                    for r in team_rows(t, rosters, PN, gN["bye"], H, W - 1)] for t in T}}
+        (d / "trade.json").write_text(json.dumps(tdata))
+    except Exception:
+        import traceback; traceback.print_exc()
+
     out = {"generated_utc": dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).isoformat() + "Z", "current_week": W, "next_week": NXT, "final_regular_week": FINAL,
            "playoff_weeks": [FINAL + 1, league.get("finalScoringPeriod") or FINAL + 3], "my_team_id": me, "matchups": mw, "race": race, "my": my, "lineup": my_lineup,
            "assumptions": {"remaining_player_sd": SD_POS, "team_sd_future_week": TEAM_SD, "lock_threshold": LOCK, "sims": N,

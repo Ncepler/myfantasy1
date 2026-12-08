@@ -207,6 +207,23 @@ tr.hole td{color:var(--bad);font-weight:650}
 .tr{border-top:1px solid var(--line);padding:10px 0}
 .tr .gv{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center}
 .tr .gv div:last-child{text-align:right}
+
+.tm{display:flex;gap:6px;overflow-x:auto;padding:2px 0 6px;scrollbar-width:none}.tm::-webkit-scrollbar{display:none}
+.tm button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:8px 12px;min-height:44px;font:inherit;font-size:14px;cursor:pointer;text-align:left}
+.tm button small{display:block;color:var(--mute);font-size:11px}
+.tm button[aria-pressed=true]{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.pk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}.pk>div{min-width:0}
+.pk h4{margin:0 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--mute)}
+.pr{display:flex;align-items:center;gap:6px;width:100%;min-width:0;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:7px 8px;margin:0 0 5px;font:inherit;font-size:13px;text-align:left;cursor:pointer;min-height:44px}
+.pr[aria-pressed=true]{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,var(--card))}
+.pr .bx{flex:none;width:16px;height:16px;border-radius:4px;border:1.5px solid var(--mute);display:grid;place-items:center;font-size:11px;color:#fff}
+.pr[aria-pressed=true] .bx{background:var(--accent);border-color:var(--accent)}
+.pr .nm2{flex:1;min-width:0;white-space:normal;overflow-wrap:anywhere;line-height:1.25}
+.pr .v{font-variant-numeric:tabular-nums;color:var(--mute);font-size:12px;text-align:right}
+.vd{display:flex;gap:10px;align-items:flex-start}
+.vd .big{font-size:20px;font-weight:700}
+.dv text{font-size:11px;fill:var(--mute);font-variant-numeric:tabular-nums}.dv .lb{fill:var(--ink)}
+.cmpt{width:100%;font-size:13px}.cmpt td,.cmpt th{padding:6px 4px}
 </style>
 </head>
 <body>
@@ -259,8 +276,8 @@ const clinch={PLAYOFFS:['Playoffs ✓','good'],TOP_SEED_BYE:['#1 seed + bye','go
 async function load(l){
   if(cache[l.slug])return cache[l.slug];
   const b=`data/${l.slug}/latest/`;
-  const [meta,teams,ros,pn,league,md,out,perf]=await Promise.all([J(b+'meta.json'),J(b+'teams.json'),J(b+'rosters.json'),J(b+'players_next.json'),J(b+'league.json'),TX(`dashboards/${l.slug}.md`),J(b+'outlook.json'),J(b+'performance.json')]);
-  return cache[l.slug]={meta,teams,ros,pn,league,md,out,perf};
+  const [meta,teams,ros,pn,league,md,out,perf,trade]=await Promise.all([J(b+'meta.json'),J(b+'teams.json'),J(b+'rosters.json'),J(b+'players_next.json'),J(b+'league.json'),TX(`dashboards/${l.slug}.md`),J(b+'outlook.json'),J(b+'performance.json'),J(b+'trade.json')]);
+  return cache[l.slug]={meta,teams,ros,pn,league,md,out,perf,trade};
 }
 
 /* ---------- helpers ---------- */
@@ -357,9 +374,9 @@ function checkView(d){
     else h+=`<div class="act"><span class="ico">+</span><div><b>No clear pickup</b><div class="muted">No free agent beats your starter often enough to be worth a move</div></div></div>`;
     if(L.trades?.length){
       h+=`<div class="muted" style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin:14px 0 2px">Trades to propose</div>`;
-      L.trades.forEach(x=>{h+=`<div class="tr"><div class="gv"><div><span class="muted" style="font-size:12px">You give</span><br><b>${esc(x.give)}</b> ${tag(x.give_pos,x.give_team)}</div><span class="muted">⇄</span><div><span class="muted" style="font-size:12px">You get</span><br><b>${esc(x.get)}</b> ${tag(x.get_pos,x.get_team)}</div></div>
+      L.trades.forEach(x=>{h+=`<div class="tr"><div class="gv"><div><span class="muted" style="font-size:12px">You give</span><br><b>${[].concat(x.give).map(esc).join(' + ')}</b> <span class="pm">${esc(x.give_pos)}</span></div><span class="muted">⇄</span><div><span class="muted" style="font-size:12px">You get</span><br><b>${[].concat(x.get).map(esc).join(' + ')}</b> <span class="pm">${esc(x.get_pos)}</span></div></div>
         <div class="muted" style="font-size:13px;margin-top:6px">To ${nm(T,x.team)} · you <b style="color:var(--ink)">${plus(x.my_gain)}</b> this week${x.p_after!=null?` (win chance ${pct(M.p_win)} → <b style="color:var(--ink)">${pct(x.p_after)}</b>)`:''} · them ${plus(x.their_gain)}${x.fair>=1?' · they get more season points':''}${x.rival?' · <span class="badge warn">playoff rival</span>':''}</div></div>`});
-      h+=`<p class="note">1-for-1 swaps of your bench for their players. You'd still have to send these in the ESPN app.</p>`;
+      h+=`<p class="note">Only trades that help you and look fair to them. <button class="link" data-go="trade">Open the trade tool ›</button></p>`;
     } else if(!L.trade.deadline_open)h+=`<div class="act"><span class="ico">⇄</span><div><b>Trades closed</b><div class="muted">Pickups are the only fix</div></div></div>`;
   }
   return h+`</div>`;
@@ -423,6 +440,130 @@ function plTap(e,d){
   return true;
 }
 
+
+/* ---------- trade tool ---------- */
+const tradeSel={},tradeCmp={};
+const phi=x=>{const t=1/(1+.2316419*Math.abs(x)),y=.3989423*Math.exp(-x*x/2)*t*(.3193815+t*(-.3565638+t*(1.781478+t*(-1.821256+t*1.330274))));return x>0?1-y:y};
+function optimizeJS(rows,slots,key){
+  const pool=rows.filter(r=>key==='ppg'?(r.slot!=='IR'&&r.reason!=='on IR'):(r.ready&&r.slot!=='IR'));
+  const used=new Set();let tot=0;const lineup=[];
+  for(const pos of ['QB','RB','WR','TE','D/ST','K']){const c=pool.filter(r=>r.pos===pos).sort((a,b)=>b[key]-a[key]);
+    for(let k=0;k<(slots[pos]||0);k++){if(c[k]){used.add(c[k].id);tot+=c[k][key];lineup.push({slot:pos,r:c[k]})}else lineup.push({slot:pos,r:null})}}
+  const fl=pool.filter(r=>['RB','WR','TE'].includes(r.pos)&&!used.has(r.id)).sort((a,b)=>b[key]-a[key]);
+  for(let k=0;k<(slots.FLEX||0);k++){if(fl[k]){used.add(fl[k].id);tot+=fl[k][key];lineup.push({slot:'FLEX',r:fl[k]})}else lineup.push({slot:'FLEX',r:null})}
+  return {tot,used,lineup};
+}
+const perceivedJS=side=>{const v=side.map(x=>x.av||0).sort((a,b)=>b-a);return v.length?v[0]+.5*v.slice(1).reduce((a,b)=>a+b,0):0};
+function analyze(D,team,giveIds,getIds){
+  const me=String(D.me),them=String(team),S=D.slots,sd=D.team_sd*Math.SQRT2;
+  const M=D.teams[me],R=D.teams[them];
+  const give=M.filter(r=>giveIds.includes(r.id)),get=R.filter(r=>getIds.includes(r.id));
+  const M2=M.filter(r=>!giveIds.includes(r.id)).concat(get.map(r=>({...r,slot:'BE'})));
+  const R2=R.filter(r=>!getIds.includes(r.id)).concat(give.map(r=>({...r,slot:'BE'})));
+  const wk=(rows)=>optimizeJS(rows,S,'proj'),ros=(rows)=>optimizeJS(rows,S,'ppg').tot;
+  const myB=wk(M).tot,myA=wk(M2).tot,thB=wk(R).tot,thA=wk(R2).tot;
+  const oppId=String(D.opp_of[me]),tOppId=String(D.opp_of[them]);
+  const tot=(id,before)=>id===them?(before?thB:thA):id===me?(before?myB:myA):wk(D.teams[id]||[]).tot;
+  const pB=oppId!=='undefined'?phi((myB-tot(oppId,true))/sd):null,pA=oppId!=='undefined'?phi((myA-tot(oppId,false))/sd):null;
+  const tpB=tOppId!=='undefined'?phi((thB-tot(tOppId,true))/sd):null,tpA=tOppId!=='undefined'?phi((thA-tot(tOppId,false))/sd):null;
+  const myR=ros(M2)-ros(M),thR=ros(R2)-ros(R);
+  const fair=perceivedJS(give)/Math.max(perceivedJS(get),.1);
+  const pin=(p)=>D.p_in_if_win==null||p==null?null:p*D.p_in_if_win+(1-p)*D.p_in_if_lose;
+  const extra=get.length-give.length,cap=Object.values(S).reduce((a,b)=>a+b,0);
+  const newL=wk(M2);const drops=extra>0&&M2.length>cap?M2.filter(r=>!newL.used.has(r.id)&&r.slot!=='IR').sort((a,b)=>a.ppg-b.ppg).slice(0,M2.length-cap):[];
+  const holes=newL.lineup.filter(x=>!x.r).map(x=>x.slot);
+  return {give,get,myB,myA,thB,thA,pB,pA,tpB,tpA,myR,thR,fair,inB:pin(pB),inA:pin(pA),drops,holes,team:+team,rival:(D.race[them]||0)>.05&&(D.race[them]||0)<.95};
+}
+function verdict(a){
+  const dp=a.pA!=null?a.pA-a.pB:(a.myA-a.myB)/40;
+  const good=dp>=.03&&a.myR>=-1, bad=dp<0&&a.myR<0;
+  const accept=a.fair>=.85&&a.thR>=-1?'likely':a.fair>=.7&&a.thR>=-2.5?'maybe':'unlikely';
+  const label=a.holes.length?['Skip','b']:good&&accept!=='unlikely'?['Send it','g']:good?['Good for you, hard sell','y']:bad?['Skip','b']:dp>0||a.myR>0?['Small edge','y']:['Skip','b'];
+  const L=[];
+  L.push(dp>=0?`This week you get <b>${plus(a.myA-a.myB)}</b> pts${a.pA!=null?`, win chance <b>${pct(a.pB)} → ${pct(a.pA)}</b>`:''}.`:`This week you lose <b>${(a.myA-a.myB).toFixed(1)}</b> pts${a.pA!=null?`, win chance ${pct(a.pB)} → ${pct(a.pA)}`:''}.`);
+  if(a.inA!=null&&Math.abs(a.inA-a.inB)>=.005)L.push(`Playoff chance about <b>${pct(a.inB)} → ${pct(a.inA)}</b> (from the week-14 swing only).`);
+  L.push(a.myR>=.5?`After this week your lineup averages <b>${plus(a.myR)}</b> more per game (season averages).`:a.myR<=-.5?`After this week your lineup averages <b>${a.myR.toFixed(1)}</b> per game, worse.`:`Rest of season it's about even for you.`);
+  L.push(accept==='likely'?`They should like it: ${a.thR>=0?`their lineup gets ${plus(a.thR)} per game better`:`it costs them only ${a.thR.toFixed(1)} per game`} and the names look fair to them.`:accept==='maybe'?`They might say yes, but it looks a bit in your favor to them.`:`They'll probably say no: ${a.fair<.7?'they give up the bigger names':'their lineup gets worse'}.`);
+  if(a.rival)L.push(`<span class="badge warn">playoff rival</span> ${a.tpA!=null&&a.tpA<a.tpB?`It also lowers their week-14 win chance (${pct(a.tpB)} → ${pct(a.tpA)}), which helps you.`:a.tpA!=null&&a.tpA>a.tpB?`It raises their week-14 win chance (${pct(a.tpB)} → ${pct(a.tpA)}), which hurts you in the race.`:''}`);
+  if(a.drops.length)L.push(`You'd have to drop ${a.drops.map(r=>esc(r.name)).join(', ')}.`);
+  if(a.holes.length)L.push(`<b>Leaves you with no ${a.holes.join(', ')}.</b>`);
+  return {label,lines:L,dp,accept};
+}
+function deltaChart(rows,unit){
+  const W=320,rh=30,H=rows.length*rh+8,mid=170,m=Math.max(1,...rows.map(r=>Math.abs(r.v))),sc=v=>v/m*110;
+  let g=`<svg class="ch dv" viewBox="0 0 ${W} ${H}" role="img" aria-label="Change from this trade">`;
+  g+=`<line x1="${mid}" x2="${mid}" y1="0" y2="${H}" stroke="var(--mid)" stroke-width="2"/>`;
+  rows.forEach((r,i)=>{const y=i*rh+6,w=Math.abs(sc(r.v)),x=r.v>=0?mid+1:mid-1-w;
+    g+=`<text class="lb" x="0" y="${y+14}">${esc(r.label)}</text>`;
+    if(w>.5)g+=`<rect x="${x}" y="${y+3}" width="${w}" height="16" rx="4" fill="var(--${r.v>=0?'s1':'s2'})"/>`;
+    g+=`<text x="${r.v>=0?mid+w+5:mid-w-5}" y="${y+15}" text-anchor="${r.v>=0?'start':'end'}">${unit==='%'?(r.v>=0?'+':'')+Math.round(r.v)+'%':plus(r.v)}</text>`});
+  return g+`</svg>`;
+}
+function winChart(a,T){
+  const rows=[['You',a.pB,a.pA]];if(a.tpB!=null)rows.push([T[a.team]?.name?.trim()||'Them',a.tpB,a.tpA]);
+  const W=320,rh=46,x0=90,bw=W-x0-40;
+  let g=`<svg class="ch dv" viewBox="0 0 ${W} ${rows.length*rh+4}" role="img" aria-label="Week win chance before and after">`;
+  rows.forEach(([n,b,af],i)=>{const y=i*rh+4;
+    g+=`<text class="lb" x="0" y="${y+20}">${esc(n.slice(0,12))}</text>`;
+    g+=`<rect x="${x0}" y="${y+4}" width="${bw}" height="14" rx="4" fill="var(--soft)"/><rect x="${x0}" y="${y+4}" width="${Math.max(2,b*bw)}" height="14" rx="4" fill="var(--mute)" opacity=".55"/><text x="${x0+bw+4}" y="${y+15}">${pct(b)}</text>`;
+    g+=`<rect x="${x0}" y="${y+22}" width="${bw}" height="14" rx="4" fill="var(--soft)"/><rect x="${x0}" y="${y+22}" width="${Math.max(2,af*bw)}" height="14" rx="4" fill="var(--s1)"/><text x="${x0+bw+4}" y="${y+33}">${pct(af)}</text>`});
+  return g+`</svg>`;
+}
+function tradeAct(d,l,act,ds){
+  const D=d.trade,st=tradeSel[l.slug]||(tradeSel[l.slug]={team:null,give:[],get:[]});
+  if(act==='team'){st.team=+ds.v;st.give=[];st.get=[]}
+  else if(act==='give'||act==='get'){const id=+ds.v,arr=st[act],i=arr.indexOf(id);i>=0?arr.splice(i,1):arr.push(id)}
+  else if(act==='idea'){const x=JSON.parse(ds.v);st.team=x.team;st.give=x.give_ids;st.get=x.get_ids}
+  else if(act==='clear'){st.give=[];st.get=[]}
+  else if(act==='cmp'){const c=tradeCmp[l.slug]||(tradeCmp[l.slug]=[]);const k=st.team+':'+st.give.join(',')+':'+st.get.join(',');if(!c.some(x=>x.k===k)&&c.length<5)c.push({k,team:st.team,give:[...st.give],get:[...st.get]})}
+  else if(act==='del'){const c=tradeCmp[l.slug]||[];c.splice(+ds.v,1)}
+  else if(act==='load'){const x=(tradeCmp[l.slug]||[])[+ds.v];if(x){st.team=x.team;st.give=[...x.give];st.get=[...x.get]}}
+}
+function tradeTab(d,l){
+  const D=d.trade,L=d.out?.lineup;if(!D)return '<div class="empty">Trade data shows up after the next data refresh.</div>';
+  const T={};(d.teams||[]).forEach(t=>T[t.id]=t);const me=D.me;
+  const open=D.deadline&&D.deadline>Date.now();
+  const st=tradeSel[l.slug]||(tradeSel[l.slug]={team:null,give:[],get:[]});
+  if(st.team==null){const five=(d.teams||[]).find(t=>t.name.trim()==='5');st.team=five&&open?five.id:(L?.trades?.[0]?.team??(d.teams||[]).find(t=>t.id!==me)?.id)}
+  let h=open?`<div class="card" style="padding:12px 16px"><b>${deadline(D.deadline)}</b> <span class="muted" style="font-size:13px">Send offers in the ESPN app. Trades have a ${d.league?.trade?.raw?.revisionHours??24}h review.</span></div>`
+   :`<div class="card" style="padding:12px 16px"><b>Trade deadline passed.</b> <span class="muted" style="font-size:13px">What-if only. You can't send these.</span></div>`;
+  h+=`<div class="sec">Pick a team</div><div class="tm">${(d.teams||[]).filter(t=>t.id!==me).sort((a,b)=>(a.playoffSeed||99)-(b.playoffSeed||99)).map(t=>`<button data-go="t:team" data-v="${t.id}" aria-pressed="${st.team===t.id}">${esc(t.name.trim())}<small>${t.record.wins}-${t.record.losses} · ${pct(D.race[t.id]??0)} playoffs</small></button>`).join('')}</div>`;
+  const ideas=open?(L?.trades_by_team?.[st.team]||[]):[];
+  if(ideas.length){h+=`<div class="sec">Ideas with ${nm(T,st.team)}</div><div class="card">`+ideas.map(x=>{const a=analyze(D,x.team,x.give_ids,x.get_ids),v=verdict(a);
+    return `<button class="act" data-go="t:idea" data-to="tr-analysis" data-v='${esc(JSON.stringify({team:x.team,give_ids:x.give_ids,get_ids:x.get_ids}))}'><span class="ico ${v.label[1]}">⇄</span><div><b>${x.give.map(esc).join(' + ')} → ${x.get.map(esc).join(' + ')}</b><div class="muted">${a.pA!=null?`win ${pct(a.pB)} → ${pct(a.pA)}`:plus(a.myA-a.myB)+' pts'} · season ${plus(a.myR)}/gm · they ${v.accept==='likely'?'likely say yes':v.accept==='maybe'?'might say yes':'likely say no'}</div></div><span>›</span></button>`}).join('')+`</div>`}
+  else if(open)h+=`<p class="note">No trade with ${nm(T,st.team)} clears the bar (helps you and looks fair to them). Build your own below.</p>`;
+  // builder
+  const M=D.teams[me]||[],R=D.teams[st.team]||[];
+  const row=(r,side)=>`<button class="pr" data-go="t:${side}" data-v="${r.id}" aria-pressed="${st[side].includes(r.id)}"><span class="bx">${st[side].includes(r.id)?'✓':''}</span><span class="nm2">${esc(r.name)}<br><span class="pm">${esc(r.pos)}${r.reason?` · ${esc(r.reason)}`:''}</span></span><span class="v">${r.proj.toFixed(1)}<br>${r.ppg.toFixed(1)}/g</span></button>`;
+  const ord=['QB','RB','WR','TE','K','D/ST'],srt=a=>[...a].sort((x,y)=>ord.indexOf(x.pos)-ord.indexOf(y.pos)||y.ppg-x.ppg);
+  h+=`<div class="sec">Build a trade</div><div class="card"><div class="pk"><div><h4>You give</h4>${srt(M).map(r=>row(r,'give')).join('')}</div><div><h4>You get</h4>${srt(R).map(r=>row(r,'get')).join('')}</div></div><p class="note">Numbers: week ${D.week} projection, then season points per game.</p></div>`;
+  // analysis
+  if(st.give.length&&st.get.length){
+    const a=analyze(D,st.team,st.give,st.get),v=verdict(a);
+    h+=`<div class="sec" id="tr-analysis">My take</div><div class="card"><div class="vd"><span class="dot ${v.label[1]==='g'?'':v.label[1]==='y'?'yellow':'red'}" style="margin-top:8px"></span><div><div class="big">${v.label[0]}</div><div class="muted" style="font-size:13px">${a.give.map(r=>esc(r.name)).join(' + ')} → ${a.get.map(r=>esc(r.name)).join(' + ')}</div></div></div>
+      <ul style="margin:10px 0 0;padding-left:18px;font-size:14px">${v.lines.map(x=>`<li style="margin:4px 0">${x}</li>`).join('')}</ul>
+      <div style="display:flex;gap:8px;margin-top:12px"><button class="tg-b link" data-go="t:cmp" data-to="tr-cmp">+ Add to compare</button><button class="link" data-go="t:clear">Clear</button></div></div>`;
+    h+=`<div class="sec">Win chance, week ${D.week}</div><div class="card"><div class="lg"><span><i style="width:10px;height:10px;border-radius:3px;background:var(--mute);opacity:.55"></i>Before</span><span><i style="width:10px;height:10px;border-radius:3px;background:var(--s1)"></i>After</span></div>${winChart(a,T)}</div>`;
+    h+=`<div class="sec">What changes (points)</div><div class="card">${deltaChart([{label:'You, week '+D.week,v:a.myA-a.myB},{label:'You, per game after',v:a.myR},{label:'Them, week '+D.week,v:a.thA-a.thB},{label:'Them, per game after',v:a.thR}])}<p class="note">Best possible lineup before vs after the trade. "Per game after" uses each player's season average, so it shows the rest of the season and playoffs.</p></div>`;
+    const card=(r,role)=>{const p=d.perf?.[r.id];return p?plCard(p,r.id,role,D.week):''};
+    h+=`<div class="sec">Their weekly scores</div><div class="lg"><span><i style="width:10px;height:10px;border-radius:3px;background:var(--s1)"></i>Actual pts</span><span><i style="width:14px;height:2px;background:var(--ink)"></i>ESPN projection</span></div>`;
+    h+=`<div class="muted" style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin:8px 0 0">You give</div>`+a.give.map(r=>card(r,'')).join('');
+    h+=`<div class="muted" style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin:12px 0 0">You get</div>`+a.get.map(r=>card(r,'')).join('');
+  } else h+=`<p class="note">Tap at least one player on each side to see the analysis and charts.</p>`;
+  // compare
+  const C=tradeCmp[l.slug]||[];
+  if(C.length){
+    const rs=C.map(x=>({x,a:analyze(D,x.team,x.give,x.get)}));
+    h+=`<div class="sec" id="tr-cmp">Compare (${C.length})</div><div class="card"><table class="cmpt"><tr><th>Trade</th><th class="r">Win %</th><th class="r">Per gm</th><th class="r">They</th><th></th></tr>`+
+      rs.map(({x,a},i)=>{const v=verdict(a);return `<tr><td><button class="link" style="text-align:left" data-go="t:load" data-v="${i}" data-to="tr-analysis">${a.give.map(r=>esc(r.name.split(' ').slice(-1)[0])).join('+')} → ${a.get.map(r=>esc(r.name.split(' ').slice(-1)[0])).join('+')}</button><div class="muted" style="font-size:11px">${nm(T,x.team)}</div></td><td class="r">${a.pA!=null?pct(a.pA):'–'}</td><td class="r">${plus(a.myR)}</td><td class="r">${v.accept==='likely'?'✓':v.accept==='maybe'?'?':'✗'}</td><td><button class="link" data-go="t:del" data-v="${i}" aria-label="Remove">✕</button></td></tr>`}).join('')+`</table>`;
+    const lab=a=>a.get.map(r=>r.name.split(' ').slice(-1)[0]).join('+');
+    h+=`<div class="muted" style="font-size:12px;margin:12px 0 2px">Change in week ${D.week} win chance</div>${deltaChart(rs.map(({a})=>({label:lab(a),v:a.pA!=null?(a.pA-a.pB)*100:0})),'%')}`;
+    h+=`<div class="muted" style="font-size:12px;margin:12px 0 2px">Change in your lineup, per game after this week</div>${deltaChart(rs.map(({a})=>({label:lab(a),v:a.myR})))}`;
+    h+=`<p class="note">✓ they'll likely say yes · ? maybe · ✗ likely no. Tap a trade to reopen it.</p></div>`;
+  }
+  return h;
+}
+
 /* ---------- playoffs tab ---------- */
 function seqView(d){
   const {out,teams,meta}=d,q=out?.my?.sequence;if(!q)return '';
@@ -458,7 +599,7 @@ function oddsView(d){
 }
 
 /* ---------- overview ---------- */
-const TABS=[['overview','Home'],['lineup','Lineup'],['players','Players'],['matchups','Matchups'],['playoffs','Playoffs'],['roster','Roster'],['standings','Standings'],['report','Details']];
+const TABS=[['overview','Home'],['lineup','Lineup'],['players','Players'],['trade','Trade'],['matchups','Matchups'],['playoffs','Playoffs'],['roster','Roster'],['standings','Standings'],['report','Details']];
 const subSel={};
 const mineOf=(out,wk,me)=>(out?.matchups?.[wk]||[]).find(r=>r.home===me||r.away===me);
 function heroHtml(d,l){
@@ -521,7 +662,7 @@ function standingsTab(d){
     h+=`<tr class="${t.id===meta.my_team_id?'me':''} ${k+1===cut?'cut':''}"><td>${t.playoffSeed??''}</td><td>${esc(t.name.trim())}${c?` <span class="badge ${c[1]}">${c[0]}</span>`:''}<div class="muted" style="font-size:12px">${Math.round(r.pointsFor)} pts</div></td><td class="r">${r.wins}-${r.losses}</td><td class="r">${P[t.id]!=null?pct(P[t.id]):''}</td></tr>`});
   return h+`</table><p class="note">Above the dashed line = in the playoffs today. Ties go to total points.</p></div>`;
 }
-const TAB_FN={overview:overviewTab,players:playersTab,lineup:d=>lineupView(d)||'<div class="empty">No lineup data yet.</div>',matchups:matchupsTab,
+const TAB_FN={overview:overviewTab,players:playersTab,trade:tradeTab,lineup:d=>lineupView(d)||'<div class="empty">No lineup data yet.</div>',matchups:matchupsTab,
   playoffs:d=>(raceView(d)+seqView(d)+oddsView(d))||'<div class="empty">No playoff data yet.</div>',roster:rosterTab,report:reportTab,standings:standingsTab};
 
 function renderTab(d,l,tab,anchor){
@@ -531,6 +672,7 @@ function renderTab(d,l,tab,anchor){
   v.innerHTML=`<div class="view">${(TAB_FN[tab]||TAB_FN.overview)(d,l)}</div>`;
   v.querySelectorAll('.md h2').forEach(x=>x.id='md-'+x.textContent.trim().toLowerCase().replace(/[^a-z0-9]+/g,'-'));
   history.replaceState(null,'','#'+l.slug+'/'+tab);
+  const tmb=v.querySelector('.tm [aria-pressed=true]');if(tmb){const tm=tmb.parentElement;tm.scrollLeft=tmb.offsetLeft-tm.offsetLeft-(tm.clientWidth-tmb.offsetWidth)/2}
   const wk=$('#weeks');
   if(wk){
     wk.querySelector('[aria-pressed=true]')?.scrollIntoView({inline:'center',block:'nearest'});
@@ -542,17 +684,18 @@ function renderTab(d,l,tab,anchor){
     if(plTap(e,d))return;
     const b=e.target.closest('[data-go],[data-tab]');if(!b)return;
     const g=b.dataset.go||b.dataset.tab;
-    if(g==='trade')renderTab(d,l,'report','md-trade');
+    if(g==='trade')renderTab(d,l,'trade');
     else if(g==='pickups')renderTab(d,l,'lineup','lineup-pickups');
     else if(g==='lineup')renderTab(d,l,'lineup');
     else if(g==='fix')renderTab(d,l,'lineup','matchup-check');
     else if(g==='pf'){plSel[l.slug]=b.dataset.v;renderTab(d,l,'players')}
     else if(g==='pp'){plPos[l.slug]=b.dataset.v;renderTab(d,l,'players')}
+    else if(g.startsWith('t:')){tradeAct(d,l,g.slice(2),b.dataset);renderTab(d,l,'trade',b.dataset.to||false)}
     else renderTab(d,l,g);
   };
   if(anchor){const t=v.querySelector('#'+anchor)||v.querySelector('[id^='+anchor+']');
     if(t)requestAnimationFrame(()=>t.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'}))}
-  else window.scrollTo({top:0});
+  else if(anchor!==false)window.scrollTo({top:0});
 }
 
 async function show(i,tab){
