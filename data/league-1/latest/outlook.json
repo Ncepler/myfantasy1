@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-08T22:17:42.770540Z",
+ "generated_utc": "2026-12-08T22:19:21.028518Z",
  "current_week": 14,
  "next_week": 15,
  "final_regular_week": 14,
@@ -1347,7 +1347,7 @@
     "as": 0.0,
     "winner": "UNDECIDED",
     "live": true,
-    "p_home": 0.579,
+    "p_home": 0.603,
     "status": "open",
     "rem_home": [
      {
@@ -1441,6 +1441,14 @@
       "state": "pre"
      },
      {
+      "name": "Cam Skattebo",
+      "pos": "RB",
+      "team": 19,
+      "mean": 8.5,
+      "when": "12/13 - 4:25 PM EST",
+      "state": "pre"
+     },
+     {
       "name": "Sam LaPorta",
       "pos": "TE",
       "team": 8,
@@ -1487,14 +1495,6 @@
       "mean": 5.8,
       "when": "12/13 - 8:20 PM EST",
       "state": "pre"
-     },
-     {
-      "name": "Jordan Mason",
-      "pos": "RB",
-      "team": 16,
-      "mean": 10.2,
-      "when": "12/10 - 8:15 PM EST",
-      "state": "pre"
      }
     ]
    }
@@ -1523,38 +1523,38 @@
    {
     "id": 2,
     "name": "LosPollosTv",
-    "p_playoffs": 0.904,
+    "p_playoffs": 0.906,
     "exp_wins": 7.47
    },
    {
     "id": 11,
     "name": "East Hills Dynasty",
-    "p_playoffs": 0.872,
+    "p_playoffs": 0.874,
     "exp_wins": 7.53
    },
    {
     "id": 3,
     "name": "Noah's Nifty Team",
-    "p_playoffs": 0.497,
+    "p_playoffs": 0.498,
     "exp_wins": 6.59
    },
    {
     "id": 5,
     "name": "Keenan\u2019s Happy Hour",
-    "p_playoffs": 0.398,
+    "p_playoffs": 0.401,
     "exp_wins": 7.32
    },
    {
     "id": 8,
     "name": "5",
-    "p_playoffs": 0.232,
+    "p_playoffs": 0.235,
     "exp_wins": 6.6
    },
    {
     "id": 4,
     "name": "Noah Cepler",
-    "p_playoffs": 0.097,
-    "exp_wins": 6.42
+    "p_playoffs": 0.087,
+    "exp_wins": 6.4
    },
    {
     "id": 6,
@@ -1566,7 +1566,7 @@
     "id": 7,
     "name": "Chuck",
     "p_playoffs": 0.0,
-    "exp_wins": 3.58
+    "exp_wins": 3.6
    },
    {
     "id": 12,
@@ -1589,42 +1589,42 @@
   },
   "2": {
    "decided_week": 14,
-   "p": 0.904,
+   "p": 0.906,
    "opp": 11,
    "p_if_win": 1.0,
-   "p_if_lose": 0.821,
+   "p_if_lose": 0.824,
    "rooting": [
     {
      "week": "14",
      "home": 6,
      "away": 5,
-     "if_home_wins": 0.964,
-     "if_away_wins": 0.778,
-     "swing": 0.186
+     "if_home_wins": 0.965,
+     "if_away_wins": 0.779,
+     "swing": 0.187
     },
     {
      "week": "14",
      "home": 3,
      "away": 1,
-     "if_home_wins": 0.856,
-     "if_away_wins": 0.974,
+     "if_home_wins": 0.858,
+     "if_away_wins": 0.975,
      "swing": 0.118
     },
     {
      "week": "14",
      "home": 10,
      "away": 8,
-     "if_home_wins": 0.931,
-     "if_away_wins": 0.886,
-     "swing": 0.045
+     "if_home_wins": 0.932,
+     "if_away_wins": 0.888,
+     "swing": 0.043
     },
     {
      "week": "14",
      "home": 7,
      "away": 4,
-     "if_home_wins": 0.912,
-     "if_away_wins": 0.893,
-     "swing": 0.019
+     "if_home_wins": 0.913,
+     "if_away_wins": 0.895,
+     "swing": 0.017
     }
    ],
    "rooting_given_win": false,
@@ -2016,7 +2016,7 @@
       }
      ],
      "share": 0.087,
-     "p_playoffs": 0.981,
+     "p_playoffs": 0.984,
      "score_typical": null
     },
     {
@@ -2055,7 +2055,7 @@
       }
      ],
      "share": 0.029,
-     "p_playoffs": 0.974,
+     "p_playoffs": 0.972,
      "score_typical": null
     },
     {
@@ -2094,7 +2094,7 @@
       }
      ],
      "share": 0.086,
-     "p_playoffs": 0.964,
+     "p_playoffs": 0.965,
      "score_typical": 110
     },
     {
@@ -2133,7 +2133,7 @@
       }
      ],
      "share": 0.13,
-     "p_playoffs": 0.846,
+     "p_playoffs": 0.853,
      "score_typical": 112
     },
     {
@@ -2172,7 +2172,7 @@
       }
      ],
      "share": 0.042,
-     "p_playoffs": 0.807,
+     "p_playoffs": 0.814,
      "score_typical": 112
     },
     {
@@ -2211,7 +2211,7 @@
       }
      ],
      "share": 0.041,
-     "p_playoffs": 0.416,
+     "p_playoffs": 0.417,
      "score_typical": 121
     },
     {
@@ -2257,42 +2257,42 @@
   },
   "3": {
    "decided_week": 14,
-   "p": 0.497,
+   "p": 0.498,
    "opp": 1,
-   "p_if_win": 0.842,
+   "p_if_win": 0.843,
    "p_if_lose": 0.0,
    "rooting": [
     {
      "week": "14",
      "home": 6,
      "away": 5,
-     "if_home_wins": 0.94,
-     "if_away_wins": 0.634,
-     "swing": 0.306
+     "if_home_wins": 0.941,
+     "if_away_wins": 0.636,
+     "swing": 0.305
     },
     {
      "week": "14",
      "home": 11,
      "away": 2,
      "if_home_wins": 0.812,
-     "if_away_wins": 0.878,
-     "swing": 0.067
+     "if_away_wins": 0.88,
+     "swing": 0.068
     },
     {
      "week": "14",
      "home": 10,
      "away": 8,
      "if_home_wins": 0.88,
-     "if_away_wins": 0.817,
-     "swing": 0.063
+     "if_away_wins": 0.818,
+     "swing": 0.062
     },
     {
      "week": "14",
      "home": 7,
      "away": 4,
-     "if_home_wins": 0.85,
-     "if_away_wins": 0.831,
-     "swing": 0.019
+     "if_home_wins": 0.853,
+     "if_away_wins": 0.828,
+     "swing": 0.026
     }
    ],
    "rooting_given_win": true,
@@ -2333,7 +2333,7 @@
       }
      ],
      "share": 0.086,
-     "p_playoffs": 0.986,
+     "p_playoffs": 0.984,
      "score_typical": null
     },
     {
@@ -2372,7 +2372,7 @@
       }
      ],
      "share": 0.076,
-     "p_playoffs": 0.985,
+     "p_playoffs": 0.984,
      "score_typical": null
     },
     {
@@ -2411,7 +2411,7 @@
       }
      ],
      "share": 0.111,
-     "p_playoffs": 0.93,
+     "p_playoffs": 0.931,
      "score_typical": 110
     },
     {
@@ -2450,7 +2450,7 @@
       }
      ],
      "share": 0.13,
-     "p_playoffs": 0.893,
+     "p_playoffs": 0.894,
      "score_typical": 110
     },
     {
@@ -2489,7 +2489,7 @@
       }
      ],
      "share": 0.036,
-     "p_playoffs": 0.752,
+     "p_playoffs": 0.756,
      "score_typical": 114
     },
     {
@@ -2528,7 +2528,7 @@
       }
      ],
      "share": 0.051,
-     "p_playoffs": 0.696,
+     "p_playoffs": 0.7,
      "score_typical": 114
     },
     {
@@ -2606,7 +2606,7 @@
       }
      ],
      "share": 0.061,
-     "p_playoffs": 0.551,
+     "p_playoffs": 0.55,
      "score_typical": 118
     },
     {
@@ -2925,42 +2925,42 @@
   },
   "4": {
    "decided_week": 14,
-   "p": 0.097,
+   "p": 0.087,
    "opp": 7,
-   "p_if_win": 0.23,
+   "p_if_win": 0.219,
    "p_if_lose": 0.0,
    "rooting": [
     {
      "week": "14",
      "home": 3,
      "away": 1,
-     "if_home_wins": 0.092,
-     "if_away_wins": 0.43,
-     "swing": 0.338
+     "if_home_wins": 0.082,
+     "if_away_wins": 0.414,
+     "swing": 0.332
     },
     {
      "week": "14",
      "home": 6,
      "away": 5,
-     "if_home_wins": 0.315,
-     "if_away_wins": 0.048,
-     "swing": 0.267
+     "if_home_wins": 0.302,
+     "if_away_wins": 0.041,
+     "swing": 0.261
     },
     {
      "week": "14",
      "home": 10,
      "away": 8,
-     "if_home_wins": 0.332,
-     "if_away_wins": 0.159,
-     "swing": 0.173
+     "if_home_wins": 0.331,
+     "if_away_wins": 0.142,
+     "swing": 0.189
     },
     {
      "week": "14",
      "home": 11,
      "away": 2,
-     "if_home_wins": 0.211,
-     "if_away_wins": 0.251,
-     "swing": 0.04
+     "if_home_wins": 0.202,
+     "if_away_wins": 0.239,
+     "swing": 0.037
     }
    ],
    "rooting_given_win": true,
@@ -2973,7 +2973,7 @@
        "away": 4,
        "winner": 4,
        "mine": true,
-       "p": 0.421
+       "p": 0.397
       },
       {
        "week": 14,
@@ -3000,9 +3000,9 @@
        "p": 0.404
       }
      ],
-     "share": 0.048,
-     "p_playoffs": 0.915,
-     "score_typical": 115
+     "share": 0.045,
+     "p_playoffs": 0.91,
+     "score_typical": 114
     },
     {
      "games": [
@@ -3012,7 +3012,7 @@
        "away": 4,
        "winner": 4,
        "mine": true,
-       "p": 0.421
+       "p": 0.397
       },
       {
        "week": 14,
@@ -3039,9 +3039,9 @@
        "p": 0.596
       }
      ],
-     "share": 0.069,
-     "p_playoffs": 0.368,
-     "score_typical": 126
+     "share": 0.066,
+     "p_playoffs": 0.343,
+     "score_typical": 125
     },
     {
      "games": [
@@ -3051,7 +3051,7 @@
        "away": 4,
        "winner": 4,
        "mine": true,
-       "p": 0.421
+       "p": 0.397
       },
       {
        "week": 14,
@@ -3078,9 +3078,9 @@
        "p": 0.404
       }
      ],
-     "share": 0.068,
-     "p_playoffs": 0.147,
-     "score_typical": 132
+     "share": 0.064,
+     "p_playoffs": 0.151,
+     "score_typical": 130
     },
     {
      "games": [
@@ -3090,7 +3090,46 @@
        "away": 4,
        "winner": 4,
        "mine": true,
-       "p": 0.421
+       "p": 0.397
+      },
+      {
+       "week": 14,
+       "home": 3,
+       "away": 1,
+       "winner": 1,
+       "mine": false,
+       "p": 0.41
+      },
+      {
+       "week": 14,
+       "home": 6,
+       "away": 5,
+       "winner": 5,
+       "mine": false,
+       "p": 0.319
+      },
+      {
+       "week": 14,
+       "home": 10,
+       "away": 8,
+       "winner": 10,
+       "mine": false,
+       "p": 0.404
+      }
+     ],
+     "share": 0.021,
+     "p_playoffs": 0.096,
+     "score_typical": 125
+    },
+    {
+     "games": [
+      {
+       "week": 14,
+       "home": 7,
+       "away": 4,
+       "winner": 4,
+       "mine": true,
+       "p": 0.397
       },
       {
        "week": 14,
@@ -3117,8 +3156,8 @@
        "p": 0.596
       }
      ],
-     "share": 0.101,
-     "p_playoffs": 0.109,
+     "share": 0.095,
+     "p_playoffs": 0.087,
      "score_typical": 135
     },
     {
@@ -3129,46 +3168,7 @@
        "away": 4,
        "winner": 4,
        "mine": true,
-       "p": 0.421
-      },
-      {
-       "week": 14,
-       "home": 3,
-       "away": 1,
-       "winner": 1,
-       "mine": false,
-       "p": 0.41
-      },
-      {
-       "week": 14,
-       "home": 6,
-       "away": 5,
-       "winner": 5,
-       "mine": false,
-       "p": 0.319
-      },
-      {
-       "week": 14,
-       "home": 10,
-       "away": 8,
-       "winner": 10,
-       "mine": false,
-       "p": 0.404
-      }
-     ],
-     "share": 0.023,
-     "p_playoffs": 0.1,
-     "score_typical": 132
-    },
-    {
-     "games": [
-      {
-       "week": 14,
-       "home": 7,
-       "away": 4,
-       "winner": 4,
-       "mine": true,
-       "p": 0.421
+       "p": 0.397
       },
       {
        "week": 14,
@@ -3193,206 +3193,11 @@
        "winner": 8,
        "mine": false,
        "p": 0.596
-      }
-     ],
-     "share": 0.032,
-     "p_playoffs": 0.069,
-     "score_typical": 136
-    },
-    {
-     "games": [
-      {
-       "week": 14,
-       "home": 7,
-       "away": 4,
-       "winner": 4,
-       "mine": true,
-       "p": 0.421
-      },
-      {
-       "week": 14,
-       "home": 3,
-       "away": 1,
-       "winner": 3,
-       "mine": false,
-       "p": 0.59
-      },
-      {
-       "week": 14,
-       "home": 6,
-       "away": 5,
-       "winner": 5,
-       "mine": false,
-       "p": 0.319
-      },
-      {
-       "week": 14,
-       "home": 10,
-       "away": 8,
-       "winner": 10,
-       "mine": false,
-       "p": 0.404
-      }
-     ],
-     "share": 0.033,
-     "p_playoffs": 0.027,
-     "score_typical": null
-    },
-    {
-     "games": [
-      {
-       "week": 14,
-       "home": 7,
-       "away": 4,
-       "winner": 4,
-       "mine": true,
-       "p": 0.421
-      },
-      {
-       "week": 14,
-       "home": 3,
-       "away": 1,
-       "winner": 3,
-       "mine": false,
-       "p": 0.59
-      },
-      {
-       "week": 14,
-       "home": 6,
-       "away": 5,
-       "winner": 5,
-       "mine": false,
-       "p": 0.319
-      },
-      {
-       "week": 14,
-       "home": 10,
-       "away": 8,
-       "winner": 8,
-       "mine": false,
-       "p": 0.596
-      }
-     ],
-     "share": 0.047,
-     "p_playoffs": 0.023,
-     "score_typical": null
-    },
-    {
-     "games": [
-      {
-       "week": 14,
-       "home": 7,
-       "away": 4,
-       "winner": 7,
-       "mine": true,
-       "p": 0.579
-      },
-      {
-       "week": 14,
-       "home": 3,
-       "away": 1,
-       "winner": 1,
-       "mine": false,
-       "p": 0.41
-      },
-      {
-       "week": 14,
-       "home": 6,
-       "away": 5,
-       "winner": 5,
-       "mine": false,
-       "p": 0.319
-      },
-      {
-       "week": 14,
-       "home": 10,
-       "away": 8,
-       "winner": 8,
-       "mine": false,
-       "p": 0.596
-      }
-     ],
-     "share": 0.047,
-     "p_playoffs": 0.0,
-     "score_typical": null
-    },
-    {
-     "games": [
-      {
-       "week": 14,
-       "home": 7,
-       "away": 4,
-       "winner": 7,
-       "mine": true,
-       "p": 0.579
-      },
-      {
-       "week": 14,
-       "home": 3,
-       "away": 1,
-       "winner": 1,
-       "mine": false,
-       "p": 0.41
-      },
-      {
-       "week": 14,
-       "home": 6,
-       "away": 5,
-       "winner": 6,
-       "mine": false,
-       "p": 0.681
-      },
-      {
-       "week": 14,
-       "home": 10,
-       "away": 8,
-       "winner": 8,
-       "mine": false,
-       "p": 0.596
-      }
-     ],
-     "share": 0.096,
-     "p_playoffs": 0.0,
-     "score_typical": null
-    },
-    {
-     "games": [
-      {
-       "week": 14,
-       "home": 7,
-       "away": 4,
-       "winner": 7,
-       "mine": true,
-       "p": 0.579
-      },
-      {
-       "week": 14,
-       "home": 3,
-       "away": 1,
-       "winner": 1,
-       "mine": false,
-       "p": 0.41
-      },
-      {
-       "week": 14,
-       "home": 6,
-       "away": 5,
-       "winner": 5,
-       "mine": false,
-       "p": 0.319
-      },
-      {
-       "week": 14,
-       "home": 10,
-       "away": 8,
-       "winner": 10,
-       "mine": false,
-       "p": 0.404
       }
      ],
      "share": 0.03,
-     "p_playoffs": 0.0,
-     "score_typical": null
+     "p_playoffs": 0.059,
+     "score_typical": 133
     },
     {
      "games": [
@@ -3400,9 +3205,9 @@
        "week": 14,
        "home": 7,
        "away": 4,
-       "winner": 7,
+       "winner": 4,
        "mine": true,
-       "p": 0.579
+       "p": 0.397
       },
       {
        "week": 14,
@@ -3427,9 +3232,87 @@
        "winner": 10,
        "mine": false,
        "p": 0.404
+      }
+     ],
+     "share": 0.031,
+     "p_playoffs": 0.021,
+     "score_typical": null
+    },
+    {
+     "games": [
+      {
+       "week": 14,
+       "home": 7,
+       "away": 4,
+       "winner": 4,
+       "mine": true,
+       "p": 0.397
+      },
+      {
+       "week": 14,
+       "home": 3,
+       "away": 1,
+       "winner": 3,
+       "mine": false,
+       "p": 0.59
+      },
+      {
+       "week": 14,
+       "home": 6,
+       "away": 5,
+       "winner": 5,
+       "mine": false,
+       "p": 0.319
+      },
+      {
+       "week": 14,
+       "home": 10,
+       "away": 8,
+       "winner": 8,
+       "mine": false,
+       "p": 0.596
       }
      ],
      "share": 0.044,
+     "p_playoffs": 0.017,
+     "score_typical": null
+    },
+    {
+     "games": [
+      {
+       "week": 14,
+       "home": 7,
+       "away": 4,
+       "winner": 7,
+       "mine": true,
+       "p": 0.603
+      },
+      {
+       "week": 14,
+       "home": 3,
+       "away": 1,
+       "winner": 1,
+       "mine": false,
+       "p": 0.41
+      },
+      {
+       "week": 14,
+       "home": 6,
+       "away": 5,
+       "winner": 5,
+       "mine": false,
+       "p": 0.319
+      },
+      {
+       "week": 14,
+       "home": 10,
+       "away": 8,
+       "winner": 8,
+       "mine": false,
+       "p": 0.596
+      }
+     ],
+     "share": 0.048,
      "p_playoffs": 0.0,
      "score_typical": null
     },
@@ -3441,7 +3324,124 @@
        "away": 4,
        "winner": 7,
        "mine": true,
-       "p": 0.579
+       "p": 0.603
+      },
+      {
+       "week": 14,
+       "home": 3,
+       "away": 1,
+       "winner": 1,
+       "mine": false,
+       "p": 0.41
+      },
+      {
+       "week": 14,
+       "home": 6,
+       "away": 5,
+       "winner": 6,
+       "mine": false,
+       "p": 0.681
+      },
+      {
+       "week": 14,
+       "home": 10,
+       "away": 8,
+       "winner": 8,
+       "mine": false,
+       "p": 0.596
+      }
+     ],
+     "share": 0.099,
+     "p_playoffs": 0.0,
+     "score_typical": null
+    },
+    {
+     "games": [
+      {
+       "week": 14,
+       "home": 7,
+       "away": 4,
+       "winner": 7,
+       "mine": true,
+       "p": 0.603
+      },
+      {
+       "week": 14,
+       "home": 3,
+       "away": 1,
+       "winner": 1,
+       "mine": false,
+       "p": 0.41
+      },
+      {
+       "week": 14,
+       "home": 6,
+       "away": 5,
+       "winner": 5,
+       "mine": false,
+       "p": 0.319
+      },
+      {
+       "week": 14,
+       "home": 10,
+       "away": 8,
+       "winner": 10,
+       "mine": false,
+       "p": 0.404
+      }
+     ],
+     "share": 0.031,
+     "p_playoffs": 0.0,
+     "score_typical": null
+    },
+    {
+     "games": [
+      {
+       "week": 14,
+       "home": 7,
+       "away": 4,
+       "winner": 7,
+       "mine": true,
+       "p": 0.603
+      },
+      {
+       "week": 14,
+       "home": 3,
+       "away": 1,
+       "winner": 3,
+       "mine": false,
+       "p": 0.59
+      },
+      {
+       "week": 14,
+       "home": 6,
+       "away": 5,
+       "winner": 5,
+       "mine": false,
+       "p": 0.319
+      },
+      {
+       "week": 14,
+       "home": 10,
+       "away": 8,
+       "winner": 10,
+       "mine": false,
+       "p": 0.404
+      }
+     ],
+     "share": 0.046,
+     "p_playoffs": 0.0,
+     "score_typical": null
+    },
+    {
+     "games": [
+      {
+       "week": 14,
+       "home": 7,
+       "away": 4,
+       "winner": 7,
+       "mine": true,
+       "p": 0.603
       },
       {
        "week": 14,
@@ -3468,7 +3468,7 @@
        "p": 0.596
       }
      ],
-     "share": 0.139,
+     "share": 0.146,
      "p_playoffs": 0.0,
      "score_typical": null
     },
@@ -3480,7 +3480,7 @@
        "away": 4,
        "winner": 7,
        "mine": true,
-       "p": 0.579
+       "p": 0.603
       },
       {
        "week": 14,
@@ -3507,7 +3507,7 @@
        "p": 0.404
       }
      ],
-     "share": 0.093,
+     "share": 0.098,
      "p_playoffs": 0.0,
      "score_typical": null
     },
@@ -3519,46 +3519,7 @@
        "away": 4,
        "winner": 7,
        "mine": true,
-       "p": 0.579
-      },
-      {
-       "week": 14,
-       "home": 3,
-       "away": 1,
-       "winner": 3,
-       "mine": false,
-       "p": 0.59
-      },
-      {
-       "week": 14,
-       "home": 6,
-       "away": 5,
-       "winner": 5,
-       "mine": false,
-       "p": 0.319
-      },
-      {
-       "week": 14,
-       "home": 10,
-       "away": 8,
-       "winner": 8,
-       "mine": false,
-       "p": 0.596
-      }
-     ],
-     "share": 0.064,
-     "p_playoffs": 0.0,
-     "score_typical": null
-    },
-    {
-     "games": [
-      {
-       "week": 14,
-       "home": 7,
-       "away": 4,
-       "winner": 7,
-       "mine": true,
-       "p": 0.579
+       "p": 0.603
       },
       {
        "week": 14,
@@ -3585,7 +3546,46 @@
        "p": 0.404
       }
      ],
-     "share": 0.066,
+     "share": 0.069,
+     "p_playoffs": 0.0,
+     "score_typical": null
+    },
+    {
+     "games": [
+      {
+       "week": 14,
+       "home": 7,
+       "away": 4,
+       "winner": 7,
+       "mine": true,
+       "p": 0.603
+      },
+      {
+       "week": 14,
+       "home": 3,
+       "away": 1,
+       "winner": 3,
+       "mine": false,
+       "p": 0.59
+      },
+      {
+       "week": 14,
+       "home": 6,
+       "away": 5,
+       "winner": 5,
+       "mine": false,
+       "p": 0.319
+      },
+      {
+       "week": 14,
+       "home": 10,
+       "away": 8,
+       "winner": 8,
+       "mine": false,
+       "p": 0.596
+      }
+     ],
+     "share": 0.067,
      "p_playoffs": 0.0,
      "score_typical": null
     }
@@ -3593,26 +3593,26 @@
   },
   "5": {
    "decided_week": 14,
-   "p": 0.398,
+   "p": 0.401,
    "opp": 6,
    "p_if_win": 1.0,
-   "p_if_lose": 0.115,
+   "p_if_lose": 0.119,
    "rooting": [
     {
      "week": "14",
      "home": 3,
      "away": 1,
      "if_home_wins": 0.323,
-     "if_away_wins": 0.506,
-     "swing": 0.183
+     "if_away_wins": 0.512,
+     "swing": 0.19
     },
     {
      "week": "14",
      "home": 10,
      "away": 8,
-     "if_home_wins": 0.498,
+     "if_home_wins": 0.505,
      "if_away_wins": 0.33,
-     "swing": 0.168
+     "swing": 0.175
     },
     {
      "week": "14",
@@ -3620,15 +3620,15 @@
      "away": 4,
      "if_home_wins": 0.443,
      "if_away_wins": 0.336,
-     "swing": 0.107
+     "swing": 0.106
     },
     {
      "week": "14",
      "home": 9,
      "away": 12,
-     "if_home_wins": 0.395,
-     "if_away_wins": 0.4,
-     "swing": 0.005
+     "if_home_wins": 0.399,
+     "if_away_wins": 0.402,
+     "swing": 0.004
     }
    ],
    "rooting_given_win": false,
@@ -3665,10 +3665,10 @@
        "away": 4,
        "winner": 7,
        "mine": false,
-       "p": 0.579
+       "p": 0.603
       }
      ],
-     "share": 0.047,
+     "share": 0.048,
      "p_playoffs": 1.0,
      "score_typical": null
     },
@@ -3704,10 +3704,10 @@
        "away": 4,
        "winner": 7,
        "mine": false,
-       "p": 0.579
+       "p": 0.603
       }
      ],
-     "share": 0.03,
+     "share": 0.031,
      "p_playoffs": 1.0,
      "score_typical": null
     },
@@ -3743,46 +3743,7 @@
        "away": 4,
        "winner": 4,
        "mine": false,
-       "p": 0.421
-      }
-     ],
-     "share": 0.047,
-     "p_playoffs": 1.0,
-     "score_typical": null
-    },
-    {
-     "games": [
-      {
-       "week": 14,
-       "home": 6,
-       "away": 5,
-       "winner": 5,
-       "mine": true,
-       "p": 0.319
-      },
-      {
-       "week": 14,
-       "home": 3,
-       "away": 1,
-       "winner": 3,
-       "mine": false,
-       "p": 0.59
-      },
-      {
-       "week": 14,
-       "home": 10,
-       "away": 8,
-       "winner": 10,
-       "mine": false,
-       "p": 0.404
-      },
-      {
-       "week": 14,
-       "home": 7,
-       "away": 4,
-       "winner": 7,
-       "mine": false,
-       "p": 0.579
+       "p": 0.397
       }
      ],
      "share": 0.044,
@@ -3803,6 +3764,45 @@
        "week": 14,
        "home": 3,
        "away": 1,
+       "winner": 3,
+       "mine": false,
+       "p": 0.59
+      },
+      {
+       "week": 14,
+       "home": 10,
+       "away": 8,
+       "winner": 10,
+       "mine": false,
+       "p": 0.404
+      },
+      {
+       "week": 14,
+       "home": 7,
+       "away": 4,
+       "winner": 7,
+       "mine": false,
+       "p": 0.603
+      }
+     ],
+     "share": 0.046,
+     "p_playoffs": 1.0,
+     "score_typical": null
+    },
+    {
+     "games": [
+      {
+       "week": 14,
+       "home": 6,
+       "away": 5,
+       "winner": 5,
+       "mine": true,
+       "p": 0.319
+      },
+      {
+       "week": 14,
+       "home": 3,
+       "away": 1,
        "winner": 1,
        "mine": false,
        "p": 0.41
@@ -3821,10 +3821,10 @@
        "away": 4,
        "winner": 4,
        "mine": false,
-       "p": 0.421
+       "p": 0.397
       }
      ],
-     "share": 0.032,
+     "share": 0.03,
      "p_playoffs": 1.0,
      "score_typical": null
     },
@@ -3860,10 +3860,10 @@
        "away": 4,
        "winner": 4,
        "mine": false,
-       "p": 0.421
+       "p": 0.397
       }
      ],
-     "share": 0.023,
+     "share": 0.021,
      "p_playoffs": 1.0,
      "score_typical": null
     },
@@ -3899,10 +3899,49 @@
        "away": 4,
        "winner": 4,
        "mine": false,
-       "p": 0.421
+       "p": 0.397
       }
      ],
-     "share": 0.033,
+     "share": 0.031,
+     "p_playoffs": 1.0,
+     "score_typical": null
+    },
+    {
+     "games": [
+      {
+       "week": 14,
+       "home": 6,
+       "away": 5,
+       "winner": 6,
+       "mine": true,
+       "p": 0.681
+      },
+      {
+       "week": 14,
+       "home": 3,
+       "away": 1,
+       "winner": 1,
+       "mine": false,
+       "p": 0.41
+      },
+      {
+       "week": 14,
+       "home": 10,
+       "away": 8,
+       "winner": 10,
+       "mine": false,
+       "p": 0.404
+      },
+      {
+       "week": 14,
+       "home": 7,
+       "away": 4,
+       "winner": 7,
+       "mine": false,
+       "p": 0.603
+      }
+     ],
+     "share": 0.069,
      "p_playoffs": 1.0,
      "score_typical": null
     },
@@ -3938,49 +3977,10 @@
        "away": 4,
        "winner": 7,
        "mine": false,
-       "p": 0.579
+       "p": 0.603
       }
      ],
-     "share": 0.064,
-     "p_playoffs": 1.0,
-     "score_typical": null
-    },
-    {
-     "games": [
-      {
-       "week": 14,
-       "home": 6,
-       "away": 5,
-       "winner": 6,
-       "mine": true,
-       "p": 0.681
-      },
-      {
-       "week": 14,
-       "home": 3,
-       "away": 1,
-       "winner": 1,
-       "mine": false,
-       "p": 0.41
-      },
-      {
-       "week": 14,
-       "home": 10,
-       "away": 8,
-       "winner": 10,
-       "mine": false,
-       "p": 0.404
-      },
-      {
-       "week": 14,
-       "home": 7,
-       "away": 4,
-       "winner": 7,
-       "mine": false,
-       "p": 0.579
-      }
-     ],
-     "share": 0.066,
+     "share": 0.067,
      "p_playoffs": 1.0,
      "score_typical": null
     },
@@ -4016,11 +4016,11 @@
        "away": 4,
        "winner": 4,
        "mine": false,
-       "p": 0.421
+       "p": 0.397
       }
      ],
-     "share": 0.048,
-     "p_playoffs": 0.096,
+     "share": 0.045,
+     "p_playoffs": 0.101,
      "score_typical": 115
     },
     {
@@ -4055,11 +4055,11 @@
        "away": 4,
        "winner": 7,
        "mine": false,
-       "p": 0.579
+       "p": 0.603
       }
      ],
-     "share": 0.096,
-     "p_playoffs": 0.046,
+     "share": 0.099,
+     "p_playoffs": 0.045,
      "score_typical": null
     },
     {
@@ -4094,11 +4094,11 @@
        "away": 4,
        "winner": 4,
        "mine": false,
-       "p": 0.421
+       "p": 0.397
       }
      ],
-     "share": 0.069,
-     "p_playoffs": 0.021,
+     "share": 0.066,
+     "p_playoffs": 0.022,
      "score_typical": null
     },
     {
@@ -4133,11 +4133,11 @@
        "away": 4,
        "winner": 7,
        "mine": false,
-       "p": 0.579
+       "p": 0.603
       }
      ],
-     "share": 0.093,
-     "p_playoffs": 0.012,
+     "share": 0.098,
+     "p_playoffs": 0.013,
      "score_typical": null
     },
     {
@@ -4172,11 +4172,11 @@
        "away": 4,
        "winner": 4,
        "mine": false,
-       "p": 0.421
+       "p": 0.397
       }
      ],
-     "share": 0.068,
-     "p_playoffs": 0.006,
+     "share": 0.064,
+     "p_playoffs": 0.005,
      "score_typical": null
     },
     {
@@ -4211,10 +4211,10 @@
        "away": 4,
        "winner": 7,
        "mine": false,
-       "p": 0.579
+       "p": 0.603
       }
      ],
-     "share": 0.139,
+     "share": 0.146,
      "p_playoffs": 0.003,
      "score_typical": null
     },
@@ -4250,10 +4250,10 @@
        "away": 4,
        "winner": 4,
        "mine": false,
-       "p": 0.421
+       "p": 0.397
       }
      ],
-     "share": 0.101,
+     "share": 0.095,
      "p_playoffs": 0.001,
      "score_typical": null
     }
@@ -4279,42 +4279,42 @@
   },
   "8": {
    "decided_week": 14,
-   "p": 0.232,
+   "p": 0.235,
    "opp": 10,
-   "p_if_win": 0.389,
+   "p_if_win": 0.395,
    "p_if_lose": 0.0,
    "rooting": [
     {
      "week": "14",
      "home": 3,
      "away": 1,
-     "if_home_wins": 0.208,
-     "if_away_wins": 0.65,
-     "swing": 0.441
+     "if_home_wins": 0.211,
+     "if_away_wins": 0.66,
+     "swing": 0.449
     },
     {
      "week": "14",
      "home": 6,
      "away": 5,
-     "if_home_wins": 0.503,
-     "if_away_wins": 0.145,
-     "swing": 0.358
-    },
-    {
-     "week": "14",
-     "home": 7,
-     "away": 4,
-     "if_home_wins": 0.431,
-     "if_away_wins": 0.33,
-     "swing": 0.1
+     "if_home_wins": 0.511,
+     "if_away_wins": 0.146,
+     "swing": 0.365
     },
     {
      "week": "14",
      "home": 11,
      "away": 2,
-     "if_home_wins": 0.351,
-     "if_away_wins": 0.433,
-     "swing": 0.082
+     "if_home_wins": 0.356,
+     "if_away_wins": 0.439,
+     "swing": 0.083
+    },
+    {
+     "week": "14",
+     "home": 7,
+     "away": 4,
+     "if_home_wins": 0.428,
+     "if_away_wins": 0.345,
+     "swing": 0.083
     }
    ],
    "rooting_given_win": true,
@@ -4347,16 +4347,16 @@
       },
       {
        "week": 14,
-       "home": 7,
-       "away": 4,
-       "winner": 7,
+       "home": 11,
+       "away": 2,
+       "winner": 2,
        "mine": false,
-       "p": 0.579
+       "p": 0.466
       }
      ],
-     "share": 0.096,
-     "p_playoffs": 0.964,
-     "score_typical": 114
+     "share": 0.078,
+     "p_playoffs": 0.873,
+     "score_typical": 116
     },
     {
      "games": [
@@ -4386,16 +4386,16 @@
       },
       {
        "week": 14,
-       "home": 7,
-       "away": 4,
-       "winner": 4,
+       "home": 11,
+       "away": 2,
+       "winner": 11,
        "mine": false,
-       "p": 0.421
+       "p": 0.534
       }
      ],
-     "share": 0.069,
-     "p_playoffs": 0.677,
-     "score_typical": 120
+     "share": 0.087,
+     "p_playoffs": 0.845,
+     "score_typical": 115
     },
     {
      "games": [
@@ -4425,16 +4425,16 @@
       },
       {
        "week": 14,
-       "home": 7,
-       "away": 4,
-       "winner": 7,
+       "home": 11,
+       "away": 2,
+       "winner": 2,
        "mine": false,
-       "p": 0.579
+       "p": 0.466
       }
      ],
-     "share": 0.139,
-     "p_playoffs": 0.282,
-     "score_typical": 128
+     "share": 0.111,
+     "p_playoffs": 0.332,
+     "score_typical": 127
     },
     {
      "games": [
@@ -4464,16 +4464,16 @@
       },
       {
        "week": 14,
-       "home": 7,
-       "away": 4,
-       "winner": 7,
+       "home": 11,
+       "away": 2,
+       "winner": 2,
        "mine": false,
-       "p": 0.579
+       "p": 0.466
       }
      ],
-     "share": 0.047,
-     "p_playoffs": 0.253,
-     "score_typical": 128
+     "share": 0.036,
+     "p_playoffs": 0.323,
+     "score_typical": 127
     },
     {
      "games": [
@@ -4503,16 +4503,16 @@
       },
       {
        "week": 14,
-       "home": 7,
-       "away": 4,
-       "winner": 4,
+       "home": 11,
+       "away": 2,
+       "winner": 11,
        "mine": false,
-       "p": 0.421
+       "p": 0.534
       }
      ],
-     "share": 0.101,
-     "p_playoffs": 0.251,
-     "score_typical": 130
+     "share": 0.13,
+     "p_playoffs": 0.223,
+     "score_typical": 131
     },
     {
      "games": [
@@ -4542,16 +4542,16 @@
       },
       {
        "week": 14,
-       "home": 7,
-       "away": 4,
-       "winner": 4,
+       "home": 11,
+       "away": 2,
+       "winner": 11,
        "mine": false,
-       "p": 0.421
+       "p": 0.534
       }
      ],
-     "share": 0.032,
-     "p_playoffs": 0.224,
-     "score_typical": 130
+     "share": 0.042,
+     "p_playoffs": 0.173,
+     "score_typical": 131
     },
     {
      "games": [
@@ -4581,15 +4581,15 @@
       },
       {
        "week": 14,
-       "home": 7,
-       "away": 4,
-       "winner": 7,
+       "home": 11,
+       "away": 2,
+       "winner": 2,
        "mine": false,
-       "p": 0.579
+       "p": 0.466
       }
      ],
-     "share": 0.064,
-     "p_playoffs": 0.088,
+     "share": 0.051,
+     "p_playoffs": 0.091,
      "score_typical": 139
     },
     {
@@ -4620,16 +4620,16 @@
       },
       {
        "week": 14,
-       "home": 7,
-       "away": 4,
-       "winner": 4,
+       "home": 11,
+       "away": 2,
+       "winner": 11,
        "mine": false,
-       "p": 0.421
+       "p": 0.534
       }
      ],
-     "share": 0.047,
-     "p_playoffs": 0.064,
-     "score_typical": 140
+     "share": 0.061,
+     "p_playoffs": 0.069,
+     "score_typical": 141
     },
     {
      "games": [
@@ -4659,14 +4659,14 @@
       },
       {
        "week": 14,
-       "home": 7,
-       "away": 4,
-       "winner": 4,
+       "home": 11,
+       "away": 2,
+       "winner": 11,
        "mine": false,
-       "p": 0.421
+       "p": 0.534
       }
      ],
-     "share": 0.068,
+     "share": 0.086,
      "p_playoffs": 0.0,
      "score_typical": null
     },
@@ -4698,14 +4698,14 @@
       },
       {
        "week": 14,
-       "home": 7,
-       "away": 4,
-       "winner": 7,
+       "home": 11,
+       "away": 2,
+       "winner": 2,
        "mine": false,
-       "p": 0.579
+       "p": 0.466
       }
      ],
-     "share": 0.03,
+     "share": 0.024,
      "p_playoffs": 0.0,
      "score_typical": null
     },
@@ -4737,14 +4737,14 @@
       },
       {
        "week": 14,
-       "home": 7,
-       "away": 4,
-       "winner": 4,
+       "home": 11,
+       "away": 2,
+       "winner": 2,
        "mine": false,
-       "p": 0.421
+       "p": 0.466
       }
      ],
-     "share": 0.048,
+     "share": 0.054,
      "p_playoffs": 0.0,
      "score_typical": null
     },
@@ -4776,53 +4776,14 @@
       },
       {
        "week": 14,
-       "home": 7,
-       "away": 4,
-       "winner": 7,
+       "home": 11,
+       "away": 2,
+       "winner": 11,
        "mine": false,
-       "p": 0.579
+       "p": 0.534
       }
      ],
-     "share": 0.044,
-     "p_playoffs": 0.0,
-     "score_typical": null
-    },
-    {
-     "games": [
-      {
-       "week": 14,
-       "home": 10,
-       "away": 8,
-       "winner": 10,
-       "mine": true,
-       "p": 0.404
-      },
-      {
-       "week": 14,
-       "home": 3,
-       "away": 1,
-       "winner": 3,
-       "mine": false,
-       "p": 0.59
-      },
-      {
-       "week": 14,
-       "home": 6,
-       "away": 5,
-       "winner": 6,
-       "mine": false,
-       "p": 0.681
-      },
-      {
-       "week": 14,
-       "home": 7,
-       "away": 4,
-       "winner": 7,
-       "mine": false,
-       "p": 0.579
-      }
-     ],
-     "share": 0.093,
+     "share": 0.041,
      "p_playoffs": 0.0,
      "score_typical": null
     },
@@ -4854,14 +4815,53 @@
       },
       {
        "week": 14,
-       "home": 7,
-       "away": 4,
-       "winner": 4,
+       "home": 11,
+       "away": 2,
+       "winner": 11,
        "mine": false,
-       "p": 0.421
+       "p": 0.534
       }
      ],
-     "share": 0.023,
+     "share": 0.029,
+     "p_playoffs": 0.0,
+     "score_typical": null
+    },
+    {
+     "games": [
+      {
+       "week": 14,
+       "home": 10,
+       "away": 8,
+       "winner": 10,
+       "mine": true,
+       "p": 0.404
+      },
+      {
+       "week": 14,
+       "home": 3,
+       "away": 1,
+       "winner": 3,
+       "mine": false,
+       "p": 0.59
+      },
+      {
+       "week": 14,
+       "home": 6,
+       "away": 5,
+       "winner": 6,
+       "mine": false,
+       "p": 0.681
+      },
+      {
+       "week": 14,
+       "home": 11,
+       "away": 2,
+       "winner": 2,
+       "mine": false,
+       "p": 0.466
+      }
+     ],
+     "share": 0.076,
      "p_playoffs": 0.0,
      "score_typical": null
     },
@@ -4893,14 +4893,14 @@
       },
       {
        "week": 14,
-       "home": 7,
-       "away": 4,
-       "winner": 4,
+       "home": 11,
+       "away": 2,
+       "winner": 2,
        "mine": false,
-       "p": 0.421
+       "p": 0.466
       }
      ],
-     "share": 0.033,
+     "share": 0.036,
      "p_playoffs": 0.0,
      "score_typical": null
     },
@@ -4932,14 +4932,14 @@
       },
       {
        "week": 14,
-       "home": 7,
-       "away": 4,
-       "winner": 7,
+       "home": 11,
+       "away": 2,
+       "winner": 11,
        "mine": false,
-       "p": 0.579
+       "p": 0.534
       }
      ],
-     "share": 0.066,
+     "share": 0.059,
      "p_playoffs": 0.0,
      "score_typical": null
     }
@@ -4965,42 +4965,42 @@
   },
   "11": {
    "decided_week": 14,
-   "p": 0.872,
+   "p": 0.874,
    "opp": 2,
    "p_if_win": 1.0,
-   "p_if_lose": 0.726,
+   "p_if_lose": 0.729,
    "rooting": [
     {
      "week": "14",
      "home": 6,
      "away": 5,
-     "if_home_wins": 0.934,
-     "if_away_wins": 0.741,
+     "if_home_wins": 0.936,
+     "if_away_wins": 0.742,
      "swing": 0.193
     },
     {
      "week": "14",
      "home": 3,
      "away": 1,
-     "if_home_wins": 0.816,
-     "if_away_wins": 0.954,
-     "swing": 0.138
+     "if_home_wins": 0.818,
+     "if_away_wins": 0.955,
+     "swing": 0.137
     },
     {
      "week": "14",
      "home": 10,
      "away": 8,
-     "if_home_wins": 0.912,
-     "if_away_wins": 0.846,
-     "swing": 0.066
+     "if_home_wins": 0.914,
+     "if_away_wins": 0.847,
+     "swing": 0.067
     },
     {
      "week": "14",
      "home": 7,
      "away": 4,
-     "if_home_wins": 0.887,
-     "if_away_wins": 0.853,
-     "swing": 0.034
+     "if_home_wins": 0.885,
+     "if_away_wins": 0.857,
+     "swing": 0.028
     }
    ],
    "rooting_given_win": false,
@@ -5353,7 +5353,7 @@
       }
      ],
      "share": 0.054,
-     "p_playoffs": 0.992,
+     "p_playoffs": 0.993,
      "score_typical": null
     },
     {
@@ -5431,7 +5431,7 @@
       }
      ],
      "share": 0.024,
-     "p_playoffs": 0.936,
+     "p_playoffs": 0.947,
      "score_typical": 110
     },
     {
@@ -5470,7 +5470,7 @@
       }
      ],
      "share": 0.076,
-     "p_playoffs": 0.919,
+     "p_playoffs": 0.925,
      "score_typical": 112
     },
     {
@@ -5509,7 +5509,7 @@
       }
      ],
      "share": 0.111,
-     "p_playoffs": 0.689,
+     "p_playoffs": 0.693,
      "score_typical": 117
     },
     {
@@ -5587,7 +5587,7 @@
       }
      ],
      "share": 0.036,
-     "p_playoffs": 0.23,
+     "p_playoffs": 0.232,
      "score_typical": 126
     },
     {
@@ -5626,7 +5626,7 @@
       }
      ],
      "share": 0.051,
-     "p_playoffs": 0.202,
+     "p_playoffs": 0.203,
      "score_typical": 125
     }
    ]
@@ -5645,39 +5645,39 @@
   "by_wins": [
    {
     "wins": 6.0,
-    "share": 0.579,
+    "share": 0.603,
     "p_playoffs": 0.0
    },
    {
     "wins": 7.0,
-    "share": 0.421,
-    "p_playoffs": 0.23
+    "share": 0.397,
+    "p_playoffs": 0.219
    }
   ],
   "w14_win_by_score": [
    {
     "lo": 0,
     "hi": 100,
-    "p_playoffs": 0.054,
-    "n": 411
+    "p_playoffs": 0.053,
+    "n": 453
    },
    {
     "lo": 100,
     "hi": 115,
-    "p_playoffs": 0.11,
-    "n": 2057
+    "p_playoffs": 0.109,
+    "n": 2114
    },
    {
     "lo": 115,
     "hi": 130,
-    "p_playoffs": 0.188,
-    "n": 3330
+    "p_playoffs": 0.183,
+    "n": 3089
    },
    {
     "lo": 130,
     "hi": null,
-    "p_playoffs": 0.405,
-    "n": 2618
+    "p_playoffs": 0.402,
+    "n": 2289
    }
   ],
   "rooting": [
@@ -5685,45 +5685,45 @@
     "week": "14",
     "home": 3,
     "away": 1,
-    "if_home_wins": 0.092,
-    "if_away_wins": 0.43,
-    "swing": 0.338
+    "if_home_wins": 0.082,
+    "if_away_wins": 0.414,
+    "swing": 0.332
    },
    {
     "week": "14",
     "home": 6,
     "away": 5,
-    "if_home_wins": 0.315,
-    "if_away_wins": 0.048,
-    "swing": 0.267
+    "if_home_wins": 0.302,
+    "if_away_wins": 0.041,
+    "swing": 0.261
    },
    {
     "week": "14",
     "home": 10,
     "away": 8,
-    "if_home_wins": 0.332,
-    "if_away_wins": 0.159,
-    "swing": 0.173
+    "if_home_wins": 0.331,
+    "if_away_wins": 0.142,
+    "swing": 0.189
    },
    {
     "week": "14",
     "home": 11,
     "away": 2,
-    "if_home_wins": 0.211,
-    "if_away_wins": 0.251,
-    "swing": 0.04
+    "if_home_wins": 0.202,
+    "if_away_wins": 0.239,
+    "swing": 0.037
    },
    {
     "week": "14",
     "home": 9,
     "away": 12,
-    "if_home_wins": 0.233,
-    "if_away_wins": 0.227,
+    "if_home_wins": 0.222,
+    "if_away_wins": 0.216,
     "swing": 0.006
    }
   ],
   "decided_week": 14,
-  "p_if_win": 0.23,
+  "p_if_win": 0.219,
   "p_if_lose": 0.0,
   "paths": [
    {
@@ -5734,7 +5734,7 @@
       "away": 4,
       "winner": 4,
       "mine": true,
-      "p": 0.421
+      "p": 0.397
      },
      {
       "week": 14,
@@ -5761,9 +5761,9 @@
       "p": 0.404
      }
     ],
-    "share": 0.048,
-    "p_playoffs": 0.915,
-    "score_typical": 115
+    "share": 0.045,
+    "p_playoffs": 0.91,
+    "score_typical": 114
    },
    {
     "games": [
@@ -5773,7 +5773,7 @@
       "away": 4,
       "winner": 4,
       "mine": true,
-      "p": 0.421
+      "p": 0.397
      },
      {
       "week": 14,
@@ -5800,9 +5800,9 @@
       "p": 0.596
      }
     ],
-    "share": 0.069,
-    "p_playoffs": 0.368,
-    "score_typical": 126
+    "share": 0.066,
+    "p_playoffs": 0.343,
+    "score_typical": 125
    },
    {
     "games": [
@@ -5812,7 +5812,7 @@
       "away": 4,
       "winner": 4,
       "mine": true,
-      "p": 0.421
+      "p": 0.397
      },
      {
       "week": 14,
@@ -5839,9 +5839,9 @@
       "p": 0.404
      }
     ],
-    "share": 0.068,
-    "p_playoffs": 0.147,
-    "score_typical": 132
+    "share": 0.064,
+    "p_playoffs": 0.151,
+    "score_typical": 130
    },
    {
     "games": [
@@ -5851,46 +5851,7 @@
       "away": 4,
       "winner": 4,
       "mine": true,
-      "p": 0.421
-     },
-     {
-      "week": 14,
-      "home": 3,
-      "away": 1,
-      "winner": 3,
-      "mine": false,
-      "p": 0.59
-     },
-     {
-      "week": 14,
-      "home": 6,
-      "away": 5,
-      "winner": 6,
-      "mine": false,
-      "p": 0.681
-     },
-     {
-      "week": 14,
-      "home": 10,
-      "away": 8,
-      "winner": 8,
-      "mine": false,
-      "p": 0.596
-     }
-    ],
-    "share": 0.101,
-    "p_playoffs": 0.109,
-    "score_typical": 135
-   },
-   {
-    "games": [
-     {
-      "week": 14,
-      "home": 7,
-      "away": 4,
-      "winner": 4,
-      "mine": true,
-      "p": 0.421
+      "p": 0.397
      },
      {
       "week": 14,
@@ -5917,9 +5878,48 @@
       "p": 0.404
      }
     ],
-    "share": 0.023,
-    "p_playoffs": 0.1,
-    "score_typical": 132
+    "share": 0.021,
+    "p_playoffs": 0.096,
+    "score_typical": 125
+   },
+   {
+    "games": [
+     {
+      "week": 14,
+      "home": 7,
+      "away": 4,
+      "winner": 4,
+      "mine": true,
+      "p": 0.397
+     },
+     {
+      "week": 14,
+      "home": 3,
+      "away": 1,
+      "winner": 3,
+      "mine": false,
+      "p": 0.59
+     },
+     {
+      "week": 14,
+      "home": 6,
+      "away": 5,
+      "winner": 6,
+      "mine": false,
+      "p": 0.681
+     },
+     {
+      "week": 14,
+      "home": 10,
+      "away": 8,
+      "winner": 8,
+      "mine": false,
+      "p": 0.596
+     }
+    ],
+    "share": 0.095,
+    "p_playoffs": 0.087,
+    "score_typical": 135
    }
   ],
   "cut_gap": {
@@ -5928,7 +5928,7 @@
   },
   "sequence": {
    "mode": "need",
-   "share_of_outcomes": 0.097,
+   "share_of_outcomes": 0.087,
    "facts": [],
    "steps": [
     {
@@ -5945,14 +5945,14 @@
      "home": 6,
      "away": 5,
      "winner": 6,
-     "p_given": 0.933,
+     "p_given": 0.94,
      "mine": false,
      "i_win": false
     }
    ],
-   "my_score_typical": 122.0,
-   "all_steps_share": 0.149,
-   "p_result_if_all": 0.448
+   "my_score_typical": 121.0,
+   "all_steps_share": 0.139,
+   "p_result_if_all": 0.426
   }
  },
  "lineup": {
@@ -6010,7 +6010,7 @@
     "ppg": 11.1,
     "games": 10,
     "av": 11.07,
-    "change": "new"
+    "change": ""
    },
    {
     "id": 4374302,
@@ -6109,20 +6109,9 @@
     "change": ""
    }
   ],
-  "current_total": 108.1,
+  "current_total": 109.3,
   "optimal_total": 109.3,
-  "swaps": [
-   {
-    "in": "Cam Skattebo",
-    "in_proj": 10.6,
-    "out": "Jordan Mason",
-    "out_proj": 9.4,
-    "out_reason": null,
-    "slot": "RB",
-    "p": 0.54,
-    "tossup": true
-   }
-  ],
+  "swaps": [],
   "holes": [],
   "pickups": [
    {
