@@ -501,6 +501,48 @@ def run(slug):
         my["paths"] = paths[:5]
         my["cut_gap"] = {"my_pf": round(T[me]["record"]["pointsFor"], 1), "sixth_pf": next(round(T[t]["record"]["pointsFor"], 1) for t in sorted(T, key=lambda t: T[t]["playoffSeed"]) if T[t]["playoffSeed"] == CUT)}
 
+    # ---- the same "what has to happen" detail for every team (Playoffs tab: tap any team)
+    def team_detail(t):
+        if not lastg or not any(t in k for k in lastg): return None
+        mk_ = lambda s_: s_[2][t] <= CUT
+        kL = next(k for k in lastg if t in k); tkey = ("w%d" % LW,) + kL
+        won = lambda s_: s_[3][tkey] == (kL[0] == t)
+        pall = sum(map(mk_, sims)) / N
+        W_ = [s_ for s_ in sims if won(s_)]; L_ = [s_ for s_ in sims if not won(s_)]
+        out_ = {"decided_week": LW, "p": round(pall, 3), "opp": kL[1] if kL[0] == t else kL[0],
+                "p_if_win": round(sum(map(mk_, W_)) / len(W_), 3) if W_ else None,
+                "p_if_lose": round(sum(map(mk_, L_)) / len(L_), 3) if L_ else None}
+        if pall >= 0.995 or pall <= 0.005:
+            out_["rooting"] = []; out_["paths"] = []; return out_
+        base_ = W_ if (out_["p_if_lose"] or 0) < 0.01 else sims
+        rt = []
+        for k in sims[0][3]:
+            if t in (k[1], k[2]): continue
+            yes = [s_ for s_ in base_ if s_[3][k]]; no = [s_ for s_ in base_ if not s_[3][k]]
+            if len(yes) < 300 or len(no) < 300: continue
+            py, pn = sum(map(mk_, yes)) / len(yes), sum(map(mk_, no)) / len(no)
+            rt.append({"week": k[0][1:], "home": k[1], "away": k[2], "if_home_wins": round(py, 3), "if_away_wins": round(pn, 3), "swing": round(abs(py - pn), 3)})
+        rt.sort(key=lambda r: -r["swing"])
+        out_["rooting"] = rt[:4]; out_["rooting_given_win"] = base_ is W_
+        top = [("w" + r["week"], r["home"], r["away"]) for r in rt[:3]]
+        combos = {}
+        for s_ in sims:
+            combos.setdefault((won(s_),) + tuple(s_[3][k] for k in top), []).append(s_)
+        ps = []
+        for c, sub in combos.items():
+            if len(sub) < 100: continue
+            pin = sum(map(mk_, sub)) / len(sub)
+            need = sorted(s_[4].get(t, 0) for s_ in sub if mk_(s_))
+            games = [{"week": LW, "home": kL[0], "away": kL[1], "winner": t if c[0] else out_["opp"], "mine": True}]
+            for k, hw in zip(top, c[1:]):
+                games.append({"week": int(k[0][1:]), "home": k[1], "away": k[2], "winner": k[1] if hw else k[2], "mine": False})
+            ps.append({"games": games, "share": round(len(sub) / N, 3), "p_playoffs": round(pin, 3),
+                       "score_typical": round(need[len(need) // 4]) if need and 0.05 <= pin < 0.97 else None})
+        ps.sort(key=lambda x: -x["p_playoffs"])
+        out_["paths"] = ps
+        return out_
+    team_detail_all = {str(t): team_detail(t) for t in T}
+
     # ---- "what needs to happen": the sequence that gets me in (or, if I'm likely in, the sequence that knocks me out)
     if me is not None and my:
         pm = my_p = next(r["p_playoffs"] for r in race["teams"] if r["id"] == me)
@@ -576,7 +618,7 @@ def run(slug):
         import traceback; traceback.print_exc()
 
     out = {"generated_utc": dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).isoformat() + "Z", "current_week": W, "next_week": NXT, "final_regular_week": FINAL,
-           "playoff_weeks": [FINAL + 1, league.get("finalScoringPeriod") or FINAL + 3], "my_team_id": me, "matchups": mw, "race": race, "my": my, "lineup": my_lineup,
+           "playoff_weeks": [FINAL + 1, league.get("finalScoringPeriod") or FINAL + 3], "my_team_id": me, "matchups": mw, "race": race, "race_detail": team_detail_all, "my": my, "lineup": my_lineup,
            "assumptions": {"remaining_player_sd": SD_POS, "team_sd_future_week": TEAM_SD, "lock_threshold": LOCK, "sims": N,
                            "notes": "Win >=99% counts as a win. Players never score below 0. Week-14+ scores use ESPN projections, so they are rough."}}
     (d / "outlook.json").write_text(json.dumps(out, indent=1))

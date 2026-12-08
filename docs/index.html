@@ -583,6 +583,42 @@ function seqView(d){
   if(q.p_result_if_all!=null)h+=`<p class="note">If all of this happens: ${pct(q.p_result_if_all)} ${need?'to get in':'to miss'}.</p>`;
   return h+`</div>`;
 }
+const poSel={};
+function poTab(d,l){
+  const {out,teams,meta}=d,r=out?.race;if(!r)return '<div class="empty">No playoff data yet.</div>';
+  const T={};(teams||[]).forEach(t=>T[t.id]=t);const me=meta.my_team_id,D=out.race_detail||{};
+  const sel=poSel[l.slug]??me;
+  const chips=`<div class="tm" id="po-team">`+[...(teams||[])].sort((a,b)=>a.playoffSeed-b.playoffSeed).map(t=>{const rr=r.teams.find(x=>x.id===t.id);
+    return `<button data-go="po:${t.id}" aria-pressed="${t.id===sel}">${t.id===me?'⭐ ':''}${(nm(T,t.id))}<small>${t.record.wins}-${t.record.losses} · ${rr?(rr.p_playoffs>=.995?'In':rr.p_playoffs<=.005?'Out':pct(rr.p_playoffs)):''}</small></button>`}).join('')+`</div>`;
+  if(sel===me)return chips+raceView(d)+(pathsView(d)||seqView(d))+oddsView(d,l);
+  return chips+teamPoView(d,sel,D[sel])+oddsView(d,l);
+}
+function teamPoView(d,tid,x){
+  const {out,teams,meta}=d,T={};(teams||[]).forEach(t=>T[t.id]=t);const me=meta.my_team_id,t=T[tid];
+  const rr=out.race.teams.find(z=>z.id===tid),p=rr?.p_playoffs??0;
+  const lbl='font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin:14px 0 4px';
+  let h=`<div class="card" style="text-align:center"><div class="muted" style="font-size:13px">${(nm(T,tid))} · ${t.record.wins}-${t.record.losses} · ${Math.round(t.record.pointsFor)} pts · seed ${t.playoffSeed}</div><div class="big-pct" style="color:var(--${p>=.995?'good':p>=.5?'warn':'bad'})">${p>=.995?'In':p<=.005?'Out':pct(p)}</div><div class="muted" style="font-size:13px;margin-top:4px">playoff chance · top ${out.race.cut} make it</div></div>`;
+  if(!x)return h+`<div class="card"><p class="muted" style="margin:0">No regular-season games left to decide.</p></div>`;
+  if(p>=.995)return h+`<div class="card"><div class="ready" style="margin:0"><span class="dot"></span>Clinched. Nothing can knock them out.</div></div>`;
+  if(p<=.005)return h+`<div class="card"><div class="ready" style="margin:0"><span class="dot red"></span>Eliminated. No path left.</div></div>`;
+  const line=g=>{const lo=g.winner===g.home?g.away:g.home;return `${g.winner===me?'You':(nm(T,g.winner))} beat${g.winner===me?'':''} ${lo===me?'you':(nm(T,lo))}`};
+  const wk=x.decided_week,vs=x.opp===me?'you':nm(T,x.opp);
+  h+=`<div class="sec">${p<.5?'What has to happen':'How they could miss'}</div><div class="card">`;
+  h+=`<p style="margin:0 0 10px">${x.p_if_lose<.01?`<b>Must beat ${vs} in week ${wk}.</b> `:x.p_if_win>=.995?`<b>A win over ${vs} in week ${wk} locks it.</b> `:''}<span class="muted">Win → ${pct(x.p_if_win)} · lose → ${pct(x.p_if_lose)}</span></p>`;
+  const P=x.paths||[];
+  const show=p<.5?P.filter(z=>z.p_playoffs>=.05).slice(0,4):[...P].sort((a,b)=>a.p_playoffs-b.p_playoffs).filter(z=>z.p_playoffs<.95).slice(0,4);
+  if(show.length){const b=show[0],odds=z=>p<.5?pct(z.p_playoffs)+' in':pct(1-z.p_playoffs)+' out';
+    h+=`<div class="muted" style="${lbl};margin-top:4px">${p<.5?'Best path':'Worst case'} · ${odds(b)}</div>`;
+    h+=b.games.map(g=>`<div class="act"><span class="ico ${g.mine?'y':''}">${g.mine?'!':'→'}</span><div><b>${line(g)}</b><div class="muted">Week ${g.week}${g.mine?' · their game':''}</div></div></div>`).join('');
+    if(b.score_typical&&p<.5)h+=`<div class="act"><span class="ico y">↑</span><div><b>Score about ${b.score_typical}+</b><div class="muted">Ties are broken by total points</div></div></div>`;
+    h+=`<p class="note">All of this happens about ${pct(b.share)} of the time.</p>`;
+    if(show.length>1)h+=`<div class="muted" style="${lbl}">${p<.5?'Other ways in':'Other bad outcomes'}</div>`+show.slice(1).map(z=>{const diff=z.games.filter((g,i)=>g.winner!==b.games[i].winner);
+      return `<div class="act"><span class="ico">↳</span><div><b>Same, but ${diff.map(line).join(' and ')}</b><div class="muted">happens ${pct(z.share)}</div></div><span class="gain" style="${p<.5?'':'color:var(--bad)'}">${odds(z)}</span></div>`}).join('')}
+  const rt=(x.rooting||[]).filter(z=>z.swing>=.03);
+  if(rt.length)h+=`<div class="muted" style="${lbl}">They root for${x.rooting_given_win?' (if they win)':''}</div>`+rt.map(z=>{const g=z.if_home_wins>z.if_away_wins?z.home:z.away,lo=g===z.home?z.away:z.home;
+    return `<div class="act"><span class="ico">📣</span><div><b>${g===me?'You':(nm(T,g))}</b><div class="muted">over ${lo===me?'you':(nm(T,lo))} · wk ${z.week}</div></div><span class="gain">+${Math.round(z.swing*100)}%</span></div>`}).join('');
+  return h+`<p class="note">From ${out.assumptions.sims.toLocaleString()} simulated finishes using ESPN projections. Estimates, not promises.</p></div>`;
+}
 function pathsView(d){
   const {out,teams,meta}=d,m=out?.my,P=m?.paths;if(!P?.length||m.sequence?.mode!=='need')return '';
   const T={};(teams||[]).forEach(t=>T[t.id]=t);const me=meta.my_team_id,wk=m.decided_week;
@@ -619,8 +655,8 @@ function raceView(d){
 }
 function oddsView(d){
   const {out,teams,meta}=d,T={};(teams||[]).forEach(t=>T[t.id]=t);const me=meta.my_team_id;const r=out?.race;if(!r)return '';
-  return `<div class="sec">Every team</div><div class="card">`+r.teams.map(t=>`<div class="odds ${t.id===me?'me':''}"><span class="t">${nm(T,t.id)}</span><span class="b"><i style="width:${t.p_playoffs*100}%"></i></span><span class="p">${pct(t.p_playoffs)}</span></div>`).join('')+
-   `<p class="note">${out.assumptions.sims.toLocaleString()} simulations · 99%+ counts as a win · estimates, not promises</p></div>`;
+  return `<div class="sec">Every team</div><div class="card">`+r.teams.map(t=>`<div class="odds ${t.id===me?'me':''} btn" data-go="po:${t.id}" style="cursor:pointer"><span class="t">${nm(T,t.id)}</span><span class="b"><i style="width:${t.p_playoffs*100}%"></i></span><span class="p">${pct(t.p_playoffs)}</span></div>`).join('')+
+   `<p class="note">Tap a team to see its path · ${out.assumptions.sims.toLocaleString()} simulations · 99%+ counts as a win · estimates, not promises</p></div>`;
 }
 
 /* ---------- overview ---------- */
@@ -691,7 +727,7 @@ function standingsTab(d){
   return h+`</table><p class="note">Above the dashed line = in the playoffs today. Ties go to total points.</p></div>`;
 }
 const TAB_FN={overview:overviewTab,players:playersTab,trade:tradeTab,lineup:d=>lineupView(d)||'<div class="empty">No lineup data yet.</div>',matchups:matchupsTab,
-  playoffs:d=>(raceView(d)+(pathsView(d)||seqView(d))+oddsView(d))||'<div class="empty">No playoff data yet.</div>',roster:rosterTab,report:reportTab,standings:standingsTab};
+  playoffs:poTab,roster:rosterTab,report:reportTab,standings:standingsTab};
 
 function renderTab(d,l,tab,anchor){
   subSel[l.slug]=tab;
@@ -718,6 +754,7 @@ function renderTab(d,l,tab,anchor){
     else if(g==='fix')renderTab(d,l,'lineup','matchup-check');
     else if(g==='pf'){plSel[l.slug]=b.dataset.v;renderTab(d,l,'players')}
     else if(g==='pp'){plPos[l.slug]=b.dataset.v;renderTab(d,l,'players')}
+    else if(g.startsWith('po:')){poSel[l.slug]=+g.slice(3);renderTab(d,l,'playoffs','po-team')}
     else if(g.startsWith('t:')){tradeAct(d,l,g.slice(2),b.dataset);renderTab(d,l,'trade',b.dataset.to||false)}
     else renderTab(d,l,g);
   };
