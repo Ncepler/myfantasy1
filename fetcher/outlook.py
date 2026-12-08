@@ -85,11 +85,22 @@ def perf_stats(h, upto):
     return out
 
 
+# Backtest on this season (2,054 player-games, weeks 5-13, both leagues): ESPN's projection alone had the
+# lowest error (MAE 5.87). Blending in recent form or past misses made it worse (5.88-6.13). So we use it as is.
+# How far real scores land from the projection (SD of actual - projected), measured the same way:
+MISS_SD = {"QB": 8.3, "RB": 8.0, "WR": 7.7, "TE": 6.2, "K": 4.9, "D/ST": 5.7}
+P_START = 0.60  # a lineup swap is worth making if the new player outscores the old one at least this often
+P_ADD = 0.65    # a pickup also costs a roster spot, so it needs a clearer edge
+
+
 def adjust(proj, ps):
-    """Trend-adjusted projection: ESPN's number nudged by 30% of the player's average miss over his last 6 games (capped at ±4)."""
-    if proj <= 0 or not ps or ps.get("n6", 0) < 3:
-        return proj
-    return max(0.0, proj + max(-4.0, min(4.0, 0.3 * ps["resid6"])))
+    return proj
+
+
+def p_beats(a_proj, a_pos, b_proj, b_pos):
+    """Chance player A outscores player B this week (checked against this season's real results)."""
+    sd = math.sqrt(MISS_SD.get(a_pos, 7.5) ** 2 + MISS_SD.get(b_pos, 7.5) ** 2)
+    return phi((a_proj - b_proj) / sd)
 
 
 def team_rows(t, rosters, PN, bye, H, upto):
@@ -106,7 +117,8 @@ def team_rows(t, rosters, PN, bye, H, upto):
         a = adjust(pr, ps) if reason is None else 0.0
         out.append(dict(id=e["playerId"], name=e["name"], pos=pos_of(e), slot=e["lineupSlot"], inj=e["injuryStatus"], team=e.get("proTeamId"),
                         proj=round(pr, 1), adj=round(a, 1), ready=reason is None, reason=reason,
-                        value=max(pr, (p.get("season_points") or 0) / 13.0), season=p.get("season_points") or 0))
+                        value=max(pr, (p.get("season_points") or 0) / 13.0), season=p.get("season_points") or 0,
+                        ppg=(ps or {}).get("avg") or 0.0, games=(ps or {}).get("games") or 0))
     return out
 
 
@@ -144,8 +156,9 @@ def build_lineup(me, opp, rosters, PN, fa_next, slots, bye, deadline_ms, week, H
         same = [r for r in outs if r["pos"] == o["pos"]] or outs
         out = same[0] if same else None
         if out: outs.remove(out)
+        pb = 1.0 if (not out or out["reason"]) else p_beats(o["adj"], o["pos"], out["adj"], out["pos"])
         swaps.append({"in": o["name"], "in_proj": o["adj"], "out": out["name"] if out else None, "out_proj": out["adj"] if out else 0,
-                      "out_reason": out["reason"] if out else None, "slot": o["slot"]})
+                      "out_reason": out["reason"] if out else None, "slot": o["slot"], "p": round(pb, 2), "tossup": pb < P_START})
     holes = [o["slot"] for o in opt if o["id"] is None]
 
     # matchup check: both teams start their best players
@@ -167,27 +180,47 @@ def build_lineup(me, opp, rosters, PN, fa_next, slots, bye, deadline_ms, week, H
         ps = perf_stats(H.get(str(f["playerId"])), upto)
         fa_rows.append(dict(id=f["playerId"], name=f["name"], pos=f["pos"], slot="BE", inj=f.get("injuryStatus"), team=f.get("proTeamId"),
                             proj=round(pr, 1), adj=round(adjust(pr, ps), 1), ready=True, reason=None, value=pr, season=f.get("season_points") or 0,
+                            ppg=(ps or {}).get("avg") or 0.0, games=(ps or {}).get("games") or 0,
                             kind="free agent" if f.get("status") == "FREEAGENT" else "waiver claim"))
     fa_rows = sorted(fa_rows, key=lambda r: -r["adj"])[:60]
-    picks, cur_rows, base = [], list(rows), opt_total
-    for _ in range(3):
+    picks, close, cur_rows, base = [], [], list(rows), opt_total
+    tried = set()
+    for _ in range(6):
+        if len(picks) == 3: break
+        opt_now = optimize(cur_rows, slots)[0]
         best = None
         for f in fa_rows:
-            if any(p_["id"] == f["id"] for p_ in picks): continue
-            _, u2, t2 = optimize(cur_rows + [f], slots)
+            if f["id"] in tried: continue
+            o2, u2, t2 = optimize(cur_rows + [f], slots)
             if f["id"] not in u2: continue
             g = t2 - base
-            if best is None or g > best[1]: best = (f, g, t2)
-        if not best: break
-        f, g, t2 = best
-        hole = any(o["id"] is None and (o["slot"] == f["pos"] or (o["slot"] == "FLEX" and f["pos"] in ("RB", "WR", "TE"))) for o in optimize(cur_rows, slots)[0])
-        need = 0.0 if hole else (1.0 if short else (3.5 if f["pos"] in ("QB", "K", "D/ST") else 1.9))
-        if g <= need: break
-        _, u_now, _ = optimize(cur_rows + [f], slots)
-        bench = sorted([r for r in cur_rows if r["slot"] == "BE" and r["id"] not in u_now], key=lambda r: r["value"])
-        d = bench[0] if (len(cur_rows) >= capacity and bench) else None
-        picks.append({"slot": f["pos"], "add": f["name"], "add_pos": f["pos"], "add_team": f["team"], "add_proj": f["adj"],
-                      "replaces": None, "gain": round(g, 1), "kind": f["kind"], "drop": d["name"] if d else None, "fills_hole": hole, "id": f["id"]})
+            if best is None or g > best[1]: best = (f, g, t2, o2)
+        if not best or best[1] <= 0.05: break
+        f, g, t2, o2 = best
+        tried.add(f["id"])
+        hole = any(o["id"] is None and (o["slot"] == f["pos"] or (o["slot"] == "FLEX" and f["pos"] in ("RB", "WR", "TE"))) for o in opt_now)
+        # who he pushes out of the lineup, and how often he'd actually outscore that player
+        ids2 = {o["id"] for o in o2}
+        bumped = next((o for o in opt_now if o["id"] is not None and o["id"] not in ids2), None)
+        pb = 1.0 if hole or not bumped else p_beats(f["adj"], f["pos"], bumped["adj"], bumped["pos"])
+        # who to drop: a bench player who isn't needed this week AND isn't a better player over the season
+        need_drop = len(cur_rows) >= capacity
+        d = None
+        if need_drop:
+            cands = [r for r in cur_rows if r["slot"] != "IR" and r["id"] not in ids2]
+            ok = [r for r in cands if r["ppg"] <= max(f["ppg"], f["adj"]) or r["games"] == 0 or (r["reason"] in ("out", "on IR") and r["ppg"] < f["adj"] + 3)]
+            d = min(ok, key=lambda r: (r["ppg"], r["adj"])) if ok else None
+        item = {"slot": f["pos"], "add": f["name"], "add_pos": f["pos"], "add_team": f["team"], "add_proj": f["adj"], "add_ppg": round(f["ppg"], 1),
+                "replaces": bumped["name"] if bumped else None, "replaces_proj": bumped["adj"] if bumped else 0,
+                "gain": round(g, 1), "p": round(pb, 2), "kind": f["kind"], "drop": d["name"] if d else None,
+                "drop_ppg": round(d["ppg"], 1) if d else None, "fills_hole": hole, "id": f["id"]}
+        if not hole and pb < P_ADD:
+            item["why_not"] = f"beats {bumped['name'] if bumped else 'your starter'} only {round(pb * 100)}% of the time"
+            close.append(item); continue
+        if need_drop and not d:
+            item["why_not"] = "everyone you could drop is a better player over the season"
+            close.append(item); continue
+        picks.append(item)
         cur_rows = [r for r in cur_rows if not d or r["id"] != d["id"]] + [f]
         base = t2
     pick_gain = round(sum(p_["gain"] for p_ in picks), 1)
@@ -207,7 +240,7 @@ def build_lineup(me, opp, rosters, PN, fa_next, slots, bye, deadline_ms, week, H
                     mine2 = [r for r in rows if r["id"] != b["id"]] + [dict(g, slot="BE")]
                     _, _, m2 = optimize(mine2, slots)
                     my_gain = m2 - opt_total
-                    if my_gain < 3: continue
+                    if my_gain < 4: continue
                     their2 = [r for r in their if r["id"] != g["id"]] + [dict(b, slot="BE")]
                     _, _, t2 = optimize(their2, slots)
                     their_gain = t2 - their_base
@@ -216,7 +249,8 @@ def build_lineup(me, opp, rosters, PN, fa_next, slots, bye, deadline_ms, week, H
                     score = my_gain + 0.5 * their_gain + 3 * min(fair, 1.3)
                     trades.append({"team": t, "give": b["name"], "give_pos": b["pos"], "give_team": b["team"], "get": g["name"], "get_pos": g["pos"],
                                    "get_team": g["team"], "my_gain": round(my_gain, 1), "their_gain": round(their_gain, 1),
-                                   "fair": round(fair, 2), "rival": 0.05 < race_p.get(t, 0) < 0.95, "score": score})
+                                   "fair": round(fair, 2), "rival": 0.05 < race_p.get(t, 0) < 0.95, "score": score,
+                                   "p_after": round(phi((m2 - opp_total) / (TEAM_SD * math.sqrt(2))), 3) if opp_total is not None else None})
         trades.sort(key=lambda x: -x["score"])
         seen, top = set(), []
         for x in trades:
@@ -233,12 +267,13 @@ def build_lineup(me, opp, rosters, PN, fa_next, slots, bye, deadline_ms, week, H
     trade = {"recommended": bool(trades) and (short and pick_gain < short_by or bool(unfixed)), "deadline_open": deadline_open,
              "reason": ("No usable free agent for " + ", ".join(unfixed)) if unfixed else ("Pickups don't close the gap" if short and pick_gain < short_by else "Not needed for this week")}
     swap_gain = round(opt_total - cur_total, 1)
-    status = "red" if (not_ready or holes or short) else ("yellow" if swap_gain >= 0.5 else "green")
+    real_swaps = [w for w in swaps if not w["tossup"]]
+    status = "red" if (not_ready or holes or short) else ("yellow" if real_swaps else "green")
     if holes and any(p_["fills_hole"] for p_ in picks):
         head, action = f"Needs a pickup: {', '.join(holes)}", "pickups"
     elif not_ready:
         head, action = f"{len(not_ready)} starter{'s' if len(not_ready) != 1 else ''} can't play: fix lineup", "lineup"
-    elif swap_gain >= 0.5:
+    elif real_swaps:
         head, action = f"Lineup not optimized (+{swap_gain} pts)", "lineup"
     elif short:
         head, action = f"Best lineup still ~{short_by} pts short", "fix"
@@ -251,7 +286,8 @@ def build_lineup(me, opp, rosters, PN, fa_next, slots, bye, deadline_ms, week, H
             "swaps": swaps, "holes": holes, "pickups": picks, "pickup_gain": pick_gain, "trade": trade, "trades": trades,
             "matchup": {"opp": opp, "my_best": round(opt_total, 1), "opp_best": round(opt_total if opp_total is None else opp_total, 1),
                         "p_win": round(p_win, 3) if p_win is not None else None, "target": TARGET, "short": short, "short_by": short_by, "fix": fix},
-            "method": "Trend-adjusted projection = ESPN projection + 30% of the player's average miss over his last 6 games (max ±4)."}
+            "close_calls": close,
+            "method": "ESPN projection (most accurate of the methods backtested on this season). A move is recommended only if the new player outscores the old one at least 60% of the time (lineup swap) or 65% (pickup), using how far real scores landed from projections this season."}
 
 
 def run(slug):

@@ -309,21 +309,31 @@ function weekView(d,wk){
 }
 
 /* ---------- lineup tab ---------- */
+const odds=x=>x>=.995?'always':Math.round(x*100)+'% of the time';
+
 function lineupView(d){
   const L=d.out?.lineup;if(!L)return '';const B=idx(d);
   let h=`<div class="card"><div class="ready" style="margin:0 0 4px"><span class="dot ${L.status}"></span>${esc(L.headline)}</div>
    <div class="muted" style="font-size:13px">Week ${L.week} · ${L.ready}/${L.slots} ready · proj ${L.optimal_total}${L.optimal_total!==L.current_total?` (now ${L.current_total})`:''}</div></div>`;
   const nr=L.not_ready||[];
   h+=checkView(d);
-  if(L.swaps.length||L.pickups.length){
+  const SW=L.swaps.filter(w=>!w.tossup),TS=L.swaps.filter(w=>w.tossup);
+  if(SW.length||L.pickups.length){
     h+=`<div class="sec">Do this</div><div class="card" id="lineup-pickups">`;
-    L.swaps.forEach(w=>{const r=w.out_reason&&REASON[w.out_reason];h+=`<div class="act"><span class="ico g">↑</span><div><b>Start ${esc(w.in)}</b><div class="muted">bench ${esc(w.out||'–')}${r?` <span class="badge ${r[1]}">${r[0]}</span>`:''}</div></div><span class="gain">${plus(w.in_proj-(w.out_reason?0:w.out_proj))}</span></div>`});
-    L.pickups.forEach(p=>h+=`<div class="act"><span class="ico ${p.fills_hole?'r':'y'}">+</span><div><b>Add ${esc(p.add)}</b> ${tag(p.add_pos,p.add_team)}<div class="muted">${p.drop?'drop '+esc(p.drop):'open roster spot'} · ${esc(p.kind)}</div></div><span class="gain">${plus(p.gain)}</span></div>`);
+    SW.forEach(w=>{const r=w.out_reason&&REASON[w.out_reason];h+=`<div class="act"><span class="ico g">↑</span><div><b>Start ${esc(w.in)}</b><div class="muted">${w.out_reason?`${esc(w.out||'–')} can't play <span class="badge ${r?r[1]:''}">${r?r[0]:''}</span>`:`outscores ${esc(w.out||'–')} ${odds(w.p)}`}</div></div><span class="gain">${plus(w.in_proj-(w.out_reason?0:w.out_proj))}</span></div>`});
+    L.pickups.forEach(p=>h+=`<div class="act"><span class="ico ${p.fills_hole?'r':'y'}">+</span><div><b>Add ${esc(p.add)}</b> ${tag(p.add_pos,p.add_team)}<div class="muted">${p.fills_hole?`you have no ${esc(p.add_pos)} playing`:`outscores ${esc(p.replaces||'your starter')} ${odds(p.p)}`} · ${p.drop?'drop '+esc(p.drop):'open roster spot'}</div></div><span class="gain">${plus(p.gain)}</span></div>`);
     h+=`</div>`;
+  }
+  const CC=L.close_calls||[];
+  if(TS.length||CC.length){
+    h+=`<div class="sec">Checked, not worth it</div><div class="card">`;
+    TS.forEach(w=>h+=`<div class="act"><span class="ico">≈</span><div><b>${esc(w.in)} vs ${esc(w.out)}</b><div class="muted">Toss-up: ${esc(w.in)} wins only ${odds(w.p)}. Either is fine.</div></div></div>`);
+    CC.slice(0,4).forEach(p=>h+=`<div class="act"><span class="ico">–</span><div><b>${esc(p.add)}</b> ${tag(p.add_pos,p.add_team)}<div class="muted">${esc(p.why_not)}</div></div><span class="gain muted">${plus(p.gain)}</span></div>`);
+    h+=`<p class="note">A move is only suggested when the new player wins at least 60% of the time (lineup) or 65% (pickup). Based on how far real scores landed from ESPN projections this season.</p></div>`;
   }
   h+=`<div class="sec">Best lineup</div><div class="card"><table>`+L.optimal.map(o=>{const e=B[o.id]||{};
     return o.name?`<tr><td class="slot">${esc(o.slot)}</td><td>${esc(o.name)} ${tag(o.pos,e.proTeamId)} ${o.change?'<span class="badge good">IN</span>':''}</td><td class="r">${(o.adj??o.proj).toFixed(1)}</td></tr>`
-     :`<tr class="hole"><td class="slot">${esc(o.slot)}</td><td>Empty — need a pickup</td><td class="r">0</td></tr>`}).join('')+`</table><p class="note">Points = ESPN projection, nudged by how each player has beaten or missed it lately. <button class="link" data-tab="players">See charts ›</button></p>`;
+     :`<tr class="hole"><td class="slot">${esc(o.slot)}</td><td>Empty — need a pickup</td><td class="r">0</td></tr>`}).join('')+`</table><p class="note">Points = ESPN projection (the most accurate method when checked against this season's real scores). <button class="link" data-tab="players">See charts ›</button></p>`;
   if(nr.length)h+=`<div class="muted" style="font-size:13px;margin-top:10px">Can't play: ${nr.map(x=>{const r=REASON[x.reason]||[x.reason,''];return `${esc(x.name)} <span class="badge ${r[1]}">${r[0]}</span>`}).join(' ')}</div>`;
   h+=`</div>`;
   const dl=deadlineLeft(d.league?.trade?.deadlineDate);
@@ -344,11 +354,11 @@ function checkView(d){
   if(!ok){
     const pg=L.pickup_gain||0;
     if(L.pickups.length)h+=`<div class="act"><span class="ico y">+</span><div><b>Pickups add ${plus(pg)}</b><div class="muted">${L.pickups.map(p=>esc(p.add)).join(', ')}${pg>=M.short_by?' · enough':' · not enough alone'}</div></div><button class="link" data-go="pickups">See ›</button></div>`;
-    else h+=`<div class="act"><span class="ico">+</span><div><b>No free agent helps</b><div class="muted">Nobody available beats your starters</div></div></div>`;
+    else h+=`<div class="act"><span class="ico">+</span><div><b>No clear pickup</b><div class="muted">No free agent beats your starter often enough to be worth a move</div></div></div>`;
     if(L.trades?.length){
       h+=`<div class="muted" style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin:14px 0 2px">Trades to propose</div>`;
       L.trades.forEach(x=>{h+=`<div class="tr"><div class="gv"><div><span class="muted" style="font-size:12px">You give</span><br><b>${esc(x.give)}</b> ${tag(x.give_pos,x.give_team)}</div><span class="muted">⇄</span><div><span class="muted" style="font-size:12px">You get</span><br><b>${esc(x.get)}</b> ${tag(x.get_pos,x.get_team)}</div></div>
-        <div class="muted" style="font-size:13px;margin-top:6px">To ${nm(T,x.team)} · you <b style="color:var(--ink)">${plus(x.my_gain)}</b> this week · them ${plus(x.their_gain)}${x.fair>=1?' · they get more season points':''}${x.rival?' · <span class="badge warn">playoff rival</span>':''}</div></div>`});
+        <div class="muted" style="font-size:13px;margin-top:6px">To ${nm(T,x.team)} · you <b style="color:var(--ink)">${plus(x.my_gain)}</b> this week${x.p_after!=null?` (win chance ${pct(M.p_win)} → <b style="color:var(--ink)">${pct(x.p_after)}</b>)`:''} · them ${plus(x.their_gain)}${x.fair>=1?' · they get more season points':''}${x.rival?' · <span class="badge warn">playoff rival</span>':''}</div></div>`});
       h+=`<p class="note">1-for-1 swaps of your bench for their players. You'd still have to send these in the ESPN app.</p>`;
     } else if(!L.trade.deadline_open)h+=`<div class="act"><span class="ico">⇄</span><div><b>Trades closed</b><div class="muted">Pickups are the only fix</div></div></div>`;
   }
@@ -463,8 +473,8 @@ function heroHtml(d,l){
 function todo(d){
   const L=d.out?.lineup,q=d.out?.my?.sequence,acts=[];
   if(L){
-    L.swaps.forEach(w=>acts.push({lvl:w.out_reason?'r':'y',t:`Start ${w.in}`,s:`instead of ${w.out||'–'}${w.out_reason?' ('+w.out_reason+')':''}`,g:plus(w.in_proj-(w.out_reason?0:w.out_proj)),go:'lineup'}));
-    L.pickups.forEach(p=>acts.push({lvl:p.fills_hole?'r':'y',t:`Add ${p.add}`,s:`${p.add_pos}${p.fills_hole?' · you have none playing':''}${p.drop?' · drop '+p.drop:''}`,g:plus(p.gain),go:'pickups'}));
+    L.swaps.filter(w=>!w.tossup).forEach(w=>acts.push({lvl:w.out_reason?'r':'y',t:`Start ${w.in}`,s:w.out_reason?`${w.out||'–'} can't play (${w.out_reason})`:`beats ${w.out||'–'} ${Math.round(w.p*100)}% of the time`,g:plus(w.in_proj-(w.out_reason?0:w.out_proj)),go:'lineup'}));
+    L.pickups.forEach(p=>acts.push({lvl:p.fills_hole?'r':'y',t:`Add ${p.add}`,s:`${p.add_pos}${p.fills_hole?' · you have none playing':` · beats ${p.replaces||'starter'} ${Math.round(p.p*100)}%`}${p.drop?' · drop '+p.drop:''}`,g:plus(p.gain),go:'pickups'}));
   }
   const dl=deadlineLeft(d.league?.trade?.deadlineDate);
   if(dl&&q&&q.mode!=='clinched')acts.push({lvl:dl.urgent?'r':'y',t:'Send a trade offer',s:`window closes in ${dl.txt}`,go:'trade'});
