@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-08T00:51:18.584809Z",
+ "generated_utc": "2026-12-08T07:15:54.933719Z",
  "current_week": 13,
  "next_week": 14,
  "final_regular_week": 14,
@@ -458,140 +458,61 @@
     "home": 8,
     "away": 10,
     "hs": 118.46,
-    "as": 155.52,
+    "as": 163.12,
     "winner": "UNDECIDED",
     "live": true,
     "p_home": 0.0,
     "status": "win_away",
     "rem_home": [],
-    "rem_away": [
-     {
-      "name": "Javonte Williams",
-      "pos": "RB",
-      "team": 6,
-      "mean": 14.9,
-      "when": "12/7 - 8:15 PM EST",
-      "state": "pre"
-     }
-    ]
+    "rem_away": []
    },
    {
     "home": 4,
     "away": 6,
     "hs": 62.3,
-    "as": 47.0,
+    "as": 60.02,
     "winner": "UNDECIDED",
     "live": true,
-    "p_home": 0.004,
-    "status": "win_away",
+    "p_home": 1.0,
+    "status": "win_home",
     "rem_home": [],
-    "rem_away": [
-     {
-      "name": "Jaxon Smith-Njigba",
-      "pos": "WR",
-      "team": 26,
-      "mean": 24.9,
-      "when": "12/7 - 8:15 PM EST",
-      "state": "pre"
-     },
-     {
-      "name": "Dak Prescott",
-      "pos": "QB",
-      "team": 6,
-      "mean": 17.3,
-      "when": "12/7 - 8:15 PM EST",
-      "state": "pre"
-     }
-    ]
+    "rem_away": []
    },
    {
     "home": 9,
     "away": 7,
-    "hs": 72.08,
+    "hs": 92.98,
     "as": 94.46,
     "winner": "UNDECIDED",
     "live": true,
-    "p_home": 0.392,
-    "status": "open",
-    "rem_home": [
-     {
-      "name": "CeeDee Lamb",
-      "pos": "WR",
-      "team": 6,
-      "mean": 20.4,
-      "when": "12/7 - 8:15 PM EST",
-      "state": "pre"
-     }
-    ],
+    "p_home": 0.0,
+    "status": "win_away",
+    "rem_home": [],
     "rem_away": []
    },
    {
     "home": 2,
     "away": 1,
-    "hs": 96.62,
-    "as": 82.56,
+    "hs": 113.22,
+    "as": 95.56,
     "winner": "UNDECIDED",
     "live": true,
-    "p_home": 0.999,
+    "p_home": 1.0,
     "status": "win_home",
-    "rem_home": [
-     {
-      "name": "AJ Barner",
-      "pos": "TE",
-      "team": 26,
-      "mean": 9.5,
-      "when": "12/7 - 8:15 PM EST",
-      "state": "pre"
-     }
-    ],
-    "rem_away": [
-     {
-      "name": "Seahawks D/ST",
-      "pos": "D/ST",
-      "team": 26,
-      "mean": 4.7,
-      "when": "12/7 - 8:15 PM EST",
-      "state": "pre"
-     }
-    ]
+    "rem_home": [],
+    "rem_away": []
    },
    {
     "home": 3,
     "away": 5,
-    "hs": 70.48,
-    "as": 77.24,
+    "hs": 100.98,
+    "as": 82.54,
     "winner": "UNDECIDED",
     "live": true,
-    "p_home": 0.667,
-    "status": "open",
-    "rem_home": [
-     {
-      "name": "Brandon Aubrey",
-      "pos": "K",
-      "team": 6,
-      "mean": 10.0,
-      "when": "12/7 - 8:15 PM EST",
-      "state": "pre"
-     },
-     {
-      "name": "Zach Charbonnet",
-      "pos": "RB",
-      "team": 26,
-      "mean": 16.1,
-      "when": "12/7 - 8:15 PM EST",
-      "state": "pre"
-     }
-    ],
-    "rem_away": [
-     {
-      "name": "George Pickens",
-      "pos": "WR",
-      "team": 6,
-      "mean": 14.9,
-      "when": "12/7 - 8:15 PM EST",
-      "state": "pre"
-     }
-    ]
+    "p_home": 1.0,
+    "status": "win_home",
+    "rem_home": [],
+    "rem_away": []
    }
   ],
   "14": [
@@ -603,8 +524,8 @@
     "winner": "UNDECIDED",
     "proj": true,
     "mu_home": 117.8,
-    "mu_away": 128.0,
-    "p_home": 0.372
+    "mu_away": 127.9,
+    "p_home": 0.373
    },
    {
     "home": 7,
@@ -655,10 +576,22 @@
  "race": {
   "teams": [
    {
+    "id": 3,
+    "name": "I Chase Brown Kids",
+    "p_playoffs": 1.0,
+    "exp_wins": 7.45
+   },
+   {
+    "id": 4,
+    "name": "Jaron",
+    "p_playoffs": 1.0,
+    "exp_wins": 7.75
+   },
+   {
     "id": 7,
     "name": "Fresca",
     "p_playoffs": 1.0,
-    "exp_wins": 10.8
+    "exp_wins": 11.18
    },
    {
     "id": 10,
@@ -667,40 +600,28 @@
     "exp_wins": 8.37
    },
    {
-    "id": 6,
-    "name": "bathroom method",
-    "p_playoffs": 0.99,
-    "exp_wins": 7.63
-   },
-   {
     "id": 8,
     "name": "Baby Back Gibbs",
-    "p_playoffs": 0.878,
-    "exp_wins": 6.81
+    "p_playoffs": 0.906,
+    "exp_wins": 6.82
    },
    {
-    "id": 3,
-    "name": "I Chase Brown Kids",
-    "p_playoffs": 0.819,
-    "exp_wins": 7.12
-   },
-   {
-    "id": 4,
-    "name": "Jaron",
-    "p_playoffs": 0.776,
-    "exp_wins": 6.75
-   },
-   {
-    "id": 5,
-    "name": "Frick Colston Loveland",
-    "p_playoffs": 0.291,
-    "exp_wins": 6.68
+    "id": 6,
+    "name": "bathroom method",
+    "p_playoffs": 0.738,
+    "exp_wins": 6.63
    },
    {
     "id": 2,
     "name": "Jake's Scary Team",
-    "p_playoffs": 0.246,
+    "p_playoffs": 0.24,
     "exp_wins": 6.55
+   },
+   {
+    "id": 5,
+    "name": "Frick Colston Loveland",
+    "p_playoffs": 0.116,
+    "exp_wins": 6.35
    },
    {
     "id": 1,
@@ -712,7 +633,7 @@
     "id": 9,
     "name": "Daddy Jonah\u2019s Team",
     "p_playoffs": 0.0,
-    "exp_wins": 4.04
+    "exp_wins": 3.65
    }
   ],
   "cut": 6
@@ -722,42 +643,37 @@
    {
     "w13_win": true,
     "w14_win": true,
-    "share": 0.117,
+    "share": 0.183,
     "p_playoffs": 1.0
    },
    {
     "w13_win": true,
     "w14_win": false,
-    "share": 0.491,
+    "share": 0.817,
     "p_playoffs": 1.0
    },
    {
     "w13_win": false,
     "w14_win": true,
-    "share": 0.073,
-    "p_playoffs": 1.0
+    "share": 0.0,
+    "p_playoffs": null
    },
    {
     "w13_win": false,
     "w14_win": false,
-    "share": 0.319,
-    "p_playoffs": 1.0
+    "share": 0.0,
+    "p_playoffs": null
    }
   ],
   "by_wins": [
    {
-    "wins": 10.0,
-    "share": 0.319,
-    "p_playoffs": 1.0
-   },
-   {
     "wins": 11.0,
-    "share": 0.564,
+    "share": 0.817,
     "p_playoffs": 1.0
    },
    {
     "wins": 12.0,
-    "share": 0.117,
+    "share": 0.183,
     "p_playoffs": 1.0
    }
   ],
@@ -766,36 +682,28 @@
     "lo": 0,
     "hi": 100,
     "p_playoffs": 1.0,
-    "n": 247
+    "n": 231
    },
    {
     "lo": 100,
     "hi": 115,
     "p_playoffs": 1.0,
-    "n": 753
+    "n": 746
    },
    {
     "lo": 115,
     "hi": 130,
     "p_playoffs": 1.0,
-    "n": 1277
+    "n": 1127
    },
    {
     "lo": 130,
     "hi": null,
     "p_playoffs": 1.0,
-    "n": 1511
+    "n": 1554
    }
   ],
   "rooting": [
-   {
-    "week": "13",
-    "home": 3,
-    "away": 5,
-    "if_home_wins": 1.0,
-    "if_away_wins": 1.0,
-    "swing": 0.0
-   },
    {
     "week": "14",
     "home": 10,

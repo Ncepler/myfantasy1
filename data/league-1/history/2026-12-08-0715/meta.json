@@ -1,0 +1,28 @@
+{
+ "fetched_at_utc": "2026-12-08T07:15:29.539050Z",
+ "year": 2026,
+ "league_id": "2147417687",
+ "scoring_period": 13,
+ "next_period": 14,
+ "my_team_id": 4,
+ "my_team_detect": "env TEAM_ID",
+ "status": {
+  "league": "ok",
+  "teams": "ok",
+  "rosters": "ok",
+  "matchups": "ok",
+  "boxscores_current": "ok",
+  "free_agents": "ok",
+  "players": "ok",
+  "players_next": "ok",
+  "free_agents_next": "ok",
+  "player_history": "ok",
+  "transactions": "ok",
+  "draft": "ok",
+  "pending_trades": "empty",
+  "messages": "ok"
+ },
+ "problems": [
+  "pending_trades: empty"
+ ]
+}

@@ -1,0 +1,1574 @@
+[
+ {
+  "matchupPeriodId": 1,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 12,
+   "totalPoints": 138.2,
+   "pointsByScoringPeriod": {
+    "1": 138.2
+   }
+  },
+  "away": {
+   "teamId": 1,
+   "totalPoints": 88.9,
+   "pointsByScoringPeriod": {
+    "1": 88.9
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 1,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 6,
+   "totalPoints": 115.36,
+   "pointsByScoringPeriod": {
+    "1": 115.36
+   }
+  },
+  "away": {
+   "teamId": 4,
+   "totalPoints": 131.1,
+   "pointsByScoringPeriod": {
+    "1": 131.1
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 1,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 2,
+   "totalPoints": 134.86,
+   "pointsByScoringPeriod": {
+    "1": 134.86
+   }
+  },
+  "away": {
+   "teamId": 9,
+   "totalPoints": 59.1,
+   "pointsByScoringPeriod": {
+    "1": 59.1
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 1,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 5,
+   "totalPoints": 113.54,
+   "pointsByScoringPeriod": {
+    "1": 113.54
+   }
+  },
+  "away": {
+   "teamId": 8,
+   "totalPoints": 149.26,
+   "pointsByScoringPeriod": {
+    "1": 149.26
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 1,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 7,
+   "totalPoints": 148.16,
+   "pointsByScoringPeriod": {
+    "1": 148.16
+   }
+  },
+  "away": {
+   "teamId": 11,
+   "totalPoints": 107.64,
+   "pointsByScoringPeriod": {
+    "1": 107.64
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 1,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 10,
+   "totalPoints": 96.76,
+   "pointsByScoringPeriod": {
+    "1": 96.76
+   }
+  },
+  "away": {
+   "teamId": 3,
+   "totalPoints": 139.42,
+   "pointsByScoringPeriod": {
+    "1": 139.42
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 2,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 1,
+   "totalPoints": 96.3,
+   "pointsByScoringPeriod": {
+    "2": 96.3
+   }
+  },
+  "away": {
+   "teamId": 4,
+   "totalPoints": 114.56,
+   "pointsByScoringPeriod": {
+    "2": 114.56
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 2,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 9,
+   "totalPoints": 129.78,
+   "pointsByScoringPeriod": {
+    "2": 129.78
+   }
+  },
+  "away": {
+   "teamId": 12,
+   "totalPoints": 124.68,
+   "pointsByScoringPeriod": {
+    "2": 124.68
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 2,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 8,
+   "totalPoints": 103.04,
+   "pointsByScoringPeriod": {
+    "2": 103.04
+   }
+  },
+  "away": {
+   "teamId": 6,
+   "totalPoints": 122.12,
+   "pointsByScoringPeriod": {
+    "2": 122.12
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 2,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 11,
+   "totalPoints": 100.02,
+   "pointsByScoringPeriod": {
+    "2": 100.02
+   }
+  },
+  "away": {
+   "teamId": 2,
+   "totalPoints": 111.72,
+   "pointsByScoringPeriod": {
+    "2": 111.72
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 2,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 3,
+   "totalPoints": 109.96,
+   "pointsByScoringPeriod": {
+    "2": 109.96
+   }
+  },
+  "away": {
+   "teamId": 5,
+   "totalPoints": 143.38,
+   "pointsByScoringPeriod": {
+    "2": 143.38
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 2,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 10,
+   "totalPoints": 93.68,
+   "pointsByScoringPeriod": {
+    "2": 93.68
+   }
+  },
+  "away": {
+   "teamId": 7,
+   "totalPoints": 93.0,
+   "pointsByScoringPeriod": {
+    "2": 93.0
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 3,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 9,
+   "totalPoints": 107.38,
+   "pointsByScoringPeriod": {
+    "3": 107.38
+   }
+  },
+  "away": {
+   "teamId": 1,
+   "totalPoints": 117.94,
+   "pointsByScoringPeriod": {
+    "3": 117.94
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 3,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 4,
+   "totalPoints": 118.88,
+   "pointsByScoringPeriod": {
+    "3": 118.88
+   }
+  },
+  "away": {
+   "teamId": 8,
+   "totalPoints": 123.42,
+   "pointsByScoringPeriod": {
+    "3": 123.42
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 3,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 12,
+   "totalPoints": 116.8,
+   "pointsByScoringPeriod": {
+    "3": 116.8
+   }
+  },
+  "away": {
+   "teamId": 11,
+   "totalPoints": 96.02,
+   "pointsByScoringPeriod": {
+    "3": 96.02
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 3,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 6,
+   "totalPoints": 103.94,
+   "pointsByScoringPeriod": {
+    "3": 103.94
+   }
+  },
+  "away": {
+   "teamId": 3,
+   "totalPoints": 103.72,
+   "pointsByScoringPeriod": {
+    "3": 103.72
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 3,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 2,
+   "totalPoints": 90.46,
+   "pointsByScoringPeriod": {
+    "3": 90.46
+   }
+  },
+  "away": {
+   "teamId": 10,
+   "totalPoints": 122.78,
+   "pointsByScoringPeriod": {
+    "3": 122.78
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 3,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 5,
+   "totalPoints": 132.68,
+   "pointsByScoringPeriod": {
+    "3": 132.68
+   }
+  },
+  "away": {
+   "teamId": 7,
+   "totalPoints": 115.24,
+   "pointsByScoringPeriod": {
+    "3": 115.24
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 4,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 1,
+   "totalPoints": 106.72,
+   "pointsByScoringPeriod": {
+    "4": 106.72
+   }
+  },
+  "away": {
+   "teamId": 8,
+   "totalPoints": 115.18,
+   "pointsByScoringPeriod": {
+    "4": 115.18
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 4,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 11,
+   "totalPoints": 107.18,
+   "pointsByScoringPeriod": {
+    "4": 107.18
+   }
+  },
+  "away": {
+   "teamId": 9,
+   "totalPoints": 82.98,
+   "pointsByScoringPeriod": {
+    "4": 82.98
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 4,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 3,
+   "totalPoints": 114.74,
+   "pointsByScoringPeriod": {
+    "4": 114.74
+   }
+  },
+  "away": {
+   "teamId": 4,
+   "totalPoints": 114.68,
+   "pointsByScoringPeriod": {
+    "4": 114.68
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 4,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 10,
+   "totalPoints": 128.62,
+   "pointsByScoringPeriod": {
+    "4": 128.62
+   }
+  },
+  "away": {
+   "teamId": 12,
+   "totalPoints": 126.64,
+   "pointsByScoringPeriod": {
+    "4": 126.64
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 4,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 7,
+   "totalPoints": 103.88,
+   "pointsByScoringPeriod": {
+    "4": 103.88
+   }
+  },
+  "away": {
+   "teamId": 6,
+   "totalPoints": 129.84,
+   "pointsByScoringPeriod": {
+    "4": 129.84
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 4,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 5,
+   "totalPoints": 155.42,
+   "pointsByScoringPeriod": {
+    "4": 155.42
+   }
+  },
+  "away": {
+   "teamId": 2,
+   "totalPoints": 134.12,
+   "pointsByScoringPeriod": {
+    "4": 134.12
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 5,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 11,
+   "totalPoints": 140.84,
+   "pointsByScoringPeriod": {
+    "5": 140.84
+   }
+  },
+  "away": {
+   "teamId": 1,
+   "totalPoints": 109.4,
+   "pointsByScoringPeriod": {
+    "5": 109.4
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 5,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 8,
+   "totalPoints": 163.86,
+   "pointsByScoringPeriod": {
+    "5": 163.86
+   }
+  },
+  "away": {
+   "teamId": 3,
+   "totalPoints": 137.26,
+   "pointsByScoringPeriod": {
+    "5": 137.26
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 5,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 9,
+   "totalPoints": 116.92,
+   "pointsByScoringPeriod": {
+    "5": 116.92
+   }
+  },
+  "away": {
+   "teamId": 10,
+   "totalPoints": 150.7,
+   "pointsByScoringPeriod": {
+    "5": 150.7
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 5,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 4,
+   "totalPoints": 134.74,
+   "pointsByScoringPeriod": {
+    "5": 134.74
+   }
+  },
+  "away": {
+   "teamId": 7,
+   "totalPoints": 95.3,
+   "pointsByScoringPeriod": {
+    "5": 95.3
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 5,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 12,
+   "totalPoints": 70.32,
+   "pointsByScoringPeriod": {
+    "5": 70.32
+   }
+  },
+  "away": {
+   "teamId": 5,
+   "totalPoints": 116.76,
+   "pointsByScoringPeriod": {
+    "5": 116.76
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 5,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 6,
+   "totalPoints": 107.68,
+   "pointsByScoringPeriod": {
+    "5": 107.68
+   }
+  },
+  "away": {
+   "teamId": 2,
+   "totalPoints": 146.8,
+   "pointsByScoringPeriod": {
+    "5": 146.8
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 6,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 1,
+   "totalPoints": 102.4,
+   "pointsByScoringPeriod": {
+    "6": 102.4
+   }
+  },
+  "away": {
+   "teamId": 3,
+   "totalPoints": 82.18,
+   "pointsByScoringPeriod": {
+    "6": 82.18
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 6,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 10,
+   "totalPoints": 116.12,
+   "pointsByScoringPeriod": {
+    "6": 116.12
+   }
+  },
+  "away": {
+   "teamId": 11,
+   "totalPoints": 121.0,
+   "pointsByScoringPeriod": {
+    "6": 121.0
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 6,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 7,
+   "totalPoints": 101.28,
+   "pointsByScoringPeriod": {
+    "6": 101.28
+   }
+  },
+  "away": {
+   "teamId": 8,
+   "totalPoints": 83.0,
+   "pointsByScoringPeriod": {
+    "6": 83.0
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 6,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 5,
+   "totalPoints": 99.76,
+   "pointsByScoringPeriod": {
+    "6": 99.76
+   }
+  },
+  "away": {
+   "teamId": 9,
+   "totalPoints": 129.78,
+   "pointsByScoringPeriod": {
+    "6": 129.78
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 6,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 2,
+   "totalPoints": 110.74,
+   "pointsByScoringPeriod": {
+    "6": 110.74
+   }
+  },
+  "away": {
+   "teamId": 4,
+   "totalPoints": 74.42,
+   "pointsByScoringPeriod": {
+    "6": 74.42
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 6,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 6,
+   "totalPoints": 113.7,
+   "pointsByScoringPeriod": {
+    "6": 113.7
+   }
+  },
+  "away": {
+   "teamId": 12,
+   "totalPoints": 166.36,
+   "pointsByScoringPeriod": {
+    "6": 166.36
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 7,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 10,
+   "totalPoints": 146.08,
+   "pointsByScoringPeriod": {
+    "7": 146.08
+   }
+  },
+  "away": {
+   "teamId": 1,
+   "totalPoints": 114.88,
+   "pointsByScoringPeriod": {
+    "7": 114.88
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 7,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 3,
+   "totalPoints": 86.5,
+   "pointsByScoringPeriod": {
+    "7": 86.5
+   }
+  },
+  "away": {
+   "teamId": 7,
+   "totalPoints": 55.7,
+   "pointsByScoringPeriod": {
+    "7": 55.7
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 7,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 11,
+   "totalPoints": 151.54,
+   "pointsByScoringPeriod": {
+    "7": 151.54
+   }
+  },
+  "away": {
+   "teamId": 5,
+   "totalPoints": 71.22,
+   "pointsByScoringPeriod": {
+    "7": 71.22
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 7,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 8,
+   "totalPoints": 134.68,
+   "pointsByScoringPeriod": {
+    "7": 134.68
+   }
+  },
+  "away": {
+   "teamId": 2,
+   "totalPoints": 98.86,
+   "pointsByScoringPeriod": {
+    "7": 98.86
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 7,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 9,
+   "totalPoints": 150.62,
+   "pointsByScoringPeriod": {
+    "7": 150.62
+   }
+  },
+  "away": {
+   "teamId": 6,
+   "totalPoints": 98.92,
+   "pointsByScoringPeriod": {
+    "7": 98.92
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 7,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 4,
+   "totalPoints": 122.48,
+   "pointsByScoringPeriod": {
+    "7": 122.48
+   }
+  },
+  "away": {
+   "teamId": 12,
+   "totalPoints": 113.52,
+   "pointsByScoringPeriod": {
+    "7": 113.52
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 8,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 1,
+   "totalPoints": 167.96,
+   "pointsByScoringPeriod": {
+    "8": 167.96
+   }
+  },
+  "away": {
+   "teamId": 7,
+   "totalPoints": 101.6,
+   "pointsByScoringPeriod": {
+    "8": 101.6
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 8,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 5,
+   "totalPoints": 58.6,
+   "pointsByScoringPeriod": {
+    "8": 58.6
+   }
+  },
+  "away": {
+   "teamId": 10,
+   "totalPoints": 135.38,
+   "pointsByScoringPeriod": {
+    "8": 135.38
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 8,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 2,
+   "totalPoints": 108.82,
+   "pointsByScoringPeriod": {
+    "8": 108.82
+   }
+  },
+  "away": {
+   "teamId": 3,
+   "totalPoints": 125.5,
+   "pointsByScoringPeriod": {
+    "8": 125.5
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 8,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 6,
+   "totalPoints": 118.18,
+   "pointsByScoringPeriod": {
+    "8": 118.18
+   }
+  },
+  "away": {
+   "teamId": 11,
+   "totalPoints": 135.66,
+   "pointsByScoringPeriod": {
+    "8": 135.66
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 8,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 12,
+   "totalPoints": 114.0,
+   "pointsByScoringPeriod": {
+    "8": 114.0
+   }
+  },
+  "away": {
+   "teamId": 8,
+   "totalPoints": 90.38,
+   "pointsByScoringPeriod": {
+    "8": 90.38
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 8,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 4,
+   "totalPoints": 98.7,
+   "pointsByScoringPeriod": {
+    "8": 98.7
+   }
+  },
+  "away": {
+   "teamId": 9,
+   "totalPoints": 147.08,
+   "pointsByScoringPeriod": {
+    "8": 147.08
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 9,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 5,
+   "totalPoints": 111.66,
+   "pointsByScoringPeriod": {
+    "9": 111.66
+   }
+  },
+  "away": {
+   "teamId": 1,
+   "totalPoints": 150.86,
+   "pointsByScoringPeriod": {
+    "9": 150.86
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 9,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 7,
+   "totalPoints": 90.78,
+   "pointsByScoringPeriod": {
+    "9": 90.78
+   }
+  },
+  "away": {
+   "teamId": 2,
+   "totalPoints": 129.38,
+   "pointsByScoringPeriod": {
+    "9": 129.38
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 9,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 10,
+   "totalPoints": 115.44,
+   "pointsByScoringPeriod": {
+    "9": 115.44
+   }
+  },
+  "away": {
+   "teamId": 6,
+   "totalPoints": 89.06,
+   "pointsByScoringPeriod": {
+    "9": 89.06
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 9,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 3,
+   "totalPoints": 130.18,
+   "pointsByScoringPeriod": {
+    "9": 130.18
+   }
+  },
+  "away": {
+   "teamId": 12,
+   "totalPoints": 154.3,
+   "pointsByScoringPeriod": {
+    "9": 154.3
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 9,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 11,
+   "totalPoints": 69.6,
+   "pointsByScoringPeriod": {
+    "9": 69.6
+   }
+  },
+  "away": {
+   "teamId": 4,
+   "totalPoints": 100.98,
+   "pointsByScoringPeriod": {
+    "9": 100.98
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 9,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 8,
+   "totalPoints": 103.66,
+   "pointsByScoringPeriod": {
+    "9": 103.66
+   }
+  },
+  "away": {
+   "teamId": 9,
+   "totalPoints": 118.62,
+   "pointsByScoringPeriod": {
+    "9": 118.62
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 10,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 1,
+   "totalPoints": 123.14,
+   "pointsByScoringPeriod": {
+    "10": 123.14
+   }
+  },
+  "away": {
+   "teamId": 2,
+   "totalPoints": 102.5,
+   "pointsByScoringPeriod": {
+    "10": 102.5
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 10,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 6,
+   "totalPoints": 94.8,
+   "pointsByScoringPeriod": {
+    "10": 94.8
+   }
+  },
+  "away": {
+   "teamId": 5,
+   "totalPoints": 118.96,
+   "pointsByScoringPeriod": {
+    "10": 118.96
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 10,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 12,
+   "totalPoints": 94.28,
+   "pointsByScoringPeriod": {
+    "10": 94.28
+   }
+  },
+  "away": {
+   "teamId": 7,
+   "totalPoints": 131.72,
+   "pointsByScoringPeriod": {
+    "10": 131.72
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 10,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 4,
+   "totalPoints": 151.58,
+   "pointsByScoringPeriod": {
+    "10": 151.58
+   }
+  },
+  "away": {
+   "teamId": 10,
+   "totalPoints": 125.16,
+   "pointsByScoringPeriod": {
+    "10": 125.16
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 10,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 9,
+   "totalPoints": 156.74,
+   "pointsByScoringPeriod": {
+    "10": 156.74
+   }
+  },
+  "away": {
+   "teamId": 3,
+   "totalPoints": 124.6,
+   "pointsByScoringPeriod": {
+    "10": 124.6
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 10,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 8,
+   "totalPoints": 94.36,
+   "pointsByScoringPeriod": {
+    "10": 94.36
+   }
+  },
+  "away": {
+   "teamId": 11,
+   "totalPoints": 128.82,
+   "pointsByScoringPeriod": {
+    "10": 128.82
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 11,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 6,
+   "totalPoints": 101.24,
+   "pointsByScoringPeriod": {
+    "11": 101.24
+   }
+  },
+  "away": {
+   "teamId": 1,
+   "totalPoints": 118.16,
+   "pointsByScoringPeriod": {
+    "11": 118.16
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 11,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 2,
+   "totalPoints": 99.8,
+   "pointsByScoringPeriod": {
+    "11": 99.8
+   }
+  },
+  "away": {
+   "teamId": 12,
+   "totalPoints": 87.48,
+   "pointsByScoringPeriod": {
+    "11": 87.48
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 11,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 5,
+   "totalPoints": 117.42,
+   "pointsByScoringPeriod": {
+    "11": 117.42
+   }
+  },
+  "away": {
+   "teamId": 4,
+   "totalPoints": 109.4,
+   "pointsByScoringPeriod": {
+    "11": 109.4
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 11,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 7,
+   "totalPoints": 129.06,
+   "pointsByScoringPeriod": {
+    "11": 129.06
+   }
+  },
+  "away": {
+   "teamId": 9,
+   "totalPoints": 151.46,
+   "pointsByScoringPeriod": {
+    "11": 151.46
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 11,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 10,
+   "totalPoints": 118.7,
+   "pointsByScoringPeriod": {
+    "11": 118.7
+   }
+  },
+  "away": {
+   "teamId": 8,
+   "totalPoints": 104.56,
+   "pointsByScoringPeriod": {
+    "11": 104.56
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 11,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 3,
+   "totalPoints": 115.8,
+   "pointsByScoringPeriod": {
+    "11": 115.8
+   }
+  },
+  "away": {
+   "teamId": 11,
+   "totalPoints": 95.96,
+   "pointsByScoringPeriod": {
+    "11": 95.96
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 12,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 1,
+   "totalPoints": 99.94,
+   "pointsByScoringPeriod": {
+    "12": 99.94
+   }
+  },
+  "away": {
+   "teamId": 12,
+   "totalPoints": 93.22,
+   "pointsByScoringPeriod": {
+    "12": 93.22
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 12,
+  "playoffTierType": "NONE",
+  "winner": "AWAY",
+  "home": {
+   "teamId": 4,
+   "totalPoints": 100.42,
+   "pointsByScoringPeriod": {
+    "12": 100.42
+   }
+  },
+  "away": {
+   "teamId": 6,
+   "totalPoints": 161.6,
+   "pointsByScoringPeriod": {
+    "12": 161.6
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 12,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 9,
+   "totalPoints": 165.34,
+   "pointsByScoringPeriod": {
+    "12": 165.34
+   }
+  },
+  "away": {
+   "teamId": 2,
+   "totalPoints": 102.56,
+   "pointsByScoringPeriod": {
+    "12": 102.56
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 12,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 8,
+   "totalPoints": 123.4,
+   "pointsByScoringPeriod": {
+    "12": 123.4
+   }
+  },
+  "away": {
+   "teamId": 5,
+   "totalPoints": 104.32,
+   "pointsByScoringPeriod": {
+    "12": 104.32
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 12,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 11,
+   "totalPoints": 124.02,
+   "pointsByScoringPeriod": {
+    "12": 124.02
+   }
+  },
+  "away": {
+   "teamId": 7,
+   "totalPoints": 123.96,
+   "pointsByScoringPeriod": {
+    "12": 123.96
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 12,
+  "playoffTierType": "NONE",
+  "winner": "HOME",
+  "home": {
+   "teamId": 3,
+   "totalPoints": 125.7,
+   "pointsByScoringPeriod": {
+    "12": 125.7
+   }
+  },
+  "away": {
+   "teamId": 10,
+   "totalPoints": 113.14,
+   "pointsByScoringPeriod": {
+    "12": 113.14
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 13,
+  "playoffTierType": "NONE",
+  "winner": "UNDECIDED",
+  "home": {
+   "teamId": 4,
+   "totalPoints": 0.0,
+   "pointsByScoringPeriod": {
+    "13": 99.06
+   }
+  },
+  "away": {
+   "teamId": 1,
+   "totalPoints": 0.0,
+   "pointsByScoringPeriod": {
+    "13": 120.38
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 13,
+  "playoffTierType": "NONE",
+  "winner": "UNDECIDED",
+  "home": {
+   "teamId": 12,
+   "totalPoints": 0.0,
+   "pointsByScoringPeriod": {
+    "13": 99.78
+   }
+  },
+  "away": {
+   "teamId": 9,
+   "totalPoints": 0.0,
+   "pointsByScoringPeriod": {
+    "13": 104.02
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 13,
+  "playoffTierType": "NONE",
+  "winner": "UNDECIDED",
+  "home": {
+   "teamId": 6,
+   "totalPoints": 0.0,
+   "pointsByScoringPeriod": {
+    "13": 134.16
+   }
+  },
+  "away": {
+   "teamId": 8,
+   "totalPoints": 0.0,
+   "pointsByScoringPeriod": {
+    "13": 91.4
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 13,
+  "playoffTierType": "NONE",
+  "winner": "UNDECIDED",
+  "home": {
+   "teamId": 2,
+   "totalPoints": 0.0,
+   "pointsByScoringPeriod": {
+    "13": 134.82
+   }
+  },
+  "away": {
+   "teamId": 11,
+   "totalPoints": 0.0,
+   "pointsByScoringPeriod": {
+    "13": 115.52
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 13,
+  "playoffTierType": "NONE",
+  "winner": "UNDECIDED",
+  "home": {
+   "teamId": 5,
+   "totalPoints": 0.0,
+   "pointsByScoringPeriod": {
+    "13": 119.9
+   }
+  },
+  "away": {
+   "teamId": 3,
+   "totalPoints": 0.0,
+   "pointsByScoringPeriod": {
+    "13": 114.16
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 13,
+  "playoffTierType": "NONE",
+  "winner": "UNDECIDED",
+  "home": {
+   "teamId": 7,
+   "totalPoints": 0.0,
+   "pointsByScoringPeriod": {
+    "13": 87.1
+   }
+  },
+  "away": {
+   "teamId": 10,
+   "totalPoints": 0.0,
+   "pointsByScoringPeriod": {
+    "13": 103.94
+   }
+  }
+ },
+ {
+  "matchupPeriodId": 14,
+  "playoffTierType": "NONE",
+  "winner": "UNDECIDED",
+  "home": {
+   "teamId": 9,
+   "totalPoints": 0.0,
+   "pointsByScoringPeriod": null
+  },
+  "away": {
+   "teamId": 12,
+   "totalPoints": 0.0,
+   "pointsByScoringPeriod": null
+  }
+ },
+ {
+  "matchupPeriodId": 14,
+  "playoffTierType": "NONE",
+  "winner": "UNDECIDED",
+  "home": {
+   "teamId": 6,
+   "totalPoints": 0.0,
+   "pointsByScoringPeriod": null
+  },
+  "away": {
+   "teamId": 5,
+   "totalPoints": 0.0,
+   "pointsByScoringPeriod": null
+  }
+ },
+ {
+  "matchupPeriodId": 14,
+  "playoffTierType": "NONE",
+  "winner": "UNDECIDED",
+  "home": {
+   "teamId": 3,
+   "totalPoints": 0.0,
+   "pointsByScoringPeriod": null
+  },
+  "away": {
+   "teamId": 1,
+   "totalPoints": 0.0,
+   "pointsByScoringPeriod": null
+  }
+ },
+ {
+  "matchupPeriodId": 14,
+  "playoffTierType": "NONE",
+  "winner": "UNDECIDED",
+  "home": {
+   "teamId": 11,
+   "totalPoints": 0.0,
+   "pointsByScoringPeriod": null
+  },
+  "away": {
+   "teamId": 2,
+   "totalPoints": 0.0,
+   "pointsByScoringPeriod": null
+  }
+ },
+ {
+  "matchupPeriodId": 14,
+  "playoffTierType": "NONE",
+  "winner": "UNDECIDED",
+  "home": {
+   "teamId": 10,
+   "totalPoints": 0.0,
+   "pointsByScoringPeriod": null
+  },
+  "away": {
+   "teamId": 8,
+   "totalPoints": 0.0,
+   "pointsByScoringPeriod": null
+  }
+ },
+ {
+  "matchupPeriodId": 14,
+  "playoffTierType": "NONE",
+  "winner": "UNDECIDED",
+  "home": {
+   "teamId": 7,
+   "totalPoints": 0.0,
+   "pointsByScoringPeriod": null
+  },
+  "away": {
+   "teamId": 4,
+   "totalPoints": 0.0,
+   "pointsByScoringPeriod": null
+  }
+ }
+]
