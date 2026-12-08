@@ -157,7 +157,7 @@ tr.hole td{color:var(--bad);font-weight:650}
 .pm{font-size:11.5px;color:var(--mute);font-weight:600;white-space:nowrap}
 .act{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--line);width:100%;background:none;border-left:0;border-right:0;border-bottom:0;color:inherit;font:inherit;text-align:left}
 .card>.act:first-child,.card>.ready+.act{border-top:0;padding-top:0}
-.act>div{flex:1;min-width:0}.act b{font-weight:650}.act .muted{font-size:13px}
+.act>div{flex:1;min-width:0}a.act{text-decoration:none}.act .espn{color:var(--s1);font-weight:600}.act b{font-weight:650}.act .muted{font-size:13px}
 .act.btn{cursor:pointer;min-height:52px;transition:transform .12s var(--ease)}.act.btn:active{transform:scale(.985)}
 .ico{flex:none;width:30px;height:30px;border-radius:10px;display:grid;place-items:center;font-weight:800;font-size:14px;background:var(--soft);color:var(--mute)}
 .ico.g{background:color-mix(in srgb,var(--good) 18%,transparent);color:var(--good)}
@@ -612,17 +612,20 @@ function heroHtml(d,l){
   return h+`<div class="chips"><span class="chip">Updated ${ago(meta.fetched_at_utc)}</span><button class="chip rf" id="rf" data-refresh="1">↻ Refresh from ESPN</button></div><div id="rfmsg" class="rfmsg"></div></div>`;
 }
 function todo(d){
-  const L=d.out?.lineup,q=d.out?.my?.sequence,acts=[];
+  const L=d.out?.lineup,q=d.out?.my?.sequence,acts=[],m=d.meta||{};
+  const espn=m.league_id?`https://fantasy.espn.com/football/team?leagueId=${m.league_id}&teamId=${m.my_team_id}&seasonId=${m.year||2026}`:'';
+  const espnAdd=m.league_id?`https://fantasy.espn.com/football/players/add?leagueId=${m.league_id}`:'';
   if(L){
-    L.swaps.filter(w=>!w.tossup).forEach(w=>acts.push({lvl:w.out_reason?'r':'y',t:`Start ${w.in}`,s:w.out_reason?`${w.out||'–'} can't play (${w.out_reason})`:`beats ${w.out||'–'} ${Math.round(w.p*100)}% of the time`,g:plus(w.in_proj-(w.out_reason?0:w.out_proj)),go:'lineup'}));
-    L.pickups.forEach(p=>acts.push({lvl:p.fills_hole?'r':'y',t:`Add ${p.add}`,s:`${p.add_pos}${p.fills_hole?' · you have none playing':` · beats ${p.replaces||'starter'} ${Math.round(p.p*100)}%`}${p.drop?' · drop '+p.drop:''}`,g:plus(p.gain),go:'pickups'}));
+    L.swaps.filter(w=>!w.tossup).forEach(w=>acts.push({lvl:w.out_reason?'r':'y',t:`Start ${w.in}`,s:w.out_reason?`${w.out||'–'} can't play (${w.out_reason})`:`beats ${w.out||'–'} ${Math.round(w.p*100)}% of the time`,g:plus(w.in_proj-(w.out_reason?0:w.out_proj)),go:'lineup',url:espn}));
+    L.pickups.forEach(p=>acts.push({lvl:p.fills_hole?'r':'y',t:`Add ${p.add}`,s:`${p.add_pos}${p.fills_hole?' · you have none playing':` · beats ${p.replaces||'starter'} ${Math.round(p.p*100)}%`}${p.drop?' · drop '+p.drop:''}`,g:plus(p.gain),go:'pickups',url:espnAdd}));
   }
   const dl=deadlineLeft(d.league?.trade?.deadlineDate);
   if(dl&&q&&q.mode!=='clinched')acts.push({lvl:dl.urgent?'r':'y',t:'Send a trade offer',s:`window closes in ${dl.txt}`,go:'trade'});
   if(q?.mode==='need'){const st=(q.steps||[]).find(x=>x.i_win);if(st)acts.push({lvl:'i',t:`Must win week ${st.week}`,s:'or your season is over',go:'playoffs'})}
   if(!acts.length)acts.push({lvl:'g',t:'All set',s:'Lineup is optimized',go:'lineup'});
   const ico={r:['r','!'],y:['y','•'],g:['g','✓'],i:['','★']};
-  return `<div class="sec">To do</div><div class="card">`+acts.map(a=>`<button class="act btn" data-go="${a.go}"><span class="ico ${ico[a.lvl][0]}">${ico[a.lvl][1]}</span><div><b>${esc(a.t)}</b><div class="muted">${esc(a.s)}</div></div>${a.g?`<span class="gain">${a.g}</span>`:'<span class="gain muted">›</span>'}</button>`).join('')+`</div>`;
+  return `<div class="sec">To do</div><div class="card">`+acts.map(a=>{const inner=`<span class="ico ${ico[a.lvl][0]}">${ico[a.lvl][1]}</span><div><b>${esc(a.t)}</b><div class="muted">${esc(a.s)}${a.url?' · <span class="espn">Open in ESPN ↗</span>':''}</div></div>${a.g?`<span class="gain">${a.g}</span>`:'<span class="gain muted">›</span>'}`;
+    return a.url?`<a class="act btn" href="${esc(a.url)}" target="_blank" rel="noopener">${inner}</a>`:`<button class="act btn" data-go="${a.go}">${inner}</button>`}).join('')+`</div>`;
 }
 function overviewTab(d,l){
   const {meta,teams,out}=d,T={};(teams||[]).forEach(t=>T[t.id]=t);const me=meta.my_team_id;
