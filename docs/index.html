@@ -562,7 +562,20 @@ async function show(i,tab){
 /* ---------- refresh: GitHub Actions re-reads ESPN, then we read the new data straight from the repo ---------- */
 const msg=t=>{const m=$('#rfmsg');if(m)m.innerHTML=t};
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
-async function gh(path,opt={}){return fetch(`https://api.github.com/repos/${REPO}/${path}`,{...opt,headers:{Authorization:'Bearer '+tok(),Accept:'application/vnd.github+json',...(opt.headers||{})}})}
+async function gh(path,opt={}){return fetch(`https://api.github.com/repos/${REPO}${path?'/'+path:''}`,{...opt,headers:{Authorization:'Bearer '+tok(),Accept:'application/vnd.github+json',...(opt.headers||{})}})}
+// Explain exactly what is wrong with the key, in plain words
+async function keyProblem(code){
+  let why='';
+  try{
+    const a=await gh('');
+    if(a.status===401)why='GitHub doesn\'t recognize the key. It was probably copied only partly, or it expired. Make a new one and copy it with the copy button.';
+    else if(a.status===404)why='The key can\'t see the myfantasy1 repo. When making it, pick Resource owner: Ncepler and Only select repositories → myfantasy1.';
+    else if(a.ok&&code===403)why='The key works but isn\'t allowed to start the refresh. Under Permissions, set Actions to "Read and write" (not Read-only).';
+    else if(a.ok&&code===404)why='The key can see the repo but not its Actions. Under Permissions, set Actions to "Read and write".';
+    else why='GitHub answered '+code+'.';
+  }catch(e){why='Couldn\'t reach GitHub ('+esc(e.message)+').'}
+  return '❌ Key not accepted (error '+code+'). '+why+' Then tap Refresh and paste the new key.';
+}
 let refreshing=false;
 async function doRefresh(){
   if(refreshing)return;
@@ -574,7 +587,7 @@ async function doRefresh(){
     const t0=Date.now();
     msg('Asking GitHub to re-read ESPN…');
     const r=await gh('actions/workflows/fetch.yml/dispatches',{method:'POST',body:JSON.stringify({ref:'main'})});
-    if(r.status===401||r.status===403||r.status===404){msg('Your GitHub key was rejected. Tap Refresh to set it up again.');localStorage.removeItem(TOKEN_KEY);return}
+    if(r.status===401||r.status===403||r.status===404){msg(await keyProblem(r.status));localStorage.removeItem(TOKEN_KEY);return}
     if(!r.ok){msg('GitHub said no ('+r.status+'). Try again in a minute.');return}
     localStorage.setItem(LAST_KEY,String(Date.now()));
     let run=null;
