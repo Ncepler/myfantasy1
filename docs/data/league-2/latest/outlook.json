@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-08T22:16:24.182742Z",
+ "generated_utc": "2026-12-08T22:17:46.765637Z",
  "current_week": 14,
  "next_week": 15,
  "final_regular_week": 14,
@@ -1359,28 +1359,32 @@
        "home": 3,
        "away": 2,
        "winner": 2,
-       "mine": true
+       "mine": true,
+       "p": 0.529
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 6,
-       "mine": false
+       "mine": false,
+       "p": 0.606
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 7,
-       "mine": false
+       "mine": false,
+       "p": 0.199
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 9,
-       "mine": false
+       "mine": false,
+       "p": 0.626
       }
      ],
      "share": 0.039,
@@ -1394,28 +1398,32 @@
        "home": 3,
        "away": 2,
        "winner": 2,
-       "mine": true
+       "mine": true,
+       "p": 0.529
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 10,
-       "mine": false
+       "mine": false,
+       "p": 0.394
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 8,
-       "mine": false
+       "mine": false,
+       "p": 0.801
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 9,
-       "mine": false
+       "mine": false,
+       "p": 0.626
       }
      ],
      "share": 0.104,
@@ -1429,28 +1437,32 @@
        "home": 3,
        "away": 2,
        "winner": 2,
-       "mine": true
+       "mine": true,
+       "p": 0.529
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 10,
-       "mine": false
+       "mine": false,
+       "p": 0.394
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 7,
-       "mine": false
+       "mine": false,
+       "p": 0.199
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 5,
-       "mine": false
+       "mine": false,
+       "p": 0.374
       }
      ],
      "share": 0.016,
@@ -1464,28 +1476,32 @@
        "home": 3,
        "away": 2,
        "winner": 2,
-       "mine": true
+       "mine": true,
+       "p": 0.529
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 10,
-       "mine": false
+       "mine": false,
+       "p": 0.394
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 7,
-       "mine": false
+       "mine": false,
+       "p": 0.199
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 9,
-       "mine": false
+       "mine": false,
+       "p": 0.626
       }
      ],
      "share": 0.027,
@@ -1499,28 +1515,32 @@
        "home": 3,
        "away": 2,
        "winner": 2,
-       "mine": true
+       "mine": true,
+       "p": 0.529
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 6,
-       "mine": false
+       "mine": false,
+       "p": 0.606
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 7,
-       "mine": false
+       "mine": false,
+       "p": 0.199
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 5,
-       "mine": false
+       "mine": false,
+       "p": 0.374
       }
      ],
      "share": 0.022,
@@ -1534,28 +1554,32 @@
        "home": 3,
        "away": 2,
        "winner": 2,
-       "mine": true
+       "mine": true,
+       "p": 0.529
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 10,
-       "mine": false
+       "mine": false,
+       "p": 0.394
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 8,
-       "mine": false
+       "mine": false,
+       "p": 0.801
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 5,
-       "mine": false
+       "mine": false,
+       "p": 0.374
       }
      ],
      "share": 0.062,
@@ -1569,28 +1593,32 @@
        "home": 3,
        "away": 2,
        "winner": 2,
-       "mine": true
+       "mine": true,
+       "p": 0.529
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 6,
-       "mine": false
+       "mine": false,
+       "p": 0.606
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 8,
-       "mine": false
+       "mine": false,
+       "p": 0.801
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 5,
-       "mine": false
+       "mine": false,
+       "p": 0.374
       }
      ],
      "share": 0.098,
@@ -1604,28 +1632,32 @@
        "home": 3,
        "away": 2,
        "winner": 3,
-       "mine": true
+       "mine": true,
+       "p": 0.471
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 6,
-       "mine": false
+       "mine": false,
+       "p": 0.606
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 8,
-       "mine": false
+       "mine": false,
+       "p": 0.801
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 9,
-       "mine": false
+       "mine": false,
+       "p": 0.626
       }
      ],
      "share": 0.143,
@@ -1639,28 +1671,32 @@
        "home": 3,
        "away": 2,
        "winner": 3,
-       "mine": true
+       "mine": true,
+       "p": 0.471
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 10,
-       "mine": false
+       "mine": false,
+       "p": 0.394
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 8,
-       "mine": false
+       "mine": false,
+       "p": 0.801
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 9,
-       "mine": false
+       "mine": false,
+       "p": 0.626
       }
      ],
      "share": 0.094,
@@ -1674,28 +1710,32 @@
        "home": 3,
        "away": 2,
        "winner": 3,
-       "mine": true
+       "mine": true,
+       "p": 0.471
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 6,
-       "mine": false
+       "mine": false,
+       "p": 0.606
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 8,
-       "mine": false
+       "mine": false,
+       "p": 0.801
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 5,
-       "mine": false
+       "mine": false,
+       "p": 0.374
       }
      ],
      "share": 0.086,
@@ -1709,28 +1749,32 @@
        "home": 3,
        "away": 2,
        "winner": 3,
-       "mine": true
+       "mine": true,
+       "p": 0.471
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 10,
-       "mine": false
+       "mine": false,
+       "p": 0.394
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 8,
-       "mine": false
+       "mine": false,
+       "p": 0.801
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 5,
-       "mine": false
+       "mine": false,
+       "p": 0.374
       }
      ],
      "share": 0.054,
@@ -1744,28 +1788,32 @@
        "home": 3,
        "away": 2,
        "winner": 3,
-       "mine": true
+       "mine": true,
+       "p": 0.471
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 6,
-       "mine": false
+       "mine": false,
+       "p": 0.606
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 7,
-       "mine": false
+       "mine": false,
+       "p": 0.199
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 5,
-       "mine": false
+       "mine": false,
+       "p": 0.374
       }
      ],
      "share": 0.022,
@@ -1779,28 +1827,32 @@
        "home": 3,
        "away": 2,
        "winner": 2,
-       "mine": true
+       "mine": true,
+       "p": 0.529
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 6,
-       "mine": false
+       "mine": false,
+       "p": 0.606
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 8,
-       "mine": false
+       "mine": false,
+       "p": 0.801
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 9,
-       "mine": false
+       "mine": false,
+       "p": 0.626
       }
      ],
      "share": 0.16,
@@ -1814,28 +1866,32 @@
        "home": 3,
        "away": 2,
        "winner": 3,
-       "mine": true
+       "mine": true,
+       "p": 0.471
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 6,
-       "mine": false
+       "mine": false,
+       "p": 0.606
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 7,
-       "mine": false
+       "mine": false,
+       "p": 0.199
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 9,
-       "mine": false
+       "mine": false,
+       "p": 0.626
       }
      ],
      "share": 0.036,
@@ -1849,28 +1905,32 @@
        "home": 3,
        "away": 2,
        "winner": 3,
-       "mine": true
+       "mine": true,
+       "p": 0.471
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 10,
-       "mine": false
+       "mine": false,
+       "p": 0.394
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 7,
-       "mine": false
+       "mine": false,
+       "p": 0.199
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 9,
-       "mine": false
+       "mine": false,
+       "p": 0.626
       }
      ],
      "share": 0.023,
@@ -1884,28 +1944,32 @@
        "home": 3,
        "away": 2,
        "winner": 3,
-       "mine": true
+       "mine": true,
+       "p": 0.471
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 10,
-       "mine": false
+       "mine": false,
+       "p": 0.394
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 7,
-       "mine": false
+       "mine": false,
+       "p": 0.199
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 5,
-       "mine": false
+       "mine": false,
+       "p": 0.374
       }
      ],
      "share": 0.014,
@@ -1981,28 +2045,32 @@
        "home": 5,
        "away": 9,
        "winner": 5,
-       "mine": true
+       "mine": true,
+       "p": 0.374
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 8,
-       "mine": false
+       "mine": false,
+       "p": 0.801
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 10,
-       "mine": false
+       "mine": false,
+       "p": 0.394
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 3,
-       "mine": false
+       "mine": false,
+       "p": 0.471
       }
      ],
      "share": 0.054,
@@ -2016,28 +2084,32 @@
        "home": 5,
        "away": 9,
        "winner": 5,
-       "mine": true
+       "mine": true,
+       "p": 0.374
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 7,
-       "mine": false
+       "mine": false,
+       "p": 0.199
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 6,
-       "mine": false
+       "mine": false,
+       "p": 0.606
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 3,
-       "mine": false
+       "mine": false,
+       "p": 0.471
       }
      ],
      "share": 0.022,
@@ -2051,28 +2123,32 @@
        "home": 5,
        "away": 9,
        "winner": 5,
-       "mine": true
+       "mine": true,
+       "p": 0.374
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 7,
-       "mine": false
+       "mine": false,
+       "p": 0.199
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 10,
-       "mine": false
+       "mine": false,
+       "p": 0.394
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 2,
-       "mine": false
+       "mine": false,
+       "p": 0.529
       }
      ],
      "share": 0.016,
@@ -2086,28 +2162,32 @@
        "home": 5,
        "away": 9,
        "winner": 5,
-       "mine": true
+       "mine": true,
+       "p": 0.374
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 7,
-       "mine": false
+       "mine": false,
+       "p": 0.199
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 10,
-       "mine": false
+       "mine": false,
+       "p": 0.394
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 3,
-       "mine": false
+       "mine": false,
+       "p": 0.471
       }
      ],
      "share": 0.014,
@@ -2121,28 +2201,32 @@
        "home": 5,
        "away": 9,
        "winner": 5,
-       "mine": true
+       "mine": true,
+       "p": 0.374
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 8,
-       "mine": false
+       "mine": false,
+       "p": 0.801
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 10,
-       "mine": false
+       "mine": false,
+       "p": 0.394
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 2,
-       "mine": false
+       "mine": false,
+       "p": 0.529
       }
      ],
      "share": 0.062,
@@ -2156,28 +2240,32 @@
        "home": 5,
        "away": 9,
        "winner": 5,
-       "mine": true
+       "mine": true,
+       "p": 0.374
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 7,
-       "mine": false
+       "mine": false,
+       "p": 0.199
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 6,
-       "mine": false
+       "mine": false,
+       "p": 0.606
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 2,
-       "mine": false
+       "mine": false,
+       "p": 0.529
       }
      ],
      "share": 0.022,
@@ -2191,28 +2279,32 @@
        "home": 5,
        "away": 9,
        "winner": 9,
-       "mine": true
+       "mine": true,
+       "p": 0.626
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 7,
-       "mine": false
+       "mine": false,
+       "p": 0.199
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 6,
-       "mine": false
+       "mine": false,
+       "p": 0.606
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 2,
-       "mine": false
+       "mine": false,
+       "p": 0.529
       }
      ],
      "share": 0.039,
@@ -2226,28 +2318,32 @@
        "home": 5,
        "away": 9,
        "winner": 9,
-       "mine": true
+       "mine": true,
+       "p": 0.626
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 8,
-       "mine": false
+       "mine": false,
+       "p": 0.801
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 10,
-       "mine": false
+       "mine": false,
+       "p": 0.394
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 2,
-       "mine": false
+       "mine": false,
+       "p": 0.529
       }
      ],
      "share": 0.104,
@@ -2261,28 +2357,32 @@
        "home": 5,
        "away": 9,
        "winner": 9,
-       "mine": true
+       "mine": true,
+       "p": 0.626
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 8,
-       "mine": false
+       "mine": false,
+       "p": 0.801
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 6,
-       "mine": false
+       "mine": false,
+       "p": 0.606
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 3,
-       "mine": false
+       "mine": false,
+       "p": 0.471
       }
      ],
      "share": 0.143,
@@ -2296,28 +2396,32 @@
        "home": 5,
        "away": 9,
        "winner": 9,
-       "mine": true
+       "mine": true,
+       "p": 0.626
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 8,
-       "mine": false
+       "mine": false,
+       "p": 0.801
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 10,
-       "mine": false
+       "mine": false,
+       "p": 0.394
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 3,
-       "mine": false
+       "mine": false,
+       "p": 0.471
       }
      ],
      "share": 0.094,
@@ -2331,28 +2435,32 @@
        "home": 5,
        "away": 9,
        "winner": 5,
-       "mine": true
+       "mine": true,
+       "p": 0.374
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 8,
-       "mine": false
+       "mine": false,
+       "p": 0.801
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 6,
-       "mine": false
+       "mine": false,
+       "p": 0.606
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 3,
-       "mine": false
+       "mine": false,
+       "p": 0.471
       }
      ],
      "share": 0.086,
@@ -2366,28 +2474,32 @@
        "home": 5,
        "away": 9,
        "winner": 5,
-       "mine": true
+       "mine": true,
+       "p": 0.374
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 8,
-       "mine": false
+       "mine": false,
+       "p": 0.801
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 6,
-       "mine": false
+       "mine": false,
+       "p": 0.606
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 2,
-       "mine": false
+       "mine": false,
+       "p": 0.529
       }
      ],
      "share": 0.098,
@@ -2401,28 +2513,32 @@
        "home": 5,
        "away": 9,
        "winner": 9,
-       "mine": true
+       "mine": true,
+       "p": 0.626
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 7,
-       "mine": false
+       "mine": false,
+       "p": 0.199
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 10,
-       "mine": false
+       "mine": false,
+       "p": 0.394
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 2,
-       "mine": false
+       "mine": false,
+       "p": 0.529
       }
      ],
      "share": 0.027,
@@ -2436,28 +2552,32 @@
        "home": 5,
        "away": 9,
        "winner": 9,
-       "mine": true
+       "mine": true,
+       "p": 0.626
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 8,
-       "mine": false
+       "mine": false,
+       "p": 0.801
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 6,
-       "mine": false
+       "mine": false,
+       "p": 0.606
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 2,
-       "mine": false
+       "mine": false,
+       "p": 0.529
       }
      ],
      "share": 0.16,
@@ -2471,28 +2591,32 @@
        "home": 5,
        "away": 9,
        "winner": 9,
-       "mine": true
+       "mine": true,
+       "p": 0.626
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 7,
-       "mine": false
+       "mine": false,
+       "p": 0.199
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 6,
-       "mine": false
+       "mine": false,
+       "p": 0.606
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 3,
-       "mine": false
+       "mine": false,
+       "p": 0.471
       }
      ],
      "share": 0.036,
@@ -2506,28 +2630,32 @@
        "home": 5,
        "away": 9,
        "winner": 9,
-       "mine": true
+       "mine": true,
+       "p": 0.626
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 7,
-       "mine": false
+       "mine": false,
+       "p": 0.199
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 10,
-       "mine": false
+       "mine": false,
+       "p": 0.394
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 3,
-       "mine": false
+       "mine": false,
+       "p": 0.471
       }
      ],
      "share": 0.023,
@@ -2585,28 +2713,32 @@
        "home": 10,
        "away": 6,
        "winner": 6,
-       "mine": true
+       "mine": true,
+       "p": 0.606
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 2,
-       "mine": false
+       "mine": false,
+       "p": 0.529
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 9,
-       "mine": false
+       "mine": false,
+       "p": 0.626
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 7,
-       "mine": false
+       "mine": false,
+       "p": 0.199
       }
      ],
      "share": 0.039,
@@ -2620,28 +2752,32 @@
        "home": 10,
        "away": 6,
        "winner": 6,
-       "mine": true
+       "mine": true,
+       "p": 0.606
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 3,
-       "mine": false
+       "mine": false,
+       "p": 0.471
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 9,
-       "mine": false
+       "mine": false,
+       "p": 0.626
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 8,
-       "mine": false
+       "mine": false,
+       "p": 0.801
       }
      ],
      "share": 0.143,
@@ -2655,28 +2791,32 @@
        "home": 10,
        "away": 6,
        "winner": 10,
-       "mine": true
+       "mine": true,
+       "p": 0.394
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 3,
-       "mine": false
+       "mine": false,
+       "p": 0.471
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 9,
-       "mine": false
+       "mine": false,
+       "p": 0.626
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 8,
-       "mine": false
+       "mine": false,
+       "p": 0.801
       }
      ],
      "share": 0.094,
@@ -2690,28 +2830,32 @@
        "home": 10,
        "away": 6,
        "winner": 6,
-       "mine": true
+       "mine": true,
+       "p": 0.606
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 3,
-       "mine": false
+       "mine": false,
+       "p": 0.471
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 5,
-       "mine": false
+       "mine": false,
+       "p": 0.374
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 8,
-       "mine": false
+       "mine": false,
+       "p": 0.801
       }
      ],
      "share": 0.086,
@@ -2725,28 +2869,32 @@
        "home": 10,
        "away": 6,
        "winner": 6,
-       "mine": true
+       "mine": true,
+       "p": 0.606
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 3,
-       "mine": false
+       "mine": false,
+       "p": 0.471
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 5,
-       "mine": false
+       "mine": false,
+       "p": 0.374
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 7,
-       "mine": false
+       "mine": false,
+       "p": 0.199
       }
      ],
      "share": 0.022,
@@ -2760,28 +2908,32 @@
        "home": 10,
        "away": 6,
        "winner": 6,
-       "mine": true
+       "mine": true,
+       "p": 0.606
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 2,
-       "mine": false
+       "mine": false,
+       "p": 0.529
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 9,
-       "mine": false
+       "mine": false,
+       "p": 0.626
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 8,
-       "mine": false
+       "mine": false,
+       "p": 0.801
       }
      ],
      "share": 0.16,
@@ -2795,28 +2947,32 @@
        "home": 10,
        "away": 6,
        "winner": 6,
-       "mine": true
+       "mine": true,
+       "p": 0.606
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 3,
-       "mine": false
+       "mine": false,
+       "p": 0.471
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 9,
-       "mine": false
+       "mine": false,
+       "p": 0.626
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 7,
-       "mine": false
+       "mine": false,
+       "p": 0.199
       }
      ],
      "share": 0.036,
@@ -2830,28 +2986,32 @@
        "home": 10,
        "away": 6,
        "winner": 6,
-       "mine": true
+       "mine": true,
+       "p": 0.606
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 2,
-       "mine": false
+       "mine": false,
+       "p": 0.529
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 5,
-       "mine": false
+       "mine": false,
+       "p": 0.374
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 7,
-       "mine": false
+       "mine": false,
+       "p": 0.199
       }
      ],
      "share": 0.022,
@@ -2865,28 +3025,32 @@
        "home": 10,
        "away": 6,
        "winner": 10,
-       "mine": true
+       "mine": true,
+       "p": 0.394
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 3,
-       "mine": false
+       "mine": false,
+       "p": 0.471
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 9,
-       "mine": false
+       "mine": false,
+       "p": 0.626
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 7,
-       "mine": false
+       "mine": false,
+       "p": 0.199
       }
      ],
      "share": 0.023,
@@ -2900,28 +3064,32 @@
        "home": 10,
        "away": 6,
        "winner": 6,
-       "mine": true
+       "mine": true,
+       "p": 0.606
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 2,
-       "mine": false
+       "mine": false,
+       "p": 0.529
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 5,
-       "mine": false
+       "mine": false,
+       "p": 0.374
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 8,
-       "mine": false
+       "mine": false,
+       "p": 0.801
       }
      ],
      "share": 0.098,
@@ -2935,28 +3103,32 @@
        "home": 10,
        "away": 6,
        "winner": 10,
-       "mine": true
+       "mine": true,
+       "p": 0.394
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 2,
-       "mine": false
+       "mine": false,
+       "p": 0.529
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 9,
-       "mine": false
+       "mine": false,
+       "p": 0.626
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 8,
-       "mine": false
+       "mine": false,
+       "p": 0.801
       }
      ],
      "share": 0.104,
@@ -2970,28 +3142,32 @@
        "home": 10,
        "away": 6,
        "winner": 10,
-       "mine": true
+       "mine": true,
+       "p": 0.394
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 3,
-       "mine": false
+       "mine": false,
+       "p": 0.471
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 5,
-       "mine": false
+       "mine": false,
+       "p": 0.374
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 8,
-       "mine": false
+       "mine": false,
+       "p": 0.801
       }
      ],
      "share": 0.054,
@@ -3005,28 +3181,32 @@
        "home": 10,
        "away": 6,
        "winner": 10,
-       "mine": true
+       "mine": true,
+       "p": 0.394
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 2,
-       "mine": false
+       "mine": false,
+       "p": 0.529
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 5,
-       "mine": false
+       "mine": false,
+       "p": 0.374
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 8,
-       "mine": false
+       "mine": false,
+       "p": 0.801
       }
      ],
      "share": 0.062,
@@ -3040,28 +3220,32 @@
        "home": 10,
        "away": 6,
        "winner": 10,
-       "mine": true
+       "mine": true,
+       "p": 0.394
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 2,
-       "mine": false
+       "mine": false,
+       "p": 0.529
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 5,
-       "mine": false
+       "mine": false,
+       "p": 0.374
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 7,
-       "mine": false
+       "mine": false,
+       "p": 0.199
       }
      ],
      "share": 0.016,
@@ -3075,28 +3259,32 @@
        "home": 10,
        "away": 6,
        "winner": 10,
-       "mine": true
+       "mine": true,
+       "p": 0.394
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 2,
-       "mine": false
+       "mine": false,
+       "p": 0.529
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 9,
-       "mine": false
+       "mine": false,
+       "p": 0.626
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 7,
-       "mine": false
+       "mine": false,
+       "p": 0.199
       }
      ],
      "share": 0.027,
@@ -3110,28 +3298,32 @@
        "home": 10,
        "away": 6,
        "winner": 10,
-       "mine": true
+       "mine": true,
+       "p": 0.394
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 3,
-       "mine": false
+       "mine": false,
+       "p": 0.471
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 5,
-       "mine": false
+       "mine": false,
+       "p": 0.374
       },
       {
        "week": 14,
        "home": 7,
        "away": 8,
        "winner": 7,
-       "mine": false
+       "mine": false,
+       "p": 0.199
       }
      ],
      "share": 0.014,
@@ -3198,28 +3390,32 @@
        "home": 7,
        "away": 8,
        "winner": 8,
-       "mine": true
+       "mine": true,
+       "p": 0.801
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 2,
-       "mine": false
+       "mine": false,
+       "p": 0.529
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 9,
-       "mine": false
+       "mine": false,
+       "p": 0.626
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 10,
-       "mine": false
+       "mine": false,
+       "p": 0.394
       }
      ],
      "share": 0.104,
@@ -3233,28 +3429,32 @@
        "home": 7,
        "away": 8,
        "winner": 8,
-       "mine": true
+       "mine": true,
+       "p": 0.801
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 3,
-       "mine": false
+       "mine": false,
+       "p": 0.471
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 9,
-       "mine": false
+       "mine": false,
+       "p": 0.626
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 6,
-       "mine": false
+       "mine": false,
+       "p": 0.606
       }
      ],
      "share": 0.143,
@@ -3268,28 +3468,32 @@
        "home": 7,
        "away": 8,
        "winner": 8,
-       "mine": true
+       "mine": true,
+       "p": 0.801
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 3,
-       "mine": false
+       "mine": false,
+       "p": 0.471
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 9,
-       "mine": false
+       "mine": false,
+       "p": 0.626
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 10,
-       "mine": false
+       "mine": false,
+       "p": 0.394
       }
      ],
      "share": 0.094,
@@ -3303,28 +3507,32 @@
        "home": 7,
        "away": 8,
        "winner": 8,
-       "mine": true
+       "mine": true,
+       "p": 0.801
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 3,
-       "mine": false
+       "mine": false,
+       "p": 0.471
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 5,
-       "mine": false
+       "mine": false,
+       "p": 0.374
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 6,
-       "mine": false
+       "mine": false,
+       "p": 0.606
       }
      ],
      "share": 0.086,
@@ -3338,28 +3546,32 @@
        "home": 7,
        "away": 8,
        "winner": 8,
-       "mine": true
+       "mine": true,
+       "p": 0.801
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 3,
-       "mine": false
+       "mine": false,
+       "p": 0.471
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 5,
-       "mine": false
+       "mine": false,
+       "p": 0.374
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 10,
-       "mine": false
+       "mine": false,
+       "p": 0.394
       }
      ],
      "share": 0.054,
@@ -3373,28 +3585,32 @@
        "home": 7,
        "away": 8,
        "winner": 8,
-       "mine": true
+       "mine": true,
+       "p": 0.801
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 2,
-       "mine": false
+       "mine": false,
+       "p": 0.529
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 5,
-       "mine": false
+       "mine": false,
+       "p": 0.374
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 6,
-       "mine": false
+       "mine": false,
+       "p": 0.606
       }
      ],
      "share": 0.098,
@@ -3408,28 +3624,32 @@
        "home": 7,
        "away": 8,
        "winner": 8,
-       "mine": true
+       "mine": true,
+       "p": 0.801
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 2,
-       "mine": false
+       "mine": false,
+       "p": 0.529
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 5,
-       "mine": false
+       "mine": false,
+       "p": 0.374
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 10,
-       "mine": false
+       "mine": false,
+       "p": 0.394
       }
      ],
      "share": 0.062,
@@ -3443,28 +3663,32 @@
        "home": 7,
        "away": 8,
        "winner": 7,
-       "mine": true
+       "mine": true,
+       "p": 0.199
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 2,
-       "mine": false
+       "mine": false,
+       "p": 0.529
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 9,
-       "mine": false
+       "mine": false,
+       "p": 0.626
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 10,
-       "mine": false
+       "mine": false,
+       "p": 0.394
       }
      ],
      "share": 0.027,
@@ -3478,28 +3702,32 @@
        "home": 7,
        "away": 8,
        "winner": 8,
-       "mine": true
+       "mine": true,
+       "p": 0.801
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 2,
-       "mine": false
+       "mine": false,
+       "p": 0.529
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 9,
-       "mine": false
+       "mine": false,
+       "p": 0.626
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 6,
-       "mine": false
+       "mine": false,
+       "p": 0.606
       }
      ],
      "share": 0.16,
@@ -3513,28 +3741,32 @@
        "home": 7,
        "away": 8,
        "winner": 7,
-       "mine": true
+       "mine": true,
+       "p": 0.199
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 3,
-       "mine": false
+       "mine": false,
+       "p": 0.471
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 9,
-       "mine": false
+       "mine": false,
+       "p": 0.626
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 6,
-       "mine": false
+       "mine": false,
+       "p": 0.606
       }
      ],
      "share": 0.036,
@@ -3548,28 +3780,32 @@
        "home": 7,
        "away": 8,
        "winner": 7,
-       "mine": true
+       "mine": true,
+       "p": 0.199
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 3,
-       "mine": false
+       "mine": false,
+       "p": 0.471
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 9,
-       "mine": false
+       "mine": false,
+       "p": 0.626
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 10,
-       "mine": false
+       "mine": false,
+       "p": 0.394
       }
      ],
      "share": 0.023,
@@ -3583,28 +3819,32 @@
        "home": 7,
        "away": 8,
        "winner": 7,
-       "mine": true
+       "mine": true,
+       "p": 0.199
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 3,
-       "mine": false
+       "mine": false,
+       "p": 0.471
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 5,
-       "mine": false
+       "mine": false,
+       "p": 0.374
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 10,
-       "mine": false
+       "mine": false,
+       "p": 0.394
       }
      ],
      "share": 0.014,
@@ -3618,28 +3858,32 @@
        "home": 7,
        "away": 8,
        "winner": 7,
-       "mine": true
+       "mine": true,
+       "p": 0.199
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 2,
-       "mine": false
+       "mine": false,
+       "p": 0.529
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 9,
-       "mine": false
+       "mine": false,
+       "p": 0.626
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 6,
-       "mine": false
+       "mine": false,
+       "p": 0.606
       }
      ],
      "share": 0.039,
@@ -3653,28 +3897,32 @@
        "home": 7,
        "away": 8,
        "winner": 7,
-       "mine": true
+       "mine": true,
+       "p": 0.199
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 3,
-       "mine": false
+       "mine": false,
+       "p": 0.471
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 5,
-       "mine": false
+       "mine": false,
+       "p": 0.374
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 6,
-       "mine": false
+       "mine": false,
+       "p": 0.606
       }
      ],
      "share": 0.022,
@@ -3688,28 +3936,32 @@
        "home": 7,
        "away": 8,
        "winner": 7,
-       "mine": true
+       "mine": true,
+       "p": 0.199
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 2,
-       "mine": false
+       "mine": false,
+       "p": 0.529
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 5,
-       "mine": false
+       "mine": false,
+       "p": 0.374
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 10,
-       "mine": false
+       "mine": false,
+       "p": 0.394
       }
      ],
      "share": 0.016,
@@ -3723,28 +3975,32 @@
        "home": 7,
        "away": 8,
        "winner": 7,
-       "mine": true
+       "mine": true,
+       "p": 0.199
       },
       {
        "week": 14,
        "home": 3,
        "away": 2,
        "winner": 2,
-       "mine": false
+       "mine": false,
+       "p": 0.529
       },
       {
        "week": 14,
        "home": 5,
        "away": 9,
        "winner": 5,
-       "mine": false
+       "mine": false,
+       "p": 0.374
       },
       {
        "week": 14,
        "home": 10,
        "away": 6,
        "winner": 6,
-       "mine": false
+       "mine": false,
+       "p": 0.606
       }
      ],
      "share": 0.022,
@@ -3850,28 +4106,32 @@
       "home": 7,
       "away": 8,
       "winner": 7,
-      "mine": true
+      "mine": true,
+      "p": 0.199
      },
      {
       "week": 14,
       "home": 10,
       "away": 6,
       "winner": 6,
-      "mine": false
+      "mine": false,
+      "p": 0.606
      },
      {
       "week": 14,
       "home": 1,
       "away": 4,
       "winner": 1,
-      "mine": false
+      "mine": false,
+      "p": 0.361
      },
      {
       "week": 14,
       "home": 5,
       "away": 9,
       "winner": 9,
-      "mine": false
+      "mine": false,
+      "p": 0.626
      }
     ],
     "share": 0.028,
@@ -3885,28 +4145,32 @@
       "home": 7,
       "away": 8,
       "winner": 8,
-      "mine": true
+      "mine": true,
+      "p": 0.801
      },
      {
       "week": 14,
       "home": 10,
       "away": 6,
       "winner": 10,
-      "mine": false
+      "mine": false,
+      "p": 0.394
      },
      {
       "week": 14,
       "home": 1,
       "away": 4,
       "winner": 4,
-      "mine": false
+      "mine": false,
+      "p": 0.639
      },
      {
       "week": 14,
       "home": 5,
       "away": 9,
       "winner": 9,
-      "mine": false
+      "mine": false,
+      "p": 0.626
      }
     ],
     "share": 0.127,
@@ -3920,28 +4184,32 @@
       "home": 7,
       "away": 8,
       "winner": 8,
-      "mine": true
+      "mine": true,
+      "p": 0.801
      },
      {
       "week": 14,
       "home": 10,
       "away": 6,
       "winner": 6,
-      "mine": false
+      "mine": false,
+      "p": 0.606
      },
      {
       "week": 14,
       "home": 1,
       "away": 4,
       "winner": 4,
-      "mine": false
+      "mine": false,
+      "p": 0.639
      },
      {
       "week": 14,
       "home": 5,
       "away": 9,
       "winner": 9,
-      "mine": false
+      "mine": false,
+      "p": 0.626
      }
     ],
     "share": 0.195,
@@ -3955,28 +4223,32 @@
       "home": 7,
       "away": 8,
       "winner": 8,
-      "mine": true
+      "mine": true,
+      "p": 0.801
      },
      {
       "week": 14,
       "home": 10,
       "away": 6,
       "winner": 6,
-      "mine": false
+      "mine": false,
+      "p": 0.606
      },
      {
       "week": 14,
       "home": 1,
       "away": 4,
       "winner": 4,
-      "mine": false
+      "mine": false,
+      "p": 0.639
      },
      {
       "week": 14,
       "home": 5,
       "away": 9,
       "winner": 5,
-      "mine": false
+      "mine": false,
+      "p": 0.374
      }
     ],
     "share": 0.117,
@@ -3990,28 +4262,32 @@
       "home": 7,
       "away": 8,
       "winner": 8,
-      "mine": true
+      "mine": true,
+      "p": 0.801
      },
      {
       "week": 14,
       "home": 10,
       "away": 6,
       "winner": 10,
-      "mine": false
+      "mine": false,
+      "p": 0.394
      },
      {
       "week": 14,
       "home": 1,
       "away": 4,
       "winner": 1,
-      "mine": false
+      "mine": false,
+      "p": 0.361
      },
      {
       "week": 14,
       "home": 5,
       "away": 9,
       "winner": 5,
-      "mine": false
+      "mine": false,
+      "p": 0.374
      }
     ],
     "share": 0.043,

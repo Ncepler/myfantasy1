@@ -609,7 +609,7 @@ function teamPoView(d,tid,x){
   const show=p<.5?P.filter(z=>z.p_playoffs>=.05).slice(0,4):[...P].sort((a,b)=>a.p_playoffs-b.p_playoffs).filter(z=>z.p_playoffs<.95).slice(0,4);
   if(show.length){const b=show[0],odds=z=>p<.5?pct(z.p_playoffs)+' in':pct(1-z.p_playoffs)+' out';
     h+=`<div class="muted" style="${lbl};margin-top:4px">${p<.5?'Best path':'Worst case'} · ${odds(b)}</div>`;
-    h+=b.games.map(g=>`<div class="act"><span class="ico ${g.mine?'y':''}">${g.mine?'!':'→'}</span><div><b>${line(g)}</b><div class="muted">Week ${g.week}${g.mine?' · their game':''}</div></div></div>`).join('');
+    h+=b.games.map(g=>`<div class="act"><span class="ico ${g.mine?'y':''}">${g.mine?'!':'→'}</span><div><b>${line(g)}</b><div class="muted">Week ${g.week}${g.mine?' · their game':''}</div></div>${g.p!=null?`<span class="gain" style="color:var(--ink)">${pct(g.p)}</span>`:''}</div>`).join('');
     if(b.score_typical&&p<.5)h+=`<div class="act"><span class="ico y">↑</span><div><b>Score about ${b.score_typical}+</b><div class="muted">Ties are broken by total points</div></div></div>`;
     h+=`<p class="note">All of this happens about ${pct(b.share)} of the time.</p>`;
     if(show.length>1)h+=`<div class="muted" style="${lbl}">${p<.5?'Other ways in':'Other bad outcomes'}</div>`+show.slice(1).map(z=>{const diff=z.games.filter((g,i)=>g.winner!==b.games[i].winner);
@@ -628,7 +628,7 @@ function pathsView(d){
   else if(m.p_if_win!=null)h+=`<p style="margin:0 0 10px"><span class="muted">Win week ${wk} → ${pct(m.p_if_win)} · lose → ${pct(m.p_if_lose)}</span></p>`;
   const b=P[0];
   h+=`<div class="muted" style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin:4px 0">Best path · ${pct(b.p_playoffs)} to get in</div>`;
-  h+=b.games.map(g=>`<div class="act"><span class="ico ${g.mine?'y':''}">${g.mine?'!':'→'}</span><div><b>${line(g)}</b><div class="muted">Week ${g.week}${g.mine?' · your game':''}</div></div></div>`).join('');
+  h+=b.games.map(g=>`<div class="act"><span class="ico ${g.mine?'y':''}">${g.mine?'!':'→'}</span><div><b>${line(g)}</b><div class="muted">Week ${g.week}${g.mine?' · your game':''}</div></div>${g.p!=null?`<span class="gain" style="color:var(--ink)">${pct(g.p)}</span>`:''}</div>`).join('');
   if(b.score_typical)h+=`<div class="act"><span class="ico y">↑</span><div><b>Score about ${b.score_typical}+</b><div class="muted">Ties are broken by total points</div></div></div>`;
   h+=`<p class="note">All of this happens about ${pct(b.share)} of the time.</p>`;
   if(P.length>1){h+=`<div class="muted" style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin:14px 0 4px">Other ways in</div>`;

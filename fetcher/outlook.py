@@ -411,6 +411,10 @@ def run(slug):
         seed = {t: k + 1 for k, t in enumerate(order)}
         sims.append((wins, pf, seed, res, scores))
 
+    def p_game(k, home_wins=True):
+        v = sum(1 for s_ in sims if s_[3][k]) / N
+        return v if home_wins else 1 - v
+
     race = {"teams": [], "cut": CUT}
     for t in T:
         race["teams"].append({"id": t, "name": T[t]["name"].strip(), "p_playoffs": round(sum(1 for s in sims if s[2][t] <= CUT) / N, 3),
@@ -492,9 +496,10 @@ def run(slug):
             if len(sub) < 100 or pin < 0.05: continue
             ins = [s for s in sub if mk(s)]
             need = sorted(s[4].get(me, 0) for s in ins)
-            games = [{"week": int(mykey[0][1:]), "home": mykey[1], "away": mykey[2], "winner": me if c[0] else (mykey[2] if mykey[1] == me else mykey[1]), "mine": True}]
+            games = [{"week": int(mykey[0][1:]), "home": mykey[1], "away": mykey[2], "winner": me if c[0] else (mykey[2] if mykey[1] == me else mykey[1]), "mine": True,
+                      "p": round(p_game(mykey, (mykey[1] == me) == c[0]), 3)}]
             for k, hw in zip(top, c[1:]):
-                games.append({"week": int(k[0][1:]), "home": k[1], "away": k[2], "winner": k[1] if hw else k[2], "mine": False})
+                games.append({"week": int(k[0][1:]), "home": k[1], "away": k[2], "winner": k[1] if hw else k[2], "mine": False, "p": round(p_game(k, hw), 3)})
             paths.append({"games": games, "share": round(len(sub) / N, 3), "p_playoffs": round(pin, 3),
                           "score_typical": round(need[len(need) // 4]) if need and pin < 0.97 else None})
         paths.sort(key=lambda x: -x["p_playoffs"])
@@ -533,9 +538,10 @@ def run(slug):
             if len(sub) < 100: continue
             pin = sum(map(mk_, sub)) / len(sub)
             need = sorted(s_[4].get(t, 0) for s_ in sub if mk_(s_))
-            games = [{"week": LW, "home": kL[0], "away": kL[1], "winner": t if c[0] else out_["opp"], "mine": True}]
+            games = [{"week": LW, "home": kL[0], "away": kL[1], "winner": t if c[0] else out_["opp"], "mine": True,
+                      "p": round(p_game(tkey, (kL[0] == t) == c[0]), 3)}]
             for k, hw in zip(top, c[1:]):
-                games.append({"week": int(k[0][1:]), "home": k[1], "away": k[2], "winner": k[1] if hw else k[2], "mine": False})
+                games.append({"week": int(k[0][1:]), "home": k[1], "away": k[2], "winner": k[1] if hw else k[2], "mine": False, "p": round(p_game(k, hw), 3)})
             ps.append({"games": games, "share": round(len(sub) / N, 3), "p_playoffs": round(pin, 3),
                        "score_typical": round(need[len(need) // 4]) if need and 0.05 <= pin < 0.97 else None})
         ps.sort(key=lambda x: -x["p_playoffs"])
