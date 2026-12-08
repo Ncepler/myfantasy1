@@ -24,14 +24,13 @@ I must **beat Chuck in week 14**, ideally with **130+** (points tiebreak; I'm 17
 | WR | **Flowers** | 13.9 | Med | Over Jeudy, +7.7 |
 | TE | Likely | 11.0 | Med | |
 | FLEX | LaPorta | 10.4 | Med | |
-| K | Dicker | 10.0 | Med | Sanders +1.4 |
-| D/ST | Bills | 6.9 | Low | Seahawks +1.6 |
+| K | Dicker | 10.0 | Med | Sanders is a toss-up |
+| D/ST | Bills | 6.9 | Low | Seahawks/Bears are a toss-up |
 
 Chuck's score hinges on Gibbs (QUESTIONABLE, proj 30).
 
 ## Waiver targets (free agents, instant)
-1. Seahawks D/ST, drop Bateman (+1.6)
-2. K Jason Sanders, drop Juwan Johnson (+1.4)
+None worth a move. Best options (Bears or Seahawks D/ST, K Sanders, QB Bo Nix) beat your starters only 54-62% of the time, close to a coin flip.
 
 ## Trade ideas
 - **Garr Bears:** Prescott for **Hampton** (RB 16.0); fallback Swift
