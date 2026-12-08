@@ -1,7 +1,7 @@
 {
- "generated_utc": "2026-12-08T16:52:26.756110Z",
- "current_week": 13,
- "next_week": 14,
+ "generated_utc": "2026-12-08T16:56:17.239043Z",
+ "current_week": 14,
+ "next_week": 15,
  "final_regular_week": 14,
  "playoff_weeks": [
   15,
@@ -543,72 +543,42 @@
     "away": 1,
     "hs": 99.06,
     "as": 120.38,
-    "winner": "UNDECIDED",
-    "live": true,
-    "p_home": 0.0,
-    "status": "win_away",
-    "rem_home": [],
-    "rem_away": []
+    "winner": "AWAY"
    },
    {
     "home": 12,
     "away": 9,
     "hs": 99.78,
     "as": 104.02,
-    "winner": "UNDECIDED",
-    "live": true,
-    "p_home": 0.0,
-    "status": "win_away",
-    "rem_home": [],
-    "rem_away": []
+    "winner": "AWAY"
    },
    {
     "home": 6,
     "away": 8,
     "hs": 134.16,
     "as": 91.4,
-    "winner": "UNDECIDED",
-    "live": true,
-    "p_home": 1.0,
-    "status": "win_home",
-    "rem_home": [],
-    "rem_away": []
+    "winner": "HOME"
    },
    {
     "home": 2,
     "away": 11,
     "hs": 134.82,
     "as": 115.52,
-    "winner": "UNDECIDED",
-    "live": true,
-    "p_home": 1.0,
-    "status": "win_home",
-    "rem_home": [],
-    "rem_away": []
+    "winner": "HOME"
    },
    {
     "home": 5,
     "away": 3,
     "hs": 119.9,
     "as": 114.16,
-    "winner": "UNDECIDED",
-    "live": true,
-    "p_home": 1.0,
-    "status": "win_home",
-    "rem_home": [],
-    "rem_away": []
+    "winner": "HOME"
    },
    {
     "home": 7,
     "away": 10,
     "hs": 87.1,
     "as": 103.94,
-    "winner": "UNDECIDED",
-    "live": true,
-    "p_home": 0.0,
-    "status": "win_away",
-    "rem_home": [],
-    "rem_away": []
+    "winner": "AWAY"
    }
   ],
   "14": [
@@ -618,10 +588,149 @@
     "hs": 0.0,
     "as": 0.0,
     "winner": "UNDECIDED",
-    "proj": true,
-    "mu_home": 111.8,
-    "mu_away": 117.9,
-    "p_home": 0.422
+    "live": true,
+    "p_home": 0.478,
+    "status": "open",
+    "rem_home": [
+     {
+      "name": "Tee Higgins",
+      "pos": "WR",
+      "team": 4,
+      "mean": 13.3,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Travis Kelce",
+      "pos": "TE",
+      "team": 12,
+      "mean": 10.9,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "C.J. Stroud",
+      "pos": "QB",
+      "team": 34,
+      "mean": 18.8,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Bhayshul Tuten",
+      "pos": "RB",
+      "team": 30,
+      "mean": 13.4,
+      "when": "12/14 - 8:15 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "DeVonta Smith",
+      "pos": "WR",
+      "team": 21,
+      "mean": 17.9,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Bucky Irving",
+      "pos": "RB",
+      "team": 27,
+      "mean": 20.2,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Jonah Coleman",
+      "pos": "RB",
+      "team": 7,
+      "mean": 16.5,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Broncos D/ST",
+      "pos": "D/ST",
+      "team": 7,
+      "mean": 5.7,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     }
+    ],
+    "rem_away": [
+     {
+      "name": "Kenneth Walker III",
+      "pos": "RB",
+      "team": 12,
+      "mean": 22.0,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Chris Olave",
+      "pos": "WR",
+      "team": 18,
+      "mean": 14.0,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Travis Etienne Jr.",
+      "pos": "RB",
+      "team": 18,
+      "mean": 12.3,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Luther Burden III",
+      "pos": "WR",
+      "team": 3,
+      "mean": 12.6,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Lions D/ST",
+      "pos": "D/ST",
+      "team": 8,
+      "mean": 5.4,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Jake Bates",
+      "pos": "K",
+      "team": 8,
+      "mean": 11.1,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "James Cook III",
+      "pos": "RB",
+      "team": 2,
+      "mean": 17.5,
+      "when": "12/13 - 8:20 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Kirk Cousins",
+      "pos": "QB",
+      "team": 16,
+      "mean": 15.9,
+      "when": "12/10 - 8:15 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Greg Dulcich",
+      "pos": "TE",
+      "team": 15,
+      "mean": 7.1,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     }
+    ]
    },
    {
     "home": 6,
@@ -629,10 +738,149 @@
     "hs": 0.0,
     "as": 0.0,
     "winner": "UNDECIDED",
-    "proj": true,
-    "mu_home": 120.2,
-    "mu_away": 110.8,
-    "p_home": 0.619
+    "live": true,
+    "p_home": 0.681,
+    "status": "open",
+    "rem_home": [
+     {
+      "name": "Omarion Hampton",
+      "pos": "RB",
+      "team": 24,
+      "mean": 15.9,
+      "when": "12/13 - 4:05 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Carnell Tate",
+      "pos": "WR",
+      "team": 10,
+      "mean": 15.1,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "D'Andre Swift",
+      "pos": "RB",
+      "team": 3,
+      "mean": 15.2,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Caleb Williams",
+      "pos": "QB",
+      "team": 3,
+      "mean": 18.8,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Chuba Hubbard",
+      "pos": "RB",
+      "team": 29,
+      "mean": 22.5,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Matthew Golden",
+      "pos": "WR",
+      "team": 9,
+      "mean": 16.6,
+      "when": "12/13 - 8:20 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Harold Fannin Jr.",
+      "pos": "TE",
+      "team": 5,
+      "mean": 10.8,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Chiefs D/ST",
+      "pos": "D/ST",
+      "team": 12,
+      "mean": 5.3,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     }
+    ],
+    "rem_away": [
+     {
+      "name": "Tetairoa McMillan",
+      "pos": "WR",
+      "team": 29,
+      "mean": 14.8,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Aaron Jones Sr.",
+      "pos": "RB",
+      "team": 16,
+      "mean": 10.7,
+      "when": "12/10 - 8:15 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "George Kittle",
+      "pos": "TE",
+      "team": 25,
+      "mean": 13.4,
+      "when": "12/13 - 4:25 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Will Reichard",
+      "pos": "K",
+      "team": 16,
+      "mean": 10.0,
+      "when": "12/10 - 8:15 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Rhamondre Stevenson",
+      "pos": "RB",
+      "team": 17,
+      "mean": 16.5,
+      "when": "12/10 - 8:15 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Stefon Diggs",
+      "pos": "WR",
+      "team": 28,
+      "mean": 10.5,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Rashee Rice",
+      "pos": "WR",
+      "team": 12,
+      "mean": 10.4,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Eagles D/ST",
+      "pos": "D/ST",
+      "team": 21,
+      "mean": 5.0,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Cam Ward",
+      "pos": "QB",
+      "team": 10,
+      "mean": 16.4,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     }
+    ]
    },
    {
     "home": 3,
@@ -640,10 +888,149 @@
     "hs": 0.0,
     "as": 0.0,
     "winner": "UNDECIDED",
-    "proj": true,
-    "mu_home": 108.6,
-    "mu_away": 106.8,
-    "p_home": 0.523
+    "live": true,
+    "p_home": 0.59,
+    "status": "open",
+    "rem_home": [
+     {
+      "name": "Rome Odunze",
+      "pos": "WR",
+      "team": 3,
+      "mean": 12.9,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Kyle Monangai",
+      "pos": "RB",
+      "team": 3,
+      "mean": 9.9,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "KC Concepcion",
+      "pos": "WR",
+      "team": 5,
+      "mean": 11.7,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Cam Little",
+      "pos": "K",
+      "team": 30,
+      "mean": 10.4,
+      "when": "12/14 - 8:15 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Denzel Boston",
+      "pos": "WR",
+      "team": 5,
+      "mean": 11.0,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Jaguars D/ST",
+      "pos": "D/ST",
+      "team": 30,
+      "mean": 6.8,
+      "when": "12/14 - 8:15 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Bryce Young",
+      "pos": "QB",
+      "team": 29,
+      "mean": 17.7,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "T.J. Hockenson",
+      "pos": "TE",
+      "team": 16,
+      "mean": 11.6,
+      "when": "12/10 - 8:15 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Derrick Henry",
+      "pos": "RB",
+      "team": 33,
+      "mean": 16.6,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     }
+    ],
+    "rem_away": [
+     {
+      "name": "Josh Allen",
+      "pos": "QB",
+      "team": 2,
+      "mean": 19.3,
+      "when": "12/13 - 8:20 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Blake Corum",
+      "pos": "RB",
+      "team": 14,
+      "mean": 17.2,
+      "when": "12/13 - 4:25 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "DJ Moore",
+      "pos": "WR",
+      "team": 2,
+      "mean": 12.1,
+      "when": "12/13 - 8:20 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Justice Hill",
+      "pos": "RB",
+      "team": 33,
+      "mean": 10.3,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Tyler Warren",
+      "pos": "TE",
+      "team": 11,
+      "mean": 8.9,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Josh Jacobs",
+      "pos": "RB",
+      "team": 9,
+      "mean": 15.6,
+      "when": "12/13 - 8:20 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Josh Downs",
+      "pos": "WR",
+      "team": 12,
+      "mean": 10.9,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Dominic Zvada",
+      "pos": "K",
+      "team": 19,
+      "mean": 8.5,
+      "when": "12/13 - 4:25 PM EST",
+      "state": "pre"
+     }
+    ]
    },
    {
     "home": 11,
@@ -651,10 +1038,157 @@
     "hs": 0.0,
     "as": 0.0,
     "winner": "UNDECIDED",
-    "proj": true,
-    "mu_home": 124.3,
-    "mu_away": 112.5,
-    "p_home": 0.648
+    "live": true,
+    "p_home": 0.534,
+    "status": "open",
+    "rem_home": [
+     {
+      "name": "Ashton Jeanty",
+      "pos": "RB",
+      "team": 13,
+      "mean": 16.5,
+      "when": "12/13 - 4:05 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Tucker Kraft",
+      "pos": "TE",
+      "team": 9,
+      "mean": 7.8,
+      "when": "12/13 - 8:20 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Zach Charbonnet",
+      "pos": "RB",
+      "team": 26,
+      "mean": 17.5,
+      "when": "12/13 - 4:25 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Jared Goff",
+      "pos": "QB",
+      "team": 8,
+      "mean": 20.7,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Spencer Shrader",
+      "pos": "K",
+      "team": 11,
+      "mean": 10.1,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Deebo Samuel Sr.",
+      "pos": "WR",
+      "team": 25,
+      "mean": 12.2,
+      "when": "12/13 - 4:25 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Jaxon Smith-Njigba",
+      "pos": "WR",
+      "team": 26,
+      "mean": 19.8,
+      "when": "12/13 - 4:25 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Buccaneers D/ST",
+      "pos": "D/ST",
+      "team": 27,
+      "mean": 6.2,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Christian McCaffrey",
+      "pos": "RB",
+      "team": 25,
+      "mean": 18.7,
+      "when": "12/13 - 4:25 PM EST",
+      "state": "pre"
+     }
+    ],
+    "rem_away": [
+     {
+      "name": "Bijan Robinson",
+      "pos": "RB",
+      "team": 1,
+      "mean": 18.0,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Brock Bowers",
+      "pos": "TE",
+      "team": 13,
+      "mean": 15.7,
+      "when": "12/13 - 4:05 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Justin Jefferson",
+      "pos": "WR",
+      "team": 16,
+      "mean": 19.8,
+      "when": "12/10 - 8:15 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Brock Purdy",
+      "pos": "QB",
+      "team": 25,
+      "mean": 20.0,
+      "when": "12/13 - 4:25 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Keenan Allen",
+      "pos": "WR",
+      "team": 25,
+      "mean": 8.4,
+      "when": "12/13 - 4:25 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Texans D/ST",
+      "pos": "D/ST",
+      "team": 34,
+      "mean": 5.4,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Parker Washington",
+      "pos": "WR",
+      "team": 30,
+      "mean": 14.4,
+      "when": "12/14 - 8:15 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Chase McLaughlin",
+      "pos": "K",
+      "team": 27,
+      "mean": 8.4,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Tony Pollard",
+      "pos": "RB",
+      "team": 10,
+      "mean": 17.0,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     }
+    ]
    },
    {
     "home": 10,
@@ -662,10 +1196,149 @@
     "hs": 0.0,
     "as": 0.0,
     "winner": "UNDECIDED",
-    "proj": true,
-    "mu_home": 106.8,
-    "mu_away": 114.0,
-    "p_home": 0.408
+    "live": true,
+    "p_home": 0.404,
+    "status": "open",
+    "rem_home": [
+     {
+      "name": "Ja'Marr Chase",
+      "pos": "WR",
+      "team": 4,
+      "mean": 20.4,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Malik Nabers",
+      "pos": "WR",
+      "team": 19,
+      "mean": 13.8,
+      "when": "12/13 - 4:25 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Quinshon Judkins",
+      "pos": "RB",
+      "team": 5,
+      "mean": 14.5,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Joe Burrow",
+      "pos": "QB",
+      "team": 4,
+      "mean": 18.6,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Mike Evans",
+      "pos": "WR",
+      "team": 25,
+      "mean": 14.4,
+      "when": "12/13 - 4:25 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Saquon Barkley",
+      "pos": "RB",
+      "team": 21,
+      "mean": 13.3,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Chris Boswell",
+      "pos": "K",
+      "team": 23,
+      "mean": 8.7,
+      "when": "12/14 - 8:15 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Bengals D/ST",
+      "pos": "D/ST",
+      "team": 4,
+      "mean": 3.4,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     }
+    ],
+    "rem_away": [
+     {
+      "name": "Jonathan Taylor",
+      "pos": "RB",
+      "team": 11,
+      "mean": 17.1,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Drake London",
+      "pos": "WR",
+      "team": 1,
+      "mean": 13.4,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Jayden Daniels",
+      "pos": "QB",
+      "team": 28,
+      "mean": 17.8,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Christian Watson",
+      "pos": "WR",
+      "team": 9,
+      "mean": 14.3,
+      "when": "12/13 - 8:20 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Vikings D/ST",
+      "pos": "D/ST",
+      "team": 16,
+      "mean": 7.6,
+      "when": "12/10 - 8:15 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Kyren Williams",
+      "pos": "RB",
+      "team": 14,
+      "mean": 12.2,
+      "when": "12/13 - 4:25 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Jameson Williams",
+      "pos": "WR",
+      "team": 8,
+      "mean": 13.8,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Dalton Kincaid",
+      "pos": "TE",
+      "team": 2,
+      "mean": 7.5,
+      "when": "12/13 - 8:20 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Drew Stevens",
+      "pos": "K",
+      "team": 28,
+      "mean": 9.8,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     }
+    ]
    },
    {
     "home": 7,
@@ -673,10 +1346,157 @@
     "hs": 0.0,
     "as": 0.0,
     "winner": "UNDECIDED",
-    "proj": true,
-    "mu_home": 115.5,
-    "mu_away": 110.7,
-    "p_home": 0.561
+    "live": true,
+    "p_home": 0.696,
+    "status": "open",
+    "rem_home": [
+     {
+      "name": "Jahmyr Gibbs",
+      "pos": "RB",
+      "team": 8,
+      "mean": 29.9,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Nico Collins",
+      "pos": "WR",
+      "team": 34,
+      "mean": 14.0,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "David Montgomery",
+      "pos": "RB",
+      "team": 34,
+      "mean": 10.3,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "DK Metcalf",
+      "pos": "WR",
+      "team": 23,
+      "mean": 9.9,
+      "when": "12/14 - 8:15 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Patrick Mahomes",
+      "pos": "QB",
+      "team": 12,
+      "mean": 17.3,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Jalen Coker",
+      "pos": "WR",
+      "team": 29,
+      "mean": 11.1,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Tyler Bass",
+      "pos": "K",
+      "team": 2,
+      "mean": 10.1,
+      "when": "12/13 - 8:20 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Darren Waller",
+      "pos": "TE",
+      "team": 29,
+      "mean": 7.2,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "49ers D/ST",
+      "pos": "D/ST",
+      "team": 25,
+      "mean": 5.7,
+      "when": "12/13 - 4:25 PM EST",
+      "state": "pre"
+     }
+    ],
+    "rem_away": [
+     {
+      "name": "Amon-Ra St. Brown",
+      "pos": "WR",
+      "team": 8,
+      "mean": 20.2,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Sam LaPorta",
+      "pos": "TE",
+      "team": 8,
+      "mean": 11.1,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Jaylen Warren",
+      "pos": "RB",
+      "team": 23,
+      "mean": 12.9,
+      "when": "12/14 - 8:15 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Isaiah Likely",
+      "pos": "TE",
+      "team": 19,
+      "mean": 11.3,
+      "when": "12/13 - 4:25 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Trevor Lawrence",
+      "pos": "QB",
+      "team": 30,
+      "mean": 15.3,
+      "when": "12/14 - 8:15 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Jerry Jeudy",
+      "pos": "WR",
+      "team": 5,
+      "mean": 5.5,
+      "when": "12/13 - 1:00 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Cameron Dicker",
+      "pos": "K",
+      "team": 24,
+      "mean": 10.0,
+      "when": "12/13 - 4:05 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Bills D/ST",
+      "pos": "D/ST",
+      "team": 2,
+      "mean": 5.8,
+      "when": "12/13 - 8:20 PM EST",
+      "state": "pre"
+     },
+     {
+      "name": "Jordan Mason",
+      "pos": "RB",
+      "team": 16,
+      "mean": 10.2,
+      "when": "12/10 - 8:15 PM EST",
+      "state": "pre"
+     }
+    ]
    }
   ]
  },
@@ -686,230 +1506,84 @@
     "id": 1,
     "name": "Blake Corum",
     "p_playoffs": 1.0,
-    "exp_wins": 8.48
+    "exp_wins": 8.41
    },
    {
     "id": 9,
     "name": "Jonah And Friends",
     "p_playoffs": 1.0,
-    "exp_wins": 9.43
+    "exp_wins": 9.48
    },
    {
     "id": 10,
     "name": "Jamarican Ninja Warrior",
     "p_playoffs": 1.0,
-    "exp_wins": 9.41
-   },
-   {
-    "id": 11,
-    "name": "East Hills Dynasty",
-    "p_playoffs": 0.852,
-    "exp_wins": 7.65
+    "exp_wins": 9.4
    },
    {
     "id": 2,
     "name": "LosPollosTv",
-    "p_playoffs": 0.776,
-    "exp_wins": 7.35
+    "p_playoffs": 0.909,
+    "exp_wins": 7.47
    },
    {
-    "id": 5,
-    "name": "Keenan\u2019s Happy Hour",
-    "p_playoffs": 0.481,
-    "exp_wins": 7.38
+    "id": 11,
+    "name": "East Hills Dynasty",
+    "p_playoffs": 0.88,
+    "exp_wins": 7.53
    },
    {
     "id": 3,
     "name": "Noah's Nifty Team",
-    "p_playoffs": 0.454,
-    "exp_wins": 6.52
+    "p_playoffs": 0.501,
+    "exp_wins": 6.59
+   },
+   {
+    "id": 5,
+    "name": "Keenan\u2019s Happy Hour",
+    "p_playoffs": 0.412,
+    "exp_wins": 7.32
    },
    {
     "id": 8,
     "name": "5",
-    "p_playoffs": 0.289,
-    "exp_wins": 6.59
+    "p_playoffs": 0.244,
+    "exp_wins": 6.6
    },
    {
     "id": 4,
     "name": "Noah Cepler",
-    "p_playoffs": 0.148,
-    "exp_wins": 6.43
+    "p_playoffs": 0.054,
+    "exp_wins": 6.3
    },
    {
     "id": 6,
     "name": "Garr Bears",
     "p_playoffs": 0.0,
-    "exp_wins": 5.62
+    "exp_wins": 5.68
    },
    {
     "id": 7,
     "name": "Chuck",
     "p_playoffs": 0.0,
-    "exp_wins": 3.57
+    "exp_wins": 3.7
    },
    {
     "id": 12,
     "name": "Mix' and Cook the kids",
     "p_playoffs": 0.0,
-    "exp_wins": 5.57
+    "exp_wins": 5.52
    }
   ],
   "cut": 6
  },
- "my": {
-  "scenarios": [
-   {
-    "w13_win": true,
-    "w14_win": true,
-    "share": 0.0,
-    "p_playoffs": null
-   },
-   {
-    "w13_win": true,
-    "w14_win": false,
-    "share": 0.0,
-    "p_playoffs": null
-   },
-   {
-    "w13_win": false,
-    "w14_win": true,
-    "share": 0.434,
-    "p_playoffs": 0.342
-   },
-   {
-    "w13_win": false,
-    "w14_win": false,
-    "share": 0.566,
-    "p_playoffs": 0.0
-   }
-  ],
-  "by_wins": [
-   {
-    "wins": 6.0,
-    "share": 0.566,
-    "p_playoffs": 0.0
-   },
-   {
-    "wins": 7.0,
-    "share": 0.434,
-    "p_playoffs": 0.342
-   }
-  ],
-  "w14_win_by_score": [
-   {
-    "lo": 0,
-    "hi": 100,
-    "p_playoffs": 0.057,
-    "n": 736
-   },
-   {
-    "lo": 100,
-    "hi": 115,
-    "p_playoffs": 0.142,
-    "n": 1906
-   },
-   {
-    "lo": 115,
-    "hi": 130,
-    "p_playoffs": 0.262,
-    "n": 2774
-   },
-   {
-    "lo": 130,
-    "hi": null,
-    "p_playoffs": 0.592,
-    "n": 3255
-   }
-  ],
-  "rooting": [
-   {
-    "week": "14",
-    "home": 6,
-    "away": 5,
-    "if_home_wins": 0.467,
-    "if_away_wins": 0.142,
-    "swing": 0.326
-   },
-   {
-    "week": "14",
-    "home": 3,
-    "away": 1,
-    "if_home_wins": 0.196,
-    "if_away_wins": 0.504,
-    "swing": 0.308
-   },
-   {
-    "week": "14",
-    "home": 10,
-    "away": 8,
-    "if_home_wins": 0.453,
-    "if_away_wins": 0.266,
-    "swing": 0.187
-   },
-   {
-    "week": "14",
-    "home": 11,
-    "away": 2,
-    "if_home_wins": 0.329,
-    "if_away_wins": 0.366,
-    "swing": 0.037
-   },
-   {
-    "week": "14",
-    "home": 9,
-    "away": 12,
-    "if_home_wins": 0.349,
-    "if_away_wins": 0.337,
-    "swing": 0.012
-   }
-  ],
-  "cut_gap": {
-   "my_pf": 1371.9,
-   "sixth_pf": 1388.8
-  },
-  "sequence": {
-   "mode": "need",
-   "share_of_outcomes": 0.148,
-   "facts": [
-    {
-     "week": 13,
-     "home": 4,
-     "away": 1,
-     "winner": 1
-    }
-   ],
-   "steps": [
-    {
-     "week": 14,
-     "home": 7,
-     "away": 4,
-     "winner": 4,
-     "p_given": 1.0,
-     "mine": true,
-     "i_win": true
-    },
-    {
-     "week": 14,
-     "home": 6,
-     "away": 5,
-     "winner": 6,
-     "p_given": 0.841,
-     "mine": false,
-     "i_win": false
-    }
-   ],
-   "my_score_typical": 125.0,
-   "all_steps_share": 0.13,
-   "p_result_if_all": 0.696
-  }
- },
+ "my": {},
  "lineup": {
-  "week": 14,
+  "week": 15,
   "slots": 9,
   "ready": 9,
-  "status": "red",
-  "headline": "Lineup not optimized (+8.6 pts)",
+  "status": "yellow",
+  "headline": "Lineup not optimized (+9.1 pts)",
   "action": "lineup",
   "not_ready": [],
   "optimal": [
@@ -920,13 +1594,13 @@
     "slot": "QB",
     "inj": "ACTIVE",
     "team": 30,
-    "proj": 15.3,
-    "adj": 15.3,
+    "proj": 16.9,
+    "adj": 16.9,
     "ready": true,
     "reason": null,
-    "ppg": 18.5,
-    "games": 11,
-    "av": 23.113000000000003,
+    "ppg": 17.8,
+    "games": 12,
+    "av": 21.368000000000002,
     "change": ""
    },
    {
@@ -936,30 +1610,30 @@
     "slot": "RB",
     "inj": "ACTIVE",
     "team": 23,
-    "proj": 12.9,
-    "adj": 12.9,
+    "proj": 14.6,
+    "adj": 14.6,
     "ready": true,
     "reason": null,
-    "ppg": 14.6,
-    "games": 11,
-    "av": 18.685000000000002,
+    "ppg": 14.3,
+    "games": 12,
+    "av": 17.21,
     "change": ""
    },
    {
-    "id": 4360569,
-    "name": "Jordan Mason",
+    "id": 4696981,
+    "name": "Cam Skattebo",
     "pos": "RB",
     "slot": "RB",
-    "inj": "ACTIVE",
-    "team": 16,
-    "proj": 10.2,
-    "adj": 10.2,
+    "inj": "QUESTIONABLE",
+    "team": 19,
+    "proj": 10.6,
+    "adj": 10.6,
     "ready": true,
     "reason": null,
-    "ppg": 7.3,
-    "games": 7,
-    "av": 6.41,
-    "change": ""
+    "ppg": 11.1,
+    "games": 10,
+    "av": 11.07,
+    "change": "new"
    },
    {
     "id": 4374302,
@@ -968,13 +1642,13 @@
     "slot": "WR",
     "inj": "ACTIVE",
     "team": 8,
-    "proj": 20.2,
-    "adj": 20.2,
+    "proj": 17.7,
+    "adj": 17.7,
     "ready": true,
     "reason": null,
-    "ppg": 20.0,
-    "games": 11,
-    "av": 44.55,
+    "ppg": 19.3,
+    "games": 12,
+    "av": 23.18,
     "change": ""
    },
    {
@@ -984,29 +1658,29 @@
     "slot": "WR",
     "inj": "ACTIVE",
     "team": 33,
-    "proj": 14.1,
-    "adj": 14.1,
+    "proj": 13.2,
+    "adj": 13.2,
     "ready": true,
     "reason": null,
     "ppg": 16.1,
     "games": 11,
-    "av": 24.060000000000002,
+    "av": 17.73,
     "change": "new"
    },
    {
-    "id": 4430027,
-    "name": "Sam LaPorta",
+    "id": 4361050,
+    "name": "Isaiah Likely",
     "pos": "TE",
     "slot": "TE",
     "inj": "ACTIVE",
-    "team": 8,
-    "proj": 11.1,
-    "adj": 11.1,
+    "team": 19,
+    "proj": 11.5,
+    "adj": 11.5,
     "ready": true,
     "reason": null,
-    "ppg": 10.8,
-    "games": 11,
-    "av": 13.899999999999999,
+    "ppg": 15.3,
+    "games": 12,
+    "av": 18.369999999999997,
     "change": ""
    },
    {
@@ -1016,13 +1690,13 @@
     "slot": "D/ST",
     "inj": null,
     "team": 2,
-    "proj": 5.8,
-    "adj": 5.8,
+    "proj": 5.5,
+    "adj": 5.5,
     "ready": true,
     "reason": null,
-    "ppg": 6.7,
-    "games": 10,
-    "av": 7.2250000000000005,
+    "ppg": 6.5,
+    "games": 11,
+    "av": 7.2,
     "change": ""
    },
    {
@@ -1032,93 +1706,92 @@
     "slot": "K",
     "inj": "ACTIVE",
     "team": 24,
-    "proj": 10.0,
-    "adj": 10.0,
+    "proj": 9.5,
+    "adj": 9.5,
     "ready": true,
     "reason": null,
-    "ppg": 7.5,
-    "games": 11,
-    "av": 10.16,
+    "ppg": 8.2,
+    "games": 12,
+    "av": 9.8,
     "change": ""
    },
    {
-    "id": 4361050,
-    "name": "Isaiah Likely",
+    "id": 4430027,
+    "name": "Sam LaPorta",
     "pos": "TE",
     "slot": "FLEX",
     "inj": "ACTIVE",
-    "team": 19,
-    "proj": 11.1,
-    "adj": 11.1,
+    "team": 8,
+    "proj": 9.8,
+    "adj": 9.8,
     "ready": true,
     "reason": null,
-    "ppg": 15.0,
-    "games": 11,
-    "av": 20.974999999999998,
+    "ppg": 10.4,
+    "games": 12,
+    "av": 12.459999999999999,
     "change": ""
    }
   ],
-  "current_total": 102.1,
-  "optimal_total": 110.7,
+  "current_total": 100.2,
+  "optimal_total": 109.3,
   "swaps": [
    {
     "in": "Zay Flowers",
-    "in_proj": 14.1,
+    "in_proj": 13.2,
     "out": "Jerry Jeudy",
-    "out_proj": 5.5,
+    "out_proj": 5.3,
     "out_reason": null,
     "slot": "WR",
-    "p": 0.79,
+    "p": 0.77,
     "tossup": false
+   },
+   {
+    "in": "Cam Skattebo",
+    "in_proj": 10.6,
+    "out": "Jordan Mason",
+    "out_proj": 9.4,
+    "out_reason": null,
+    "slot": "RB",
+    "p": 0.54,
+    "tossup": true
    }
   ],
   "holes": [],
-  "pickups": [],
-  "pickup_gain": 0,
+  "pickups": [
+   {
+    "slot": "D/ST",
+    "add": "Seahawks D/ST",
+    "add_pos": "D/ST",
+    "add_team": 26,
+    "add_proj": 8.8,
+    "add_ppg": 8.8,
+    "replaces": "Bills D/ST",
+    "replaces_proj": 5.5,
+    "gain": 3.3,
+    "p": 0.66,
+    "kind": "waiver claim",
+    "drop": "Jerry Jeudy",
+    "drop_ppg": 6.3,
+    "fills_hole": false,
+    "id": -16026
+   }
+  ],
+  "pickup_gain": 3.3,
   "trade": {
-   "recommended": true,
+   "recommended": false,
    "deadline_open": true,
-   "reason": "Pickups don't close the gap"
+   "reason": "Not needed for this week"
   },
   "trades": [
-   {
-    "team": 12,
-    "give": [
-     "Dak Prescott",
-     "Sam LaPorta"
-    ],
-    "give_ids": [
-     2577417,
-     4430027
-    ],
-    "get": [
-     "James Cook III"
-    ],
-    "get_ids": [
-     4379399
-    ],
-    "give_pos": "QB/TE",
-    "get_pos": "RB",
-    "my_gain": 6.4,
-    "their_gain": -2.5,
-    "ros": 4.6,
-    "their_ros": -0.5,
-    "p_after": 0.521,
-    "fair": 0.88,
-    "rival": false,
-    "score": 13.47,
-    "give_team": null,
-    "get_team": null
-   },
    {
     "team": 8,
     "give": [
      "Dak Prescott",
-     "Sam LaPorta"
+     "Isaiah Likely"
     ],
     "give_ids": [
      2577417,
-     4430027
+     4361050
     ],
     "get": [
      "Jonathan Taylor"
@@ -1128,165 +1801,174 @@
     ],
     "give_pos": "QB/TE",
     "get_pos": "RB",
-    "my_gain": 6.0,
-    "their_gain": -1.3,
-    "ros": 2.9,
-    "their_ros": 1.1,
-    "p_after": 0.515,
-    "fair": 0.96,
+    "my_gain": 7.2,
+    "their_gain": -2.1,
+    "ros": -1.3,
+    "their_ros": 5.6,
+    "p_after": null,
+    "fair": 1.77,
     "rival": true,
-    "score": 13.39,
+    "score": 24.19,
     "give_team": null,
     "get_team": null
    },
    {
     "team": 11,
     "give": [
-     "Dak Prescott",
      "Sam LaPorta"
     ],
     "give_ids": [
-     2577417,
      4430027
     ],
     "get": [
-     "Ashton Jeanty"
+     "Zach Charbonnet"
     ],
     "get_ids": [
-     4890973
+     4426385
+    ],
+    "give_pos": "TE",
+    "get_pos": "RB",
+    "my_gain": 7.2,
+    "their_gain": -2.6,
+    "ros": 1.9,
+    "their_ros": 1.0,
+    "p_after": null,
+    "fair": 2.03,
+    "rival": true,
+    "score": 23.66,
+    "give_team": null,
+    "get_team": null
+   },
+   {
+    "team": 12,
+    "give": [
+     "Dak Prescott",
+     "Isaiah Likely"
+    ],
+    "give_ids": [
+     2577417,
+     4361050
+    ],
+    "get": [
+     "James Cook III"
+    ],
+    "get_ids": [
+     4379399
     ],
     "give_pos": "QB/TE",
     "get_pos": "RB",
-    "my_gain": 5.4,
-    "their_gain": 0.6,
-    "ros": 1.8,
-    "their_ros": 0.1,
-    "p_after": 0.508,
-    "fair": 1.13,
-    "rival": true,
-    "score": 12.74,
+    "my_gain": 6.3,
+    "their_gain": -1.6,
+    "ros": 0.0,
+    "their_ros": 3.5,
+    "p_after": null,
+    "fair": 1.64,
+    "rival": false,
+    "score": 21.82,
     "give_team": null,
     "get_team": null
    }
   ],
   "matchup": {
-   "opp": 7,
-   "my_best": 110.7,
-   "opp_best": 115.5,
-   "p_win": 0.439,
+   "opp": null,
+   "my_best": 109.3,
+   "opp_best": 109.3,
+   "p_win": null,
    "target": 0.6,
-   "short": true,
-   "short_by": 12.7,
-   "fix": "trade"
+   "short": false,
+   "short_by": 0.0,
+   "fix": null
   },
   "close_calls": [
    {
-    "slot": "D/ST",
-    "add": "Bears D/ST",
-    "add_pos": "D/ST",
-    "add_team": 3,
-    "add_proj": 8.2,
-    "add_ppg": 7.3,
-    "replaces": "Bills D/ST",
-    "replaces_proj": 5.8,
-    "gain": 2.4,
-    "p": 0.62,
-    "kind": "free agent",
-    "drop": "Jerry Jeudy",
-    "drop_ppg": 6.0,
+    "slot": "QB",
+    "add": "Anthony Richardson Sr.",
+    "add_pos": "QB",
+    "add_team": 11,
+    "add_proj": 19.2,
+    "add_ppg": 6.1,
+    "replaces": "Trevor Lawrence",
+    "replaces_proj": 16.9,
+    "gain": 2.3,
+    "p": 0.58,
+    "kind": "waiver claim",
+    "drop": "Rashod Bateman",
+    "drop_ppg": 6.4,
     "fills_hole": false,
-    "id": -16003,
-    "why_not": "beats Bills D/ST only 62% of the time"
+    "id": 4429084,
+    "why_not": "beats Trevor Lawrence only 58% of the time"
    },
    {
-    "slot": "D/ST",
-    "add": "Seahawks D/ST",
-    "add_pos": "D/ST",
-    "add_team": 26,
-    "add_proj": 8.0,
-    "add_ppg": 8.4,
-    "replaces": "Bills D/ST",
-    "replaces_proj": 5.8,
-    "gain": 2.2,
-    "p": 0.61,
-    "kind": "free agent",
-    "drop": "Jerry Jeudy",
-    "drop_ppg": 6.0,
+    "slot": "K",
+    "add": "Jason Sanders",
+    "add_pos": "K",
+    "add_team": 20,
+    "add_proj": 11.3,
+    "add_ppg": 10.2,
+    "replaces": "Cameron Dicker",
+    "replaces_proj": 9.5,
+    "gain": 1.8,
+    "p": 0.6,
+    "kind": "waiver claim",
+    "drop": "Rashod Bateman",
+    "drop_ppg": 6.4,
     "fills_hole": false,
-    "id": -16026,
-    "why_not": "beats Bills D/ST only 61% of the time"
+    "id": 3124679,
+    "why_not": "beats Cameron Dicker only 60% of the time"
    },
    {
     "slot": "QB",
     "add": "Bo Nix",
     "add_pos": "QB",
     "add_team": 7,
-    "add_proj": 16.9,
-    "add_ppg": 13.1,
+    "add_proj": 18.6,
+    "add_ppg": 13.8,
     "replaces": "Trevor Lawrence",
-    "replaces_proj": 15.3,
-    "gain": 1.6,
-    "p": 0.55,
-    "kind": "free agent",
-    "drop": "Jerry Jeudy",
-    "drop_ppg": 6.0,
+    "replaces_proj": 16.9,
+    "gain": 1.7,
+    "p": 0.56,
+    "kind": "waiver claim",
+    "drop": "Rashod Bateman",
+    "drop_ppg": 6.4,
     "fills_hole": false,
     "id": 4426338,
-    "why_not": "beats Trevor Lawrence only 55% of the time"
+    "why_not": "beats Trevor Lawrence only 56% of the time"
    },
    {
-    "slot": "D/ST",
-    "add": "Browns D/ST",
-    "add_pos": "D/ST",
-    "add_team": 5,
-    "add_proj": 7.1,
-    "add_ppg": 6.0,
-    "replaces": "Bills D/ST",
-    "replaces_proj": 5.8,
-    "gain": 1.3,
-    "p": 0.56,
-    "kind": "free agent",
-    "drop": "Jerry Jeudy",
-    "drop_ppg": 6.0,
+    "slot": "K",
+    "add": "Justin Tucker",
+    "add_pos": "K",
+    "add_team": 12,
+    "add_proj": 10.1,
+    "add_ppg": 9.0,
+    "replaces": "Cameron Dicker",
+    "replaces_proj": 9.5,
+    "gain": 0.6,
+    "p": 0.53,
+    "kind": "waiver claim",
+    "drop": "Rashod Bateman",
+    "drop_ppg": 6.4,
     "fills_hole": false,
-    "id": -16005,
-    "why_not": "beats Bills D/ST only 56% of the time"
+    "id": 15683,
+    "why_not": "beats Cameron Dicker only 53% of the time"
    },
    {
-    "slot": "QB",
-    "add": "Shedeur Sanders",
-    "add_pos": "QB",
-    "add_team": 5,
-    "add_proj": 16.5,
-    "add_ppg": 11.4,
-    "replaces": "Trevor Lawrence",
-    "replaces_proj": 15.3,
-    "gain": 1.2,
-    "p": 0.54,
-    "kind": "free agent",
-    "drop": "Jerry Jeudy",
-    "drop_ppg": 6.0,
+    "slot": "K",
+    "add": "Ka'imi Fairbairn",
+    "add_pos": "K",
+    "add_team": 34,
+    "add_proj": 9.9,
+    "add_ppg": 10.4,
+    "replaces": "Cameron Dicker",
+    "replaces_proj": 9.5,
+    "gain": 0.4,
+    "p": 0.52,
+    "kind": "waiver claim",
+    "drop": "Rashod Bateman",
+    "drop_ppg": 6.4,
     "fills_hole": false,
-    "id": 4432762,
-    "why_not": "beats Trevor Lawrence only 54% of the time"
-   },
-   {
-    "slot": "QB",
-    "add": "Anthony Richardson Sr.",
-    "add_pos": "QB",
-    "add_team": 11,
-    "add_proj": 16.5,
-    "add_ppg": 6.1,
-    "replaces": "Trevor Lawrence",
-    "replaces_proj": 15.3,
-    "gain": 1.2,
-    "p": 0.54,
-    "kind": "free agent",
-    "drop": "Jerry Jeudy",
-    "drop_ppg": 6.0,
-    "fills_hole": false,
-    "id": 4429084,
-    "why_not": "beats Trevor Lawrence only 54% of the time"
+    "id": 2971573,
+    "why_not": "beats Cameron Dicker only 52% of the time"
    }
   ],
   "trades_by_team": {
@@ -1307,43 +1989,14 @@
      ],
      "give_pos": "RB",
      "get_pos": "RB",
-     "my_gain": 2.7,
-     "their_gain": -2.7,
-     "ros": 0.0,
-     "their_ros": 0.0,
-     "p_after": 0.473,
-     "fair": 2.96,
+     "my_gain": 2.8,
+     "their_gain": -2.8,
+     "ros": -0.7,
+     "their_ros": 0.7,
+     "p_after": null,
+     "fair": 3.16,
      "rival": false,
-     "score": 7.43,
-     "give_team": null,
-     "get_team": null
-    },
-    {
-     "team": 1,
-     "give": [
-      "Jaylen Warren"
-     ],
-     "give_ids": [
-      4569987
-     ],
-     "get": [
-      "Josh Jacobs",
-      "Mike Gesicki"
-     ],
-     "get_ids": [
-      4047365,
-      3116164
-     ],
-     "give_pos": "RB",
-     "get_pos": "RB/TE",
-     "my_gain": 2.7,
-     "their_gain": -2.7,
-     "ros": 0.0,
-     "their_ros": 0.0,
-     "p_after": 0.473,
-     "fair": 1.43,
-     "rival": false,
-     "score": 7.43,
+     "score": 10.89,
      "give_team": null,
      "get_team": null
     },
@@ -1365,14 +2018,43 @@
      ],
      "give_pos": "RB",
      "get_pos": "RB/WR",
-     "my_gain": 2.7,
-     "their_gain": -2.7,
-     "ros": 0.0,
-     "their_ros": 0.0,
-     "p_after": 0.473,
-     "fair": 2.06,
+     "my_gain": 2.8,
+     "their_gain": -2.8,
+     "ros": -0.7,
+     "their_ros": 0.7,
+     "p_after": null,
+     "fair": 2.12,
      "rival": false,
-     "score": 7.43,
+     "score": 10.89,
+     "give_team": null,
+     "get_team": null
+    },
+    {
+     "team": 1,
+     "give": [
+      "Jaylen Warren"
+     ],
+     "give_ids": [
+      4569987
+     ],
+     "get": [
+      "Josh Jacobs",
+      "Tyler Allgeier"
+     ],
+     "get_ids": [
+      4047365,
+      4373626
+     ],
+     "give_pos": "RB",
+     "get_pos": "RB/RB",
+     "my_gain": 2.8,
+     "their_gain": -2.8,
+     "ros": -0.7,
+     "their_ros": 0.7,
+     "p_after": null,
+     "fair": 1.08,
+     "rival": false,
+     "score": 10.39,
      "give_team": null,
      "get_team": null
     }
@@ -1381,87 +2063,87 @@
     {
      "team": 2,
      "give": [
-      "Dak Prescott",
-      "Trevor Lawrence"
-     ],
-     "give_ids": [
-      2577417,
-      4360310
-     ],
-     "get": [
-      "Brock Purdy"
-     ],
-     "get_ids": [
-      4361741
-     ],
-     "give_pos": "QB/QB",
-     "get_pos": "QB",
-     "my_gain": 4.7,
-     "their_gain": -2.0,
-     "ros": 0.6,
-     "their_ros": -0.6,
-     "p_after": 0.499,
-     "fair": 1.46,
-     "rival": true,
-     "score": 10.26,
-     "give_team": null,
-     "get_team": null
-    },
-    {
-     "team": 2,
-     "give": [
-      "Trevor Lawrence",
+      "Isaiah Likely",
       "Dylan Sampson"
      ],
      "give_ids": [
-      4360310,
+      4361050,
       5081397
      ],
      "get": [
-      "Fernando Mendoza"
+      "George Pickens"
      ],
      "get_ids": [
-      4837248
+      4426354
      ],
-     "give_pos": "QB/RB",
-     "get_pos": "QB",
-     "my_gain": 2.7,
-     "their_gain": 0.5,
-     "ros": 0.0,
-     "their_ros": 0.0,
-     "p_after": 0.473,
-     "fair": 5.01,
+     "give_pos": "TE/RB",
+     "get_pos": "WR",
+     "my_gain": 2.6,
+     "their_gain": -2.6,
+     "ros": 0.4,
+     "their_ros": -0.4,
+     "p_after": null,
+     "fair": 1.12,
      "rival": true,
-     "score": 8.39,
+     "score": 10.24,
      "give_team": null,
      "get_team": null
     },
     {
      "team": 2,
      "give": [
-      "Trevor Lawrence"
+      "Isaiah Likely"
      ],
      "give_ids": [
-      4360310
+      4361050
      ],
      "get": [
-      "Fernando Mendoza",
-      "Keenan Allen"
+      "George Pickens",
+      "Fernando Mendoza"
      ],
      "get_ids": [
-      4837248,
-      15818
+      4426354,
+      4837248
      ],
-     "give_pos": "QB",
-     "get_pos": "QB/WR",
-     "my_gain": 2.7,
-     "their_gain": -2.2,
-     "ros": 0.0,
-     "their_ros": 0.0,
-     "p_after": 0.473,
-     "fair": 1.53,
+     "give_pos": "TE",
+     "get_pos": "WR/QB",
+     "my_gain": 2.6,
+     "their_gain": -2.6,
+     "ros": 0.4,
+     "their_ros": -0.4,
+     "p_after": null,
+     "fair": 0.86,
      "rival": true,
-     "score": 7.58,
+     "score": 9.19,
+     "give_team": null,
+     "get_team": null
+    },
+    {
+     "team": 2,
+     "give": [
+      "Zay Flowers",
+      "Dylan Sampson"
+     ],
+     "give_ids": [
+      4429615,
+      5081397
+     ],
+     "get": [
+      "Parker Washington"
+     ],
+     "get_ids": [
+      4432620
+     ],
+     "give_pos": "WR/RB",
+     "get_pos": "WR",
+     "my_gain": 2.0,
+     "their_gain": -2.0,
+     "ros": -0.5,
+     "their_ros": 0.5,
+     "p_after": null,
+     "fair": 1.31,
+     "rival": true,
+     "score": 9.15,
      "give_team": null,
      "get_team": null
     }
@@ -1470,58 +2152,85 @@
     {
      "team": 3,
      "give": [
-      "Trevor Lawrence",
-      "Dylan Sampson"
+      "Dak Prescott"
      ],
      "give_ids": [
-      4360310,
-      5081397
+      2577417
      ],
      "get": [
-      "Bryce Young"
+      "Rome Odunze"
      ],
      "get_ids": [
-      4685720
+      4431299
      ],
-     "give_pos": "QB/RB",
-     "get_pos": "QB",
-     "my_gain": 2.4,
-     "their_gain": -2.4,
-     "ros": 0.0,
-     "their_ros": 1.2,
-     "p_after": 0.469,
-     "fair": 1.23,
+     "give_pos": "QB",
+     "get_pos": "WR",
+     "my_gain": 2.2,
+     "their_gain": -1.9,
+     "ros": -0.7,
+     "their_ros": 0.8,
+     "p_after": null,
+     "fair": 1.76,
      "rival": true,
-     "score": 7.74,
+     "score": 9.71,
      "give_team": null,
      "get_team": null
     },
     {
      "team": 3,
      "give": [
-      "Trevor Lawrence"
+      "Dak Prescott"
      ],
      "give_ids": [
-      4360310
+      2577417
      ],
      "get": [
-      "Bryce Young",
+      "Davante Adams",
+      "Rome Odunze"
+     ],
+     "get_ids": [
+      16800,
+      4431299
+     ],
+     "give_pos": "QB",
+     "get_pos": "WR/WR",
+     "my_gain": 2.2,
+     "their_gain": -1.9,
+     "ros": -0.7,
+     "their_ros": 0.8,
+     "p_after": null,
+     "fair": 1.32,
+     "rival": true,
+     "score": 9.71,
+     "give_team": null,
+     "get_team": null
+    },
+    {
+     "team": 3,
+     "give": [
+      "Dak Prescott"
+     ],
+     "give_ids": [
+      2577417
+     ],
+     "get": [
+      "Rome Odunze",
       "Baker Mayfield"
      ],
      "get_ids": [
-      4685720,
+      4431299,
       3052587
      ],
      "give_pos": "QB",
-     "get_pos": "QB/QB",
-     "my_gain": 2.4,
-     "their_gain": -2.4,
-     "ros": 0.0,
-     "their_ros": 1.2,
-     "p_after": 0.469,
-     "fair": 0.88,
+     "get_pos": "WR/QB",
+     "my_gain": 2.2,
+     "their_gain": -1.9,
+     "ros": -0.7,
+     "their_ros": 0.8,
+     "p_after": null,
+     "fair": 1.32,
      "rival": true,
-     "score": 6.44,
+     "score": 9.71,
      "give_team": null,
      "get_team": null
     }
@@ -1530,68 +2239,70 @@
     {
      "team": 5,
      "give": [
-      "Trevor Lawrence"
+      "Dak Prescott"
      ],
      "give_ids": [
-      4360310
+      2577417
      ],
      "get": [
-      "Joe Milton III",
-      "Aaron Jones Sr."
+      "Jordan Love",
+      "Stefon Diggs"
      ],
      "get_ids": [
-      4360698,
-      3042519
+      4036378,
+      2976212
      ],
      "give_pos": "QB",
-     "get_pos": "QB/RB",
-     "my_gain": 2.7,
-     "their_gain": -1.4,
-     "ros": 0.2,
-     "their_ros": -0.5,
-     "p_after": 0.473,
-     "fair": 1.35,
+     "get_pos": "QB/WR",
+     "my_gain": 3.3,
+     "their_gain": -0.5,
+     "ros": 0.3,
+     "their_ros": -0.2,
+     "p_after": null,
+     "fair": 0.91,
      "rival": true,
-     "score": 7.69,
+     "score": 11.82,
      "give_team": null,
      "get_team": null
     },
     {
      "team": 5,
      "give": [
-      "Trevor Lawrence"
+      "Dak Prescott"
      ],
      "give_ids": [
-      4360310
+      2577417
      ],
      "get": [
-      "Joe Milton III"
+      "Cam Ward",
+      "Stefon Diggs"
      ],
      "get_ids": [
-      4360698
+      4688380,
+      2976212
      ],
      "give_pos": "QB",
-     "get_pos": "QB",
-     "my_gain": 2.2,
-     "their_gain": -1.1,
-     "ros": 0.0,
-     "their_ros": 0.0,
-     "p_after": 0.467,
-     "fair": 3.8,
+     "get_pos": "QB/WR",
+     "my_gain": 3.2,
+     "their_gain": -0.4,
+     "ros": -0.9,
+     "their_ros": -0.2,
+     "p_after": null,
+     "fair": 1.04,
      "rival": true,
-     "score": 7.27,
+     "score": 11.38,
      "give_team": null,
      "get_team": null
     },
     {
      "team": 5,
      "give": [
-      "Dak Prescott",
-      "Sam LaPorta"
+      "Isaiah Likely",
+      "Dylan Sampson"
      ],
      "give_ids": [
-      2577417,
-      4430027
+      4361050,
+      5081397
      ],
      "get": [
       "George Kittle"
@@ -1599,16 +2310,16 @@
      "get_ids": [
       3040151
      ],
-     "give_pos": "QB/TE",
+     "give_pos": "TE/RB",
      "get_pos": "TE",
-     "my_gain": 2.3,
-     "their_gain": -2.3,
-     "ros": 0.3,
-     "their_ros": -0.4,
-     "p_after": 0.468,
-     "fair": 1.71,
+     "my_gain": 2.9,
+     "their_gain": -2.9,
+     "ros": -0.8,
+     "their_ros": 0.8,
+     "p_after": null,
+     "fair": 1.21,
      "rival": true,
-     "score": 7.02,
+     "score": 11.1,
      "give_team": null,
      "get_team": null
     }
@@ -1617,12 +2328,12 @@
     {
      "team": 6,
      "give": [
-      "Dak Prescott",
-      "Sam LaPorta"
+      "Trevor Lawrence",
+      "Isaiah Likely"
      ],
      "give_ids": [
-      2577417,
-      4430027
+      4360310,
+      4361050
      ],
      "get": [
       "Carnell Tate"
@@ -1632,72 +2343,70 @@
      ],
      "give_pos": "QB/TE",
      "get_pos": "WR",
-     "my_gain": 4.0,
-     "their_gain": -1.8,
-     "ros": -1.6,
-     "their_ros": 1.4,
-     "p_after": 0.49,
-     "fair": 2.34,
+     "my_gain": 3.2,
+     "their_gain": -3.0,
+     "ros": -0.9,
+     "their_ros": 0.9,
+     "p_after": null,
+     "fair": 2.12,
      "rival": false,
-     "score": 9.1,
+     "score": 11.81,
      "give_team": null,
      "get_team": null
     },
     {
      "team": 6,
      "give": [
-      "Dak Prescott"
+      "Isaiah Likely"
      ],
      "give_ids": [
-      2577417
+      4361050
      ],
      "get": [
-      "Sam Darnold",
-      "Carnell Tate"
+      "Garrett Wilson"
      ],
      "get_ids": [
-      3912547,
-      4871023
+      4569618
      ],
-     "give_pos": "QB",
-     "get_pos": "QB/WR",
-     "my_gain": 4.0,
-     "their_gain": -2.1,
-     "ros": -1.6,
-     "their_ros": 1.1,
-     "p_after": 0.49,
-     "fair": 1.39,
+     "give_pos": "TE",
+     "get_pos": "WR",
+     "my_gain": 2.6,
+     "their_gain": -2.5,
+     "ros": -1.9,
+     "their_ros": 1.9,
+     "p_after": null,
+     "fair": 1.24,
      "rival": false,
-     "score": 8.86,
+     "score": 10.36,
      "give_team": null,
      "get_team": null
     },
     {
      "team": 6,
      "give": [
-      "Dak Prescott"
+      "Zay Flowers"
      ],
      "give_ids": [
-      2577417
+      4429615
      ],
      "get": [
       "Carnell Tate",
-      "Pat Freiermuth"
+      "Omarion Hampton"
      ],
      "get_ids": [
       4871023,
-      4361411
+      4685382
      ],
-     "give_pos": "QB",
-     "get_pos": "WR/TE",
-     "my_gain": 4.0,
-     "their_gain": -2.1,
-     "ros": -1.6,
-     "their_ros": 1.1,
-     "p_after": 0.49,
-     "fair": 1.39,
+     "give_pos": "WR",
+     "get_pos": "WR/RB",
+     "my_gain": 2.7,
+     "their_gain": -2.0,
+     "ros": -1.7,
+     "their_ros": 1.7,
+     "p_after": null,
+     "fair": 0.87,
      "rival": false,
-     "score": 8.86,
+     "score": 9.45,
      "give_team": null,
      "get_team": null
     }
@@ -1706,41 +2415,12 @@
     {
      "team": 7,
      "give": [
-      "Isaiah Likely",
-      "Cam Skattebo"
-     ],
-     "give_ids": [
-      4361050,
-      4696981
-     ],
-     "get": [
-      "Nico Collins"
-     ],
-     "get_ids": [
-      4258173
-     ],
-     "give_pos": "TE/RB",
-     "get_pos": "WR",
-     "my_gain": 2.9,
-     "their_gain": -0.5,
-     "ros": -0.8,
-     "their_ros": 0.8,
-     "p_after": 0.476,
-     "fair": 1.11,
-     "rival": false,
-     "score": 7.92,
-     "give_team": null,
-     "get_team": null
-    },
-    {
-     "team": 7,
-     "give": [
       "Trevor Lawrence",
-      "Juwan Johnson"
+      "Sam LaPorta"
      ],
      "give_ids": [
       4360310,
-      3929645
+      4430027
      ],
      "get": [
       "Patrick Mahomes"
@@ -1750,14 +2430,14 @@
      ],
      "give_pos": "QB/TE",
      "get_pos": "QB",
-     "my_gain": 2.0,
-     "their_gain": -2.0,
-     "ros": 0.0,
-     "their_ros": -0.5,
-     "p_after": 0.464,
-     "fair": 1.16,
+     "my_gain": 2.1,
+     "their_gain": 0.1,
+     "ros": -1.2,
+     "their_ros": 0.6,
+     "p_after": null,
+     "fair": 1.24,
      "rival": false,
-     "score": 6.32,
+     "score": 9.66,
      "give_team": null,
      "get_team": null
     }
@@ -1767,11 +2447,11 @@
      "team": 8,
      "give": [
       "Dak Prescott",
-      "Sam LaPorta"
+      "Isaiah Likely"
      ],
      "give_ids": [
       2577417,
-      4430027
+      4361050
      ],
      "get": [
       "Jonathan Taylor"
@@ -1781,14 +2461,14 @@
      ],
      "give_pos": "QB/TE",
      "get_pos": "RB",
-     "my_gain": 6.0,
-     "their_gain": -1.3,
-     "ros": 2.9,
-     "their_ros": 1.1,
-     "p_after": 0.515,
-     "fair": 0.96,
+     "my_gain": 7.2,
+     "their_gain": -2.1,
+     "ros": -1.3,
+     "their_ros": 5.6,
+     "p_after": null,
+     "fair": 1.77,
      "rival": true,
-     "score": 13.39,
+     "score": 24.19,
      "give_team": null,
      "get_team": null
     },
@@ -1801,89 +2481,59 @@
       2577417
      ],
      "get": [
-      "Jameson Williams",
-      "Breece Hall"
+      "Kyren Williams",
+      "Jacory Croskey-Merritt"
      ],
      "get_ids": [
-      4426388,
-      4427366
+      4430737,
+      4575131
      ],
      "give_pos": "QB",
-     "get_pos": "WR/RB",
-     "my_gain": 5.1,
-     "their_gain": -2.2,
-     "ros": 1.1,
-     "their_ros": 1.5,
-     "p_after": 0.504,
-     "fair": 1.18,
+     "get_pos": "RB/RB",
+     "my_gain": 6.8,
+     "their_gain": -2.6,
+     "ros": 1.8,
+     "their_ros": 2.1,
+     "p_after": null,
+     "fair": 1.19,
      "rival": true,
-     "score": 12.0,
+     "score": 23.12,
      "give_team": null,
      "get_team": null
     },
     {
      "team": 8,
      "give": [
-      "Dak Prescott",
-      "Sam LaPorta"
+      "Dak Prescott"
      ],
      "give_ids": [
-      2577417,
-      4430027
+      2577417
      ],
      "get": [
-      "Christian Watson"
+      "Breece Hall",
+      "Jacory Croskey-Merritt"
      ],
      "get_ids": [
-      4248528
+      4427366,
+      4575131
      ],
-     "give_pos": "QB/TE",
-     "get_pos": "WR",
-     "my_gain": 3.2,
-     "their_gain": 1.5,
-     "ros": 4.0,
-     "their_ros": 0.0,
-     "p_after": 0.479,
-     "fair": 1.41,
+     "give_pos": "QB",
+     "get_pos": "RB/RB",
+     "my_gain": 6.4,
+     "their_gain": -2.2,
+     "ros": -0.6,
+     "their_ros": 4.5,
+     "p_after": null,
+     "fair": 2.02,
      "rival": true,
-     "score": 11.73,
+     "score": 22.03,
      "give_team": null,
      "get_team": null
     }
    ],
-   "9": [],
-   "10": [
+   "9": [
     {
-     "team": 10,
-     "give": [
-      "Cam Skattebo",
-      "Sam LaPorta"
-     ],
-     "give_ids": [
-      4696981,
-      4430027
-     ],
-     "get": [
-      "Mike Evans"
-     ],
-     "get_ids": [
-      16737
-     ],
-     "give_pos": "RB/TE",
-     "get_pos": "WR",
-     "my_gain": 3.3,
-     "their_gain": 6.9,
-     "ros": 1.8,
-     "their_ros": -0.9,
-     "p_after": 0.481,
-     "fair": 1.52,
-     "rival": false,
-     "score": 11.71,
-     "give_team": null,
-     "get_team": null
-    },
-    {
-     "team": 10,
+     "team": 9,
      "give": [
       "Isaiah Likely"
      ],
@@ -1891,35 +2541,95 @@
       4361050
      ],
      "get": [
-      "Mike Evans",
-      "Josh Cameron"
+      "Bhayshul Tuten",
+      "Emeka Egbuka"
      ],
      "get_ids": [
-      16737,
-      4879194
+      4882093,
+      4567750
      ],
      "give_pos": "TE",
-     "get_pos": "WR/WR",
-     "my_gain": 3.3,
-     "their_gain": 6.9,
-     "ros": -0.3,
-     "their_ros": 0.3,
-     "p_after": 0.481,
-     "fair": 1.18,
+     "get_pos": "RB/WR",
+     "my_gain": 3.6,
+     "their_gain": -2.7,
+     "ros": 0.5,
+     "their_ros": -0.3,
+     "p_after": null,
+     "fair": 0.87,
      "rival": false,
-     "score": 10.97,
+     "score": 11.8,
      "give_team": null,
      "get_team": null
     },
     {
-     "team": 10,
+     "team": 9,
      "give": [
       "Isaiah Likely",
-      "Cam Skattebo"
+      "Dylan Sampson"
      ],
      "give_ids": [
       4361050,
-      4696981
+      5081397
+     ],
+     "get": [
+      "Bhayshul Tuten"
+     ],
+     "get_ids": [
+      4882093
+     ],
+     "give_pos": "TE/RB",
+     "get_pos": "RB",
+     "my_gain": 2.7,
+     "their_gain": -2.3,
+     "ros": 0.3,
+     "their_ros": -0.3,
+     "p_after": null,
+     "fair": 1.36,
+     "rival": false,
+     "score": 10.89,
+     "give_team": null,
+     "get_team": null
+    },
+    {
+     "team": 9,
+     "give": [
+      "Amon-Ra St. Brown"
+     ],
+     "give_ids": [
+      4374302
+     ],
+     "get": [
+      "Jonah Coleman",
+      "Emeka Egbuka"
+     ],
+     "get_ids": [
+      4702555,
+      4567750
+     ],
+     "give_pos": "WR",
+     "get_pos": "RB/WR",
+     "my_gain": 2.1,
+     "their_gain": -0.4,
+     "ros": 0.1,
+     "their_ros": 0.8,
+     "p_after": null,
+     "fair": 1.25,
+     "rival": false,
+     "score": 10.39,
+     "give_team": null,
+     "get_team": null
+    }
+   ],
+   "10": [
+    {
+     "team": 10,
+     "give": [
+      "Isaiah Likely",
+      "Dylan Sampson"
+     ],
+     "give_ids": [
+      4361050,
+      5081397
      ],
      "get": [
       "Malik Nabers"
@@ -1929,12 +2639,68 @@
      ],
      "give_pos": "TE/RB",
      "get_pos": "WR",
+     "my_gain": 2.6,
+     "their_gain": -2.6,
+     "ros": -1.0,
+     "their_ros": 1.0,
+     "p_after": null,
+     "fair": 1.23,
+     "rival": false,
+     "score": 10.42,
+     "give_team": null,
+     "get_team": null
+    },
+    {
+     "team": 10,
+     "give": [
+      "Zay Flowers"
+     ],
+     "give_ids": [
+      4429615
+     ],
+     "get": [
+      "Mike Evans",
+      "Khalil Shakir"
+     ],
+     "get_ids": [
+      16737,
+      4373678
+     ],
+     "give_pos": "WR",
+     "get_pos": "WR/WR",
+     "my_gain": 3.0,
+     "their_gain": -2.5,
+     "ros": -2.0,
+     "their_ros": 2.0,
+     "p_after": null,
+     "fair": 0.93,
+     "rival": false,
+     "score": 10.29,
+     "give_team": null,
+     "get_team": null
+    },
+    {
+     "team": 10,
+     "give": [
+      "Zay Flowers"
+     ],
+     "give_ids": [
+      4429615
+     ],
+     "get": [
+      "Mike Evans"
+     ],
+     "get_ids": [
+      16737
+     ],
+     "give_pos": "WR",
+     "get_pos": "WR",
      "my_gain": 2.5,
-     "their_gain": 7.7,
-     "ros": -1.9,
-     "their_ros": 2.8,
-     "p_after": 0.471,
-     "fair": 1.09,
+     "their_gain": -2.5,
+     "ros": -2.0,
+     "their_ros": 2.0,
+     "p_after": null,
+     "fair": 1.39,
      "rival": false,
      "score": 10.1,
      "give_team": null,
@@ -1945,68 +2711,10 @@
     {
      "team": 11,
      "give": [
-      "Dak Prescott",
       "Sam LaPorta"
      ],
      "give_ids": [
-      2577417,
       4430027
-     ],
-     "get": [
-      "Ashton Jeanty"
-     ],
-     "get_ids": [
-      4890973
-     ],
-     "give_pos": "QB/TE",
-     "get_pos": "RB",
-     "my_gain": 5.4,
-     "their_gain": 0.6,
-     "ros": 1.8,
-     "their_ros": 0.1,
-     "p_after": 0.508,
-     "fair": 1.13,
-     "rival": true,
-     "score": 12.74,
-     "give_team": null,
-     "get_team": null
-    },
-    {
-     "team": 11,
-     "give": [
-      "Sam LaPorta",
-      "Dylan Sampson"
-     ],
-     "give_ids": [
-      4430027,
-      5081397
-     ],
-     "get": [
-      "Ollie Gordon II"
-     ],
-     "get_ids": [
-      4711533
-     ],
-     "give_pos": "TE/RB",
-     "get_pos": "RB",
-     "my_gain": 2.7,
-     "their_gain": 3.3,
-     "ros": 1.4,
-     "their_ros": 0.5,
-     "p_after": 0.473,
-     "fair": 1.24,
-     "rival": true,
-     "score": 10.32,
-     "give_team": null,
-     "get_team": null
-    },
-    {
-     "team": 11,
-     "give": [
-      "Rashod Bateman"
-     ],
-     "give_ids": [
-      4360939
      ],
      "get": [
       "Zach Charbonnet"
@@ -2014,16 +2722,74 @@
      "get_ids": [
       4426385
      ],
-     "give_pos": "WR",
+     "give_pos": "TE",
      "get_pos": "RB",
-     "my_gain": 3.8,
-     "their_gain": -0.2,
-     "ros": 0.0,
-     "their_ros": 0.0,
-     "p_after": 0.487,
-     "fair": 1.22,
+     "my_gain": 7.2,
+     "their_gain": -2.6,
+     "ros": 1.9,
+     "their_ros": 1.0,
+     "p_after": null,
+     "fair": 2.03,
      "rival": true,
-     "score": 9.59,
+     "score": 23.66,
+     "give_team": null,
+     "get_team": null
+    },
+    {
+     "team": 11,
+     "give": [
+      "Sam LaPorta"
+     ],
+     "give_ids": [
+      4430027
+     ],
+     "get": [
+      "Zach Charbonnet",
+      "Hunter Henry"
+     ],
+     "get_ids": [
+      4426385,
+      3046439
+     ],
+     "give_pos": "TE",
+     "get_pos": "RB/TE",
+     "my_gain": 7.2,
+     "their_gain": -2.6,
+     "ros": 1.9,
+     "their_ros": 1.0,
+     "p_after": null,
+     "fair": 0.92,
+     "rival": true,
+     "score": 22.55,
+     "give_team": null,
+     "get_team": null
+    },
+    {
+     "team": 11,
+     "give": [
+      "Dak Prescott"
+     ],
+     "give_ids": [
+      2577417
+     ],
+     "get": [
+      "Zach Charbonnet",
+      "Braelon Allen"
+     ],
+     "get_ids": [
+      4426385,
+      4685247
+     ],
+     "give_pos": "QB",
+     "get_pos": "RB/RB",
+     "my_gain": 7.2,
+     "their_gain": -2.7,
+     "ros": -1.2,
+     "their_ros": 1.9,
+     "p_after": null,
+     "fair": 1.7,
+     "rival": true,
+     "score": 22.22,
      "give_team": null,
      "get_team": null
     }
@@ -2033,11 +2799,11 @@
      "team": 12,
      "give": [
       "Dak Prescott",
-      "Sam LaPorta"
+      "Isaiah Likely"
      ],
      "give_ids": [
       2577417,
-      4430027
+      4361050
      ],
      "get": [
       "James Cook III"
@@ -2047,14 +2813,14 @@
      ],
      "give_pos": "QB/TE",
      "get_pos": "RB",
-     "my_gain": 6.4,
-     "their_gain": -2.5,
-     "ros": 4.6,
-     "their_ros": -0.5,
-     "p_after": 0.521,
-     "fair": 0.88,
+     "my_gain": 6.3,
+     "their_gain": -1.6,
+     "ros": 0.0,
+     "their_ros": 3.5,
+     "p_after": null,
+     "fair": 1.64,
      "rival": false,
-     "score": 13.47,
+     "score": 21.82,
      "give_team": null,
      "get_team": null
     },
@@ -2076,49 +2842,49 @@
      ],
      "give_pos": "QB/TE",
      "get_pos": "WR",
-     "my_gain": 2.9,
-     "their_gain": -0.3,
-     "ros": 2.8,
+     "my_gain": 3.1,
+     "their_gain": 0.6,
+     "ros": 2.2,
      "their_ros": 1.3,
-     "p_after": 0.476,
-     "fair": 1.24,
+     "p_after": null,
+     "fair": 1.77,
      "rival": false,
-     "score": 10.74,
+     "score": 14.7,
      "give_team": null,
      "get_team": null
     },
     {
      "team": 12,
      "give": [
-      "Isaiah Likely"
+      "Dak Prescott"
      ],
      "give_ids": [
-      4361050
+      2577417
      ],
      "get": [
       "Luther Burden III",
-      "Travis Etienne Jr."
+      "RJ Harvey"
      ],
      "get_ids": [
       4685278,
-      4239996
+      4568490
      ],
-     "give_pos": "TE",
+     "give_pos": "QB",
      "get_pos": "WR/RB",
-     "my_gain": 3.6,
-     "their_gain": -0.2,
-     "ros": -1.6,
-     "their_ros": 4.2,
-     "p_after": 0.485,
-     "fair": 0.89,
+     "my_gain": 2.8,
+     "their_gain": -1.7,
+     "ros": 0.5,
+     "their_ros": -0.3,
+     "p_after": null,
+     "fair": 1.37,
      "rival": false,
-     "score": 9.25,
+     "score": 11.44,
      "give_team": null,
      "get_team": null
     }
    ]
   },
-  "p_now": 0.439,
+  "p_now": null,
   "method": "ESPN projection (most accurate of the methods backtested on this season). A move is recommended only if the new player outscores the old one at least 60% of the time (lineup swap) or 65% (pickup), using how far real scores landed from projections this season."
  },
  "assumptions": {
