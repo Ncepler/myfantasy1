@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-08T16:56:19.403698Z",
+ "generated_utc": "2026-12-08T18:26:13.990713Z",
  "current_week": 14,
  "next_week": 15,
  "final_regular_week": 14,
@@ -1300,7 +1300,263 @@
   ],
   "cut": 6
  },
- "my": {},
+ "my": {
+  "by_wins": [
+   {
+    "wins": 11.0,
+    "share": 0.801,
+    "p_playoffs": 1.0
+   },
+   {
+    "wins": 12.0,
+    "share": 0.199,
+    "p_playoffs": 1.0
+   }
+  ],
+  "w14_win_by_score": [
+   {
+    "lo": 100,
+    "hi": 115,
+    "p_playoffs": 1.0,
+    "n": 781
+   },
+   {
+    "lo": 115,
+    "hi": 130,
+    "p_playoffs": 1.0,
+    "n": 1620
+   },
+   {
+    "lo": 130,
+    "hi": null,
+    "p_playoffs": 1.0,
+    "n": 1451
+   }
+  ],
+  "rooting": [
+   {
+    "week": "14",
+    "home": 10,
+    "away": 6,
+    "if_home_wins": 1.0,
+    "if_away_wins": 1.0,
+    "swing": 0.0
+   },
+   {
+    "week": "14",
+    "home": 1,
+    "away": 4,
+    "if_home_wins": 1.0,
+    "if_away_wins": 1.0,
+    "swing": 0.0
+   },
+   {
+    "week": "14",
+    "home": 5,
+    "away": 9,
+    "if_home_wins": 1.0,
+    "if_away_wins": 1.0,
+    "swing": 0.0
+   },
+   {
+    "week": "14",
+    "home": 3,
+    "away": 2,
+    "if_home_wins": 1.0,
+    "if_away_wins": 1.0,
+    "swing": 0.0
+   }
+  ],
+  "decided_week": 14,
+  "p_if_win": 1.0,
+  "p_if_lose": 1.0,
+  "paths": [
+   {
+    "games": [
+     {
+      "week": 14,
+      "home": 7,
+      "away": 8,
+      "winner": 7,
+      "mine": true
+     },
+     {
+      "week": 14,
+      "home": 10,
+      "away": 6,
+      "winner": 6,
+      "mine": false
+     },
+     {
+      "week": 14,
+      "home": 1,
+      "away": 4,
+      "winner": 1,
+      "mine": false
+     },
+     {
+      "week": 14,
+      "home": 5,
+      "away": 9,
+      "winner": 9,
+      "mine": false
+     }
+    ],
+    "share": 0.028,
+    "p_playoffs": 1.0,
+    "score_typical": null
+   },
+   {
+    "games": [
+     {
+      "week": 14,
+      "home": 7,
+      "away": 8,
+      "winner": 8,
+      "mine": true
+     },
+     {
+      "week": 14,
+      "home": 10,
+      "away": 6,
+      "winner": 10,
+      "mine": false
+     },
+     {
+      "week": 14,
+      "home": 1,
+      "away": 4,
+      "winner": 4,
+      "mine": false
+     },
+     {
+      "week": 14,
+      "home": 5,
+      "away": 9,
+      "winner": 9,
+      "mine": false
+     }
+    ],
+    "share": 0.127,
+    "p_playoffs": 1.0,
+    "score_typical": null
+   },
+   {
+    "games": [
+     {
+      "week": 14,
+      "home": 7,
+      "away": 8,
+      "winner": 8,
+      "mine": true
+     },
+     {
+      "week": 14,
+      "home": 10,
+      "away": 6,
+      "winner": 6,
+      "mine": false
+     },
+     {
+      "week": 14,
+      "home": 1,
+      "away": 4,
+      "winner": 4,
+      "mine": false
+     },
+     {
+      "week": 14,
+      "home": 5,
+      "away": 9,
+      "winner": 9,
+      "mine": false
+     }
+    ],
+    "share": 0.195,
+    "p_playoffs": 1.0,
+    "score_typical": null
+   },
+   {
+    "games": [
+     {
+      "week": 14,
+      "home": 7,
+      "away": 8,
+      "winner": 8,
+      "mine": true
+     },
+     {
+      "week": 14,
+      "home": 10,
+      "away": 6,
+      "winner": 6,
+      "mine": false
+     },
+     {
+      "week": 14,
+      "home": 1,
+      "away": 4,
+      "winner": 4,
+      "mine": false
+     },
+     {
+      "week": 14,
+      "home": 5,
+      "away": 9,
+      "winner": 5,
+      "mine": false
+     }
+    ],
+    "share": 0.117,
+    "p_playoffs": 1.0,
+    "score_typical": null
+   },
+   {
+    "games": [
+     {
+      "week": 14,
+      "home": 7,
+      "away": 8,
+      "winner": 8,
+      "mine": true
+     },
+     {
+      "week": 14,
+      "home": 10,
+      "away": 6,
+      "winner": 10,
+      "mine": false
+     },
+     {
+      "week": 14,
+      "home": 1,
+      "away": 4,
+      "winner": 1,
+      "mine": false
+     },
+     {
+      "week": 14,
+      "home": 5,
+      "away": 9,
+      "winner": 5,
+      "mine": false
+     }
+    ],
+    "share": 0.043,
+    "p_playoffs": 1.0,
+    "score_typical": null
+   }
+  ],
+  "cut_gap": {
+   "my_pf": 1598.3,
+   "sixth_pf": 1413.0
+  },
+  "sequence": {
+   "mode": "clinched",
+   "steps": [],
+   "facts": []
+  }
+ },
  "lineup": {
   "week": 15,
   "slots": 9,

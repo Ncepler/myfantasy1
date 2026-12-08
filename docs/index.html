@@ -583,6 +583,31 @@ function seqView(d){
   if(q.p_result_if_all!=null)h+=`<p class="note">If all of this happens: ${pct(q.p_result_if_all)} ${need?'to get in':'to miss'}.</p>`;
   return h+`</div>`;
 }
+function pathsView(d){
+  const {out,teams,meta}=d,m=out?.my,P=m?.paths;if(!P?.length||m.sequence?.mode!=='need')return '';
+  const T={};(teams||[]).forEach(t=>T[t.id]=t);const me=meta.my_team_id,wk=m.decided_week;
+  const line=g=>{const lo=g.winner===g.home?g.away:g.home;return g.mine?(g.winner===me?`You beat ${nm(T,lo)}`:`You lose to ${nm(T,g.winner)}`):`${nm(T,g.winner)} beat ${nm(T,lo)}`};
+  let h=`<div class="sec">What has to happen</div><div class="card">`;
+  if(m.p_if_lose!=null&&m.p_if_lose<.01)h+=`<p style="margin:0 0 10px"><b>Win week ${wk} or you're out.</b> <span class="muted">Win → ${pct(m.p_if_win)} · lose → 0%</span></p>`;
+  else if(m.p_if_win!=null)h+=`<p style="margin:0 0 10px"><span class="muted">Win week ${wk} → ${pct(m.p_if_win)} · lose → ${pct(m.p_if_lose)}</span></p>`;
+  const b=P[0];
+  h+=`<div class="muted" style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin:4px 0">Best path · ${pct(b.p_playoffs)} to get in</div>`;
+  h+=b.games.map(g=>`<div class="act"><span class="ico ${g.mine?'y':''}">${g.mine?'!':'→'}</span><div><b>${line(g)}</b><div class="muted">Week ${g.week}${g.mine?' · your game':''}</div></div></div>`).join('');
+  if(b.score_typical)h+=`<div class="act"><span class="ico y">↑</span><div><b>Score about ${b.score_typical}+</b><div class="muted">Ties are broken by total points</div></div></div>`;
+  h+=`<p class="note">All of this happens about ${pct(b.share)} of the time.</p>`;
+  if(P.length>1){h+=`<div class="muted" style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin:14px 0 4px">Other ways in</div>`;
+    h+=P.slice(1).map(p=>{const diff=p.games.filter((g,i)=>g.winner!==b.games[i].winner);
+      return `<div class="act"><span class="ico">↳</span><div><b>Same, but ${diff.map(line).join(' and ')}</b><div class="muted">${p.score_typical?`need ~${p.score_typical}+ · `:''}happens ${pct(p.share)}</div></div><span class="gain">${pct(p.p_playoffs)}</span></div>`}).join('')}
+  // points race: tiebreak is total points
+  const race=(out.race?.teams||[]).filter(t=>t.id===me||(t.p_playoffs>.01&&t.p_playoffs<.995)).map(t=>T[t.id]).filter(Boolean).sort((a,b)=>b.record.wins-a.record.wins||b.record.pointsFor-a.record.pointsFor);
+  const mypf=T[me]?.record.pointsFor||0;
+  if(race.length>1)h+=`<div class="muted" style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin:14px 0 4px">Tiebreak race (total points)</div><table>`+race.map(t=>{const g=Math.round(t.record.pointsFor-mypf);
+    return `<tr class="${t.id===me?'me':''}"><td>${nm(T,t.id)}</td><td class="r">${t.record.wins}-${t.record.losses}</td><td class="r">${Math.round(t.record.pointsFor)}</td><td class="r muted">${t.id===me?'you':(g>0?'+':'')+g}</td></tr>`}).join('')+`</table>`;
+  const rt=(m.rooting||[]).filter(x=>x.swing>=.03).slice(0,4);
+  if(rt.length)h+=`<div class="muted" style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin:14px 0 4px">Root for (if you win)</div>`+rt.map(x=>{const g=x.if_home_wins>x.if_away_wins?x.home:x.away;
+    return `<div class="act"><span class="ico">📣</span><div><b>${nm(T,g)}</b><div class="muted">over ${nm(T,g===x.home?x.away:x.home)} · wk ${x.week}</div></div><span class="gain">+${Math.round(x.swing*100)}%</span></div>`}).join('');
+  return h+`<p class="note">From ${out.assumptions.sims.toLocaleString()} simulated finishes using ESPN projections. Estimates, not promises.</p></div>`;
+}
 function raceView(d){
   const {out,teams,meta}=d,T={};(teams||[]).forEach(t=>T[t.id]=t);const me=meta.my_team_id;
   const r=out?.race;if(!r)return '';
@@ -666,7 +691,7 @@ function standingsTab(d){
   return h+`</table><p class="note">Above the dashed line = in the playoffs today. Ties go to total points.</p></div>`;
 }
 const TAB_FN={overview:overviewTab,players:playersTab,trade:tradeTab,lineup:d=>lineupView(d)||'<div class="empty">No lineup data yet.</div>',matchups:matchupsTab,
-  playoffs:d=>(raceView(d)+seqView(d)+oddsView(d))||'<div class="empty">No playoff data yet.</div>',roster:rosterTab,report:reportTab,standings:standingsTab};
+  playoffs:d=>(raceView(d)+(pathsView(d)||seqView(d))+oddsView(d))||'<div class="empty">No playoff data yet.</div>',roster:rosterTab,report:reportTab,standings:standingsTab};
 
 function renderTab(d,l,tab,anchor){
   subSel[l.slug]=tab;

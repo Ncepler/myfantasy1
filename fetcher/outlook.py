@@ -396,17 +396,17 @@ def run(slug):
     g14 = [(g["home"]["teamId"], g["away"]["teamId"]) for g in weeks.get(NXT, [])] if NXT <= FINAL else []
     for i in range(N):
         wins = {t: base[t]["w"] for t in T}; pf = {t: base[t]["pf"] for t in T}
-        res = {}
+        res = {}; scores = {}
         for (h, a), m in w13.items():
             x, y = m["sh"][i], m["sa"][i]
             pf[h] += x; pf[a] += y
             hw = True if m["status"] == "win_home" else False if m["status"] == "win_away" else x > y
-            wins[h if hw else a] += 1; res[("w13", h, a)] = hw
-        scores = {}
+            wins[h if hw else a] += 1; res[("w%d" % W, h, a)] = hw
+            if not g14: scores[h], scores[a] = x, y
         for h, a in g14:
             x, y = max(0, rnd.gauss(mu[h], TEAM_SD)), max(0, rnd.gauss(mu[a], TEAM_SD))
             pf[h] += x; pf[a] += y; scores[h], scores[a] = x, y
-            wins[h if x > y else a] += 1; res[("w14", h, a)] = x > y
+            wins[h if x > y else a] += 1; res[("w%d" % NXT, h, a)] = x > y
         order = sorted(T, key=lambda t: (-wins[t], -pf[t]))
         seed = {t: k + 1 for k, t in enumerate(order)}
         sims.append((wins, pf, seed, res, scores))
@@ -434,17 +434,21 @@ def run(slug):
     (d / "performance.json").write_text(json.dumps(perf))
 
     my = {}
-    if me is not None and g14:
+    LW = NXT if g14 else W                      # last regular-season week still to be decided
+    lastg = g14 or list(w13.keys())
+    if me is not None and lastg and any(me in k for k in lastg):
         mk = lambda s: s[2][me] <= CUT
-        key13 = next(k for k in w13 if me in k); key14 = next(k for k in g14 if me in k)
-        w13me = lambda s: s[3][("w13",) + key13] == (key13[0] == me)
-        w14me = lambda s: s[3][("w14",) + key14] == (key14[0] == me)
-        sc = []
-        for a in (True, False):
-            for b in (True, False):
-                sub = [s for s in sims if w13me(s) == a and w14me(s) == b]
-                sc.append({"w13_win": a, "w14_win": b, "share": round(len(sub) / N, 3), "p_playoffs": round(sum(map(mk, sub)) / len(sub), 3) if sub else None})
-        my["scenarios"] = sc
+        keyL = next(k for k in lastg if me in k)
+        w14me = lambda s: s[3][("w%d" % LW,) + keyL] == (keyL[0] == me)
+        if g14 and any(me in k for k in w13):
+            key13 = next(k for k in w13 if me in k)
+            w13me = lambda s: s[3][("w%d" % W,) + key13] == (key13[0] == me)
+            sc = []
+            for a in (True, False):
+                for b in (True, False):
+                    sub = [s for s in sims if w13me(s) == a and w14me(s) == b]
+                    sc.append({"w13_win": a, "w14_win": b, "share": round(len(sub) / N, 3), "p_playoffs": round(sum(map(mk, sub)) / len(sub), 3) if sub else None})
+            my["scenarios"] = sc
         # by final win total
         fw = {}
         for s in sims:
@@ -471,10 +475,34 @@ def run(slug):
             root.append({"week": k[0][1:], "home": k[1], "away": k[2], "if_home_wins": round(py, 3), "if_away_wins": round(pn, 3), "swing": round(abs(py - pn), 3)})
         root.sort(key=lambda r: -r["swing"])
         my["rooting"] = root[:6]
+        my["decided_week"] = LW
+        my["p_if_win"] = round(sum(map(mk, cond)) / len(cond), 3) if cond else None
+        lose = [s for s in sims if not w14me(s)]
+        my["p_if_lose"] = round(sum(map(mk, lose)) / len(lose), 3) if lose else None
+        # paths in: my game plus the 3 biggest other games, every combination, with my odds in each
+        top = [("w" + r["week"], r["home"], r["away"]) for r in root[:3]]
+        mykey = ("w%d" % LW,) + keyL
+        combos = {}
+        for s in sims:
+            c = (s[3][mykey] == (keyL[0] == me),) + tuple(s[3][k] for k in top)
+            combos.setdefault(c, []).append(s)
+        paths = []
+        for c, sub in combos.items():
+            pin = sum(map(mk, sub)) / len(sub)
+            if len(sub) < 100 or pin < 0.05: continue
+            ins = [s for s in sub if mk(s)]
+            need = sorted(s[4].get(me, 0) for s in ins)
+            games = [{"week": int(mykey[0][1:]), "home": mykey[1], "away": mykey[2], "winner": me if c[0] else (mykey[2] if mykey[1] == me else mykey[1]), "mine": True}]
+            for k, hw in zip(top, c[1:]):
+                games.append({"week": int(k[0][1:]), "home": k[1], "away": k[2], "winner": k[1] if hw else k[2], "mine": False})
+            paths.append({"games": games, "share": round(len(sub) / N, 3), "p_playoffs": round(pin, 3),
+                          "score_typical": round(need[len(need) // 4]) if need and pin < 0.97 else None})
+        paths.sort(key=lambda x: -x["p_playoffs"])
+        my["paths"] = paths[:5]
         my["cut_gap"] = {"my_pf": round(T[me]["record"]["pointsFor"], 1), "sixth_pf": next(round(T[t]["record"]["pointsFor"], 1) for t in sorted(T, key=lambda t: T[t]["playoffSeed"]) if T[t]["playoffSeed"] == CUT)}
 
     # ---- "what needs to happen": the sequence that gets me in (or, if I'm likely in, the sequence that knocks me out)
-    if me is not None and g14:
+    if me is not None and my:
         pm = my_p = next(r["p_playoffs"] for r in race["teams"] if r["id"] == me)
         mk = lambda s_: s_[2][me] <= CUT
         if pm >= 0.999: seq = {"mode": "clinched", "steps": [], "facts": []}
@@ -488,15 +516,15 @@ def run(slug):
                 b = sum(1 for s_ in sims if s_[3][k]) / N
                 f = sum(1 for s_ in S if s_[3][k]) / len(S)
                 involves_me = me in (k[1], k[2])
-                if k[0] == "w13" and (k[1], k[2]) in w13 and w13[(k[1], k[2])]["status"] != "open" and involves_me:
-                    facts.append({"week": 13, "home": k[1], "away": k[2], "winner": k[1] if w13[(k[1], k[2])]["status"] == "win_home" else k[2]})
+                if k[0] == "w%d" % W and (k[1], k[2]) in w13 and w13[(k[1], k[2])]["status"] != "open" and involves_me:
+                    facts.append({"week": W, "home": k[1], "away": k[2], "winner": k[1] if w13[(k[1], k[2])]["status"] == "win_home" else k[2]})
                     continue
                 if max(f, 1 - f) >= 0.8 and abs(f - b) >= 0.1:
                     winner = k[1] if f >= 0.5 else k[2]
                     steps.append({"week": int(k[0][1:]), "home": k[1], "away": k[2], "winner": winner, "p_given": round(max(f, 1 - f), 3),
                                   "mine": involves_me, "i_win": winner == me})
             steps.sort(key=lambda x: (x["week"], not x["mine"], -x["p_given"]))
-            sc = sorted(s_[4][me] for s_ in S if s_[3][("w14",) + key14] == (key14[0] == me)) if key14 else []
+            sc = sorted(s_[4][me] for s_ in S if w14me(s_))
             score = round(sc[len(sc) // 4], 0) if sc else None
             # chance that the whole listed sequence happens, and my odds if it does
             def ok(s_):
