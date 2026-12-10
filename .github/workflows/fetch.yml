@@ -12,6 +12,7 @@ on:
     - cron: "30 0 * * 0"
     - cron: "0 16 * * 0"
     - cron: "30 21 * * 1"
+    - cron: "15 */3 * * *"   # keep the site fresh without the button: every 3 hours (gentle on ESPN)
 permissions:
   contents: write
 concurrency: espn-data
