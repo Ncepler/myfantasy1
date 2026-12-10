@@ -1,5 +1,7 @@
 # Fantasy Dashboard
 
+> **ALERT (Thu Dec 10, 3:01 PM ET): ESPN data is stale.** Last fetch: Tue Dec 8, 5:18 PM ET (about 46 hours old). GitHub's scheduled fetches aren't running (no scheduled run in the Actions history), so there is **no Thursday analysis yet**. Not a cookie error: the last fetch succeeded. Fix: run the `fetch` workflow by hand (Actions tab, or the site's refresh button), then ask me to redo the Thursday run.
+
 **[League 1: Noah Cepler](dashboards/league-1.md) · [League 2: Fresca](dashboards/league-2.md)**
 
 _Monday recap, rechecked 5:06 PM ET. Data: ESPN snapshot 2026-12-07 19:03 UTC (2:03 PM ET); the 4:30 PM fetch had not run yet. No games since then, so nothing changed. No alerts._
