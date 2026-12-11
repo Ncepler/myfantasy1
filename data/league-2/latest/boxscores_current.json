@@ -4,7 +4,7 @@
   "home": {
    "teamId": 10,
    "totalPoints": 0.0,
-   "liveTotal": 0,
+   "liveTotal": 25.1,
    "lineup": [
     {
      "name": "Christian McCaffrey",
@@ -18,13 +18,13 @@
      "playerId": 4262921,
      "proTeamId": 16,
      "slot": "WR",
-     "points": 0.0
+     "points": 15.3
     },
     {
      "name": "Javonte Williams",
      "playerId": 4361579,
      "proTeamId": 6,
-     "slot": "RB",
+     "slot": "BE",
      "points": 0.0
     },
     {
@@ -38,7 +38,7 @@
      "name": "Drake Maye",
      "playerId": 4431452,
      "proTeamId": 17,
-     "slot": "BE",
+     "slot": "IR",
      "points": 0.0
     },
     {
@@ -59,7 +59,7 @@
      "name": "RJ Harvey",
      "playerId": 4568490,
      "proTeamId": 7,
-     "slot": "IR",
+     "slot": "RB",
      "points": 0.0
     },
     {
@@ -95,14 +95,14 @@
      "playerId": 4361432,
      "proTeamId": 17,
      "slot": "BE",
-     "points": 0.0
+     "points": 9.4
     },
     {
      "name": "DeMario Douglas",
      "playerId": 4427095,
      "proTeamId": 17,
      "slot": "BE",
-     "points": 0.0
+     "points": 8.100000000000001
     },
     {
      "name": "Tyler Bass",
@@ -116,12 +116,12 @@
      "playerId": 4036133,
      "proTeamId": 16,
      "slot": "TE",
-     "points": 0.0
+     "points": 9.8
     },
     {
-     "name": "Packers D/ST",
-     "playerId": -16009,
-     "proTeamId": 9,
+     "name": "Browns D/ST",
+     "playerId": -16005,
+     "proTeamId": 5,
      "slot": "D/ST",
      "points": 0.0
     }
@@ -130,7 +130,7 @@
   "away": {
    "teamId": 6,
    "totalPoints": 0.0,
-   "liveTotal": 0,
+   "liveTotal": 13.0,
    "lineup": [
     {
      "name": "Jaxon Smith-Njigba",
@@ -171,14 +171,14 @@
      "name": "Jameson Williams",
      "playerId": 4426388,
      "proTeamId": 8,
-     "slot": "BE",
+     "slot": "WR",
      "points": 0.0
     },
     {
      "name": "Parker Washington",
      "playerId": 4432620,
      "proTeamId": 30,
-     "slot": "WR",
+     "slot": "BE",
      "points": 0.0
     },
     {
@@ -228,14 +228,7 @@
      "playerId": -16016,
      "proTeamId": 16,
      "slot": "D/ST",
-     "points": 0.0
-    },
-    {
-     "name": "Chig Okonkwo",
-     "playerId": 4360635,
-     "proTeamId": 28,
-     "slot": "TE",
-     "points": 0.0
+     "points": 13.0
     },
     {
      "name": "Jacory Croskey-Merritt",
@@ -245,10 +238,17 @@
      "points": 0.0
     },
     {
-     "name": "Chris Rodriguez Jr.",
-     "playerId": 4362619,
-     "proTeamId": 30,
+     "name": "Cam Ward",
+     "playerId": 4688380,
+     "proTeamId": 10,
      "slot": "BE",
+     "points": 0.0
+    },
+    {
+     "name": "Cade Otton",
+     "playerId": 4243331,
+     "proTeamId": 27,
+     "slot": "TE",
      "points": 0.0
     }
    ]
@@ -272,14 +272,14 @@
      "name": "Brock Bowers",
      "playerId": 4432665,
      "proTeamId": 13,
-     "slot": "BE",
+     "slot": "TE",
      "points": 0.0
     },
     {
      "name": "Trey McBride",
      "playerId": 4361307,
      "proTeamId": 22,
-     "slot": "TE",
+     "slot": "BE",
      "points": 0.0
     },
     {
@@ -321,14 +321,14 @@
      "name": "Stefon Diggs",
      "playerId": 2976212,
      "proTeamId": 28,
-     "slot": "FLEX",
+     "slot": "WR",
      "points": 0.0
     },
     {
      "name": "Matthew Golden",
      "playerId": 4701936,
      "proTeamId": 9,
-     "slot": "WR",
+     "slot": "FLEX",
      "points": 0.0
     },
     {
@@ -633,7 +633,7 @@
   "away": {
    "teamId": 4,
    "totalPoints": 0.0,
-   "liveTotal": 0,
+   "liveTotal": 20.7,
    "lineup": [
     {
      "name": "Jonathan Taylor",
@@ -703,7 +703,7 @@
      "playerId": 3042519,
      "proTeamId": 16,
      "slot": "RB",
-     "points": 0.0
+     "points": 9.700000000000001
     },
     {
      "name": "Chris Godwin Jr.",
@@ -745,7 +745,7 @@
      "playerId": -16017,
      "proTeamId": 17,
      "slot": "D/ST",
-     "points": 0.0
+     "points": 11.0
     }
    ]
   }
@@ -755,7 +755,7 @@
   "home": {
    "teamId": 5,
    "totalPoints": 0.0,
-   "liveTotal": 0,
+   "liveTotal": 11.0,
    "lineup": [
     {
      "name": "Puka Nacua",
@@ -768,14 +768,14 @@
      "name": "Derrick Henry",
      "playerId": 3043078,
      "proTeamId": 33,
-     "slot": "BE",
+     "slot": "FLEX",
      "points": 0.0
     },
     {
      "name": "George Pickens",
      "playerId": 4426354,
      "proTeamId": 6,
-     "slot": "WR",
+     "slot": "BE",
      "points": 0.0
     },
     {
@@ -832,7 +832,7 @@
      "playerId": 4360569,
      "proTeamId": 16,
      "slot": "RB",
-     "points": 0.0
+     "points": 11.0
     },
     {
      "name": "Commanders D/ST",
@@ -873,7 +873,7 @@
      "name": "Malachi Fields",
      "playerId": 4682648,
      "proTeamId": 19,
-     "slot": "FLEX",
+     "slot": "WR",
      "points": 0.0
     }
    ]
@@ -937,7 +937,7 @@
      "playerId": 4569173,
      "proTeamId": 17,
      "slot": "BE",
-     "points": 0.0
+     "points": 7.5
     },
     {
      "name": "Kenny Gainwell",
@@ -958,7 +958,7 @@
      "playerId": 4429205,
      "proTeamId": 16,
      "slot": "BE",
-     "points": 0.0
+     "points": 10.0
     },
     {
      "name": "Isaiah Likely",
@@ -1072,7 +1072,7 @@
      "name": "Brandon Aubrey",
      "playerId": 3953687,
      "proTeamId": 6,
-     "slot": "K",
+     "slot": "BE",
      "points": 0.0
     },
     {
@@ -1104,13 +1104,6 @@
      "points": 0.0
     },
     {
-     "name": "Kirk Cousins",
-     "playerId": 14880,
-     "proTeamId": 16,
-     "slot": "QB",
-     "points": 0.0
-    },
-    {
      "name": "Broncos D/ST",
      "playerId": -16007,
      "proTeamId": 7,
@@ -1118,10 +1111,17 @@
      "points": 0.0
     },
     {
-     "name": "Kyle Monangai",
-     "playerId": 4608686,
-     "proTeamId": 3,
-     "slot": "BE",
+     "name": "Joe Milton III",
+     "playerId": 4360698,
+     "proTeamId": 21,
+     "slot": "QB",
+     "points": 0.0
+    },
+    {
+     "name": "Spencer Shrader",
+     "playerId": 4571557,
+     "proTeamId": 11,
+     "slot": "K",
      "points": 0.0
     }
    ]
@@ -1129,7 +1129,7 @@
   "away": {
    "teamId": 2,
    "totalPoints": 0.0,
-   "liveTotal": 0,
+   "liveTotal": 6.0,
    "lineup": [
     {
      "name": "Ashton Jeanty",
@@ -1185,7 +1185,7 @@
      "playerId": 4567104,
      "proTeamId": 16,
      "slot": "K",
-     "points": 0.0
+     "points": 6.0
     },
     {
      "name": "Aaron Rodgers",

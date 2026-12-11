@@ -525,11 +525,11 @@
   "playoffSeedingRule": "TOTAL_POINTS_SCORED"
  },
  "trade": {
-  "deadlineDate": 1796835600000,
+  "deadlineDate": 1797440400000,
   "raw": {
    "allowOutOfUniverse": false,
-   "deadlineDate": 1796835600000,
-   "max": -1,
+   "deadlineDate": 1797440400000,
+   "max": 0,
    "revisionHours": 24,
    "vetoVotesRequired": 5
   }

@@ -1,5 +1,5 @@
 {
- "fetched_at_utc": "2026-12-08T22:18:53.922177Z",
+ "fetched_at_utc": "2026-12-11T09:14:48.636779Z",
  "year": 2026,
  "league_id": "2147417687",
  "scoring_period": 14,
@@ -19,8 +19,10 @@
   "player_history": "ok",
   "transactions": "ok",
   "draft": "ok",
-  "pending_trades": "ok",
+  "pending_trades": "empty",
   "messages": "ok"
  },
- "problems": []
+ "problems": [
+  "pending_trades: empty"
+ ]
 }
