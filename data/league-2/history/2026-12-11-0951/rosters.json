@@ -1,0 +1,3308 @@
+{
+ "1": [
+  {
+   "playerId": 4362628,
+   "name": "Ja'Marr Chase",
+   "pos": "WR",
+   "proTeamId": 4,
+   "lineupSlot": "WR",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4047646,
+   "name": "A.J. Brown",
+   "pos": "WR",
+   "proTeamId": 17,
+   "lineupSlot": "IR",
+   "injuryStatus": "INJURY_RESERVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4426502,
+   "name": "Drake London",
+   "pos": "WR",
+   "proTeamId": 1,
+   "lineupSlot": "WR",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4685702,
+   "name": "Quinshon Judkins",
+   "pos": "RB",
+   "proTeamId": 5,
+   "lineupSlot": "FLEX",
+   "injuryStatus": "QUESTIONABLE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4259545,
+   "name": "D'Andre Swift",
+   "pos": "RB",
+   "proTeamId": 3,
+   "lineupSlot": "RB",
+   "injuryStatus": "QUESTIONABLE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4035538,
+   "name": "David Montgomery",
+   "pos": "RB",
+   "proTeamId": 34,
+   "lineupSlot": "BE",
+   "injuryStatus": "INJURY_RESERVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4432710,
+   "name": "TreVeyon Henderson",
+   "pos": "RB",
+   "proTeamId": 17,
+   "lineupSlot": "BE",
+   "injuryStatus": "INJURY_RESERVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4038941,
+   "name": "Justin Herbert",
+   "pos": "QB",
+   "proTeamId": 24,
+   "lineupSlot": "QB",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "QB",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4569987,
+   "name": "Jaylen Warren",
+   "pos": "RB",
+   "proTeamId": 23,
+   "lineupSlot": "RB",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4360078,
+   "name": "Alec Pierce",
+   "pos": "WR",
+   "proTeamId": 11,
+   "lineupSlot": "BE",
+   "injuryStatus": "INJURY_RESERVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4683062,
+   "name": "Xavier Worthy",
+   "pos": "WR",
+   "proTeamId": 12,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 3116365,
+   "name": "Mark Andrews",
+   "pos": "TE",
+   "proTeamId": 33,
+   "lineupSlot": "TE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "WR/TE",
+    "TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4036378,
+   "name": "Jordan Love",
+   "pos": "QB",
+   "proTeamId": 9,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "QB",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": -16026,
+   "name": "Seahawks D/ST",
+   "pos": "D/ST",
+   "proTeamId": 26,
+   "lineupSlot": "D/ST",
+   "injuryStatus": null,
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "D/ST",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 3128429,
+   "name": "Courtland Sutton",
+   "pos": "WR",
+   "proTeamId": 7,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1789717051087,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4695883,
+   "name": "Jalen Coker",
+   "pos": "WR",
+   "proTeamId": 29,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1791961592264,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 3055899,
+   "name": "Harrison Butker",
+   "pos": "K",
+   "proTeamId": 12,
+   "lineupSlot": "K",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1792085233047,
+   "eligibleSlots": [
+    "K",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  }
+ ],
+ "2": [
+  {
+   "playerId": 4890973,
+   "name": "Ashton Jeanty",
+   "pos": "RB",
+   "proTeamId": 13,
+   "lineupSlot": "FLEX",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4595348,
+   "name": "Malik Nabers",
+   "pos": "WR",
+   "proTeamId": 19,
+   "lineupSlot": "WR",
+   "injuryStatus": "QUESTIONABLE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4612826,
+   "name": "Ladd McConkey",
+   "pos": "WR",
+   "proTeamId": 24,
+   "lineupSlot": "WR",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4596448,
+   "name": "Bucky Irving",
+   "pos": "RB",
+   "proTeamId": 27,
+   "lineupSlot": "RB",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4038815,
+   "name": "Rico Dowdle",
+   "pos": "RB",
+   "proTeamId": 23,
+   "lineupSlot": "BE",
+   "injuryStatus": "QUESTIONABLE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4685247,
+   "name": "Braelon Allen",
+   "pos": "RB",
+   "proTeamId": 20,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1790753232471,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4711533,
+   "name": "Ollie Gordon II",
+   "pos": "RB",
+   "proTeamId": 15,
+   "lineupSlot": "RB",
+   "injuryStatus": "QUESTIONABLE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1790767525735,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4567104,
+   "name": "Will Reichard",
+   "pos": "K",
+   "proTeamId": 16,
+   "lineupSlot": "K",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1792580849963,
+   "eligibleSlots": [
+    "K",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 8439,
+   "name": "Aaron Rodgers",
+   "pos": "QB",
+   "proTeamId": 0,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1792580856753,
+   "eligibleSlots": [
+    "QB",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4428718,
+   "name": "Tre Tucker",
+   "pos": "WR",
+   "proTeamId": 13,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1793185124324,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4433970,
+   "name": "J.J. McCarthy",
+   "pos": "QB",
+   "proTeamId": 19,
+   "lineupSlot": "QB",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1793802516848,
+   "eligibleSlots": [
+    "QB",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": -16034,
+   "name": "Texans D/ST",
+   "pos": "D/ST",
+   "proTeamId": 34,
+   "lineupSlot": "D/ST",
+   "injuryStatus": null,
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1793802581614,
+   "eligibleSlots": [
+    "D/ST",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 3916433,
+   "name": "Jakobi Meyers",
+   "pos": "WR",
+   "proTeamId": 30,
+   "lineupSlot": "BE",
+   "injuryStatus": "QUESTIONABLE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1794418979986,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4373626,
+   "name": "Tyler Allgeier",
+   "pos": "RB",
+   "proTeamId": 22,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1794419002026,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4429086,
+   "name": "Michael Mayer",
+   "pos": "TE",
+   "proTeamId": 13,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1795374708112,
+   "eligibleSlots": [
+    "WR/TE",
+    "TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4576297,
+   "name": "AJ Barner",
+   "pos": "TE",
+   "proTeamId": 26,
+   "lineupSlot": "TE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1796303079592,
+   "eligibleSlots": [
+    "WR/TE",
+    "TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  }
+ ],
+ "3": [
+  {
+   "playerId": 4374302,
+   "name": "Amon-Ra St. Brown",
+   "pos": "WR",
+   "proTeamId": 8,
+   "lineupSlot": "WR",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4362238,
+   "name": "Chase Brown",
+   "pos": "RB",
+   "proTeamId": 4,
+   "lineupSlot": "RB",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4361370,
+   "name": "Chris Olave",
+   "pos": "WR",
+   "proTeamId": 18,
+   "lineupSlot": "WR",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4430737,
+   "name": "Kyren Williams",
+   "pos": "RB",
+   "proTeamId": 14,
+   "lineupSlot": "BE",
+   "injuryStatus": "QUESTIONABLE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 3916387,
+   "name": "Lamar Jackson",
+   "pos": "QB",
+   "proTeamId": 33,
+   "lineupSlot": "IR",
+   "injuryStatus": "INJURY_RESERVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "QB",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 3915416,
+   "name": "DJ Moore",
+   "pos": "WR",
+   "proTeamId": 2,
+   "lineupSlot": "FLEX",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4431299,
+   "name": "Rome Odunze",
+   "pos": "WR",
+   "proTeamId": 3,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 3040151,
+   "name": "George Kittle",
+   "pos": "TE",
+   "proTeamId": 25,
+   "lineupSlot": "TE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "WR/TE",
+    "TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 15847,
+   "name": "Travis Kelce",
+   "pos": "TE",
+   "proTeamId": 12,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "WR/TE",
+    "TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 3953687,
+   "name": "Brandon Aubrey",
+   "pos": "K",
+   "proTeamId": 6,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "K",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4426385,
+   "name": "Zach Charbonnet",
+   "pos": "RB",
+   "proTeamId": 26,
+   "lineupSlot": "RB",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1788258855019,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 3126486,
+   "name": "Deebo Samuel Sr.",
+   "pos": "WR",
+   "proTeamId": 25,
+   "lineupSlot": "BE",
+   "injuryStatus": "QUESTIONABLE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1789543131318,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4832800,
+   "name": "Denzel Boston",
+   "pos": "WR",
+   "proTeamId": 5,
+   "lineupSlot": "BE",
+   "injuryStatus": "QUESTIONABLE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1790163547465,
+   "eligibleSlots": [
+    25,
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4832955,
+   "name": "Emmett Johnson",
+   "pos": "RB",
+   "proTeamId": 12,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1794676897822,
+   "eligibleSlots": [
+    25,
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": -16007,
+   "name": "Broncos D/ST",
+   "pos": "D/ST",
+   "proTeamId": 7,
+   "lineupSlot": "D/ST",
+   "injuryStatus": null,
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1796198618200,
+   "eligibleSlots": [
+    "D/ST",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4360698,
+   "name": "Joe Milton III",
+   "pos": "QB",
+   "proTeamId": 21,
+   "lineupSlot": "QB",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1796803516310,
+   "eligibleSlots": [
+    "QB",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4571557,
+   "name": "Spencer Shrader",
+   "pos": "K",
+   "proTeamId": 11,
+   "lineupSlot": "K",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1796803516310,
+   "eligibleSlots": [
+    "K",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  }
+ ],
+ "4": [
+  {
+   "playerId": 4242335,
+   "name": "Jonathan Taylor",
+   "pos": "RB",
+   "proTeamId": 11,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4685382,
+   "name": "Omarion Hampton",
+   "pos": "RB",
+   "proTeamId": 24,
+   "lineupSlot": "RB",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4428331,
+   "name": "Rashee Rice",
+   "pos": "WR",
+   "proTeamId": 12,
+   "lineupSlot": "WR",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4429615,
+   "name": "Zay Flowers",
+   "pos": "WR",
+   "proTeamId": 33,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 16800,
+   "name": "Davante Adams",
+   "pos": "WR",
+   "proTeamId": 14,
+   "lineupSlot": "BE",
+   "injuryStatus": "INJURY_RESERVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4426348,
+   "name": "Jayden Daniels",
+   "pos": "QB",
+   "proTeamId": 28,
+   "lineupSlot": "QB",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "QB",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4685278,
+   "name": "Luther Burden III",
+   "pos": "WR",
+   "proTeamId": 3,
+   "lineupSlot": "WR",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4430027,
+   "name": "Sam LaPorta",
+   "pos": "TE",
+   "proTeamId": 8,
+   "lineupSlot": "TE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "WR/TE",
+    "TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4241416,
+   "name": "Chuba Hubbard",
+   "pos": "RB",
+   "proTeamId": 29,
+   "lineupSlot": "FLEX",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 3042519,
+   "name": "Aaron Jones Sr.",
+   "pos": "RB",
+   "proTeamId": 16,
+   "lineupSlot": "RB",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 3116165,
+   "name": "Chris Godwin Jr.",
+   "pos": "WR",
+   "proTeamId": 27,
+   "lineupSlot": "BE",
+   "injuryStatus": "QUESTIONABLE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4385690,
+   "name": "Dalton Kincaid",
+   "pos": "TE",
+   "proTeamId": 2,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "WR/TE",
+    "TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4361741,
+   "name": "Brock Purdy",
+   "pos": "QB",
+   "proTeamId": 25,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "QB",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 2971573,
+   "name": "Ka'imi Fairbairn",
+   "pos": "K",
+   "proTeamId": 34,
+   "lineupSlot": "K",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "K",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4360689,
+   "name": "Tyler Shough",
+   "pos": "QB",
+   "proTeamId": 18,
+   "lineupSlot": "BE",
+   "injuryStatus": "OUT",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "QB",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": -16017,
+   "name": "Patriots D/ST",
+   "pos": "D/ST",
+   "proTeamId": 17,
+   "lineupSlot": "D/ST",
+   "injuryStatus": null,
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "D/ST",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  }
+ ],
+ "5": [
+  {
+   "playerId": 4426515,
+   "name": "Puka Nacua",
+   "pos": "WR",
+   "proTeamId": 14,
+   "lineupSlot": "IR",
+   "injuryStatus": "INJURY_RESERVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 3043078,
+   "name": "Derrick Henry",
+   "pos": "RB",
+   "proTeamId": 33,
+   "lineupSlot": "FLEX",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4426354,
+   "name": "George Pickens",
+   "pos": "WR",
+   "proTeamId": 6,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4239996,
+   "name": "Travis Etienne Jr.",
+   "pos": "RB",
+   "proTeamId": 18,
+   "lineupSlot": "RB",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4723086,
+   "name": "Colston Loveland",
+   "pos": "TE",
+   "proTeamId": 3,
+   "lineupSlot": "BE",
+   "injuryStatus": "OUT",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "WR/TE",
+    "TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 3915511,
+   "name": "Joe Burrow",
+   "pos": "QB",
+   "proTeamId": 4,
+   "lineupSlot": "QB",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "QB",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4569559,
+   "name": "Devaughn Vele",
+   "pos": "WR",
+   "proTeamId": 18,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1789562447801,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4685720,
+   "name": "Bryce Young",
+   "pos": "QB",
+   "proTeamId": 29,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1790295758649,
+   "eligibleSlots": [
+    "QB",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4688813,
+   "name": "Josh Downs",
+   "pos": "WR",
+   "proTeamId": 12,
+   "lineupSlot": "WR",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1790320158308,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4685261,
+   "name": "Germie Bernard",
+   "pos": "WR",
+   "proTeamId": 23,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1792568145099,
+   "eligibleSlots": [
+    25,
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4360569,
+   "name": "Jordan Mason",
+   "pos": "RB",
+   "proTeamId": 16,
+   "lineupSlot": "RB",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1793329140985,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": -16028,
+   "name": "Commanders D/ST",
+   "pos": "D/ST",
+   "proTeamId": 28,
+   "lineupSlot": "D/ST",
+   "injuryStatus": null,
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1793329215714,
+   "eligibleSlots": [
+    "D/ST",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 5083076,
+   "name": "Harold Fannin Jr.",
+   "pos": "TE",
+   "proTeamId": 5,
+   "lineupSlot": "TE",
+   "injuryStatus": "QUESTIONABLE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1793780527471,
+   "eligibleSlots": [
+    "WR/TE",
+    "TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4429059,
+   "name": "Woody Marks",
+   "pos": "RB",
+   "proTeamId": 34,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1793930243557,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4686422,
+   "name": "Xavier Hutchinson",
+   "pos": "WR",
+   "proTeamId": 34,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1795135968033,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 5081335,
+   "name": "Drew Stevens",
+   "pos": "K",
+   "proTeamId": 28,
+   "lineupSlot": "K",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1796345982636,
+   "eligibleSlots": [
+    25,
+    "K",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4682648,
+   "name": "Malachi Fields",
+   "pos": "WR",
+   "proTeamId": 19,
+   "lineupSlot": "WR",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1796579647879,
+   "eligibleSlots": [
+    25,
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  }
+ ],
+ "6": [
+  {
+   "playerId": 4430878,
+   "name": "Jaxon Smith-Njigba",
+   "pos": "WR",
+   "proTeamId": 26,
+   "lineupSlot": "WR",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 3929630,
+   "name": "Saquon Barkley",
+   "pos": "RB",
+   "proTeamId": 21,
+   "lineupSlot": "RB",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4870808,
+   "name": "Jeremiyah Love",
+   "pos": "RB",
+   "proTeamId": 22,
+   "lineupSlot": "IR",
+   "injuryStatus": "INJURY_RESERVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    25,
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4567750,
+   "name": "Emeka Egbuka",
+   "pos": "WR",
+   "proTeamId": 27,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4685472,
+   "name": "Tetairoa McMillan",
+   "pos": "WR",
+   "proTeamId": 29,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4426388,
+   "name": "Jameson Williams",
+   "pos": "WR",
+   "proTeamId": 8,
+   "lineupSlot": "WR",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4432620,
+   "name": "Parker Washington",
+   "pos": "WR",
+   "proTeamId": 30,
+   "lineupSlot": "BE",
+   "injuryStatus": "QUESTIONABLE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 2577417,
+   "name": "Dak Prescott",
+   "pos": "QB",
+   "proTeamId": 6,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "QB",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4047365,
+   "name": "Josh Jacobs",
+   "pos": "RB",
+   "proTeamId": 9,
+   "lineupSlot": "FLEX",
+   "injuryStatus": "QUESTIONABLE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1792568145100,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4702555,
+   "name": "Jonah Coleman",
+   "pos": "RB",
+   "proTeamId": 7,
+   "lineupSlot": "RB",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1793210801021,
+   "eligibleSlots": [
+    25,
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4432577,
+   "name": "C.J. Stroud",
+   "pos": "QB",
+   "proTeamId": 34,
+   "lineupSlot": "QB",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1794418949792,
+   "eligibleSlots": [
+    "QB",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4880281,
+   "name": "Jordyn Tyson",
+   "pos": "WR",
+   "proTeamId": 18,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1794989587088,
+   "eligibleSlots": [
+    25,
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4686361,
+   "name": "Cam Little",
+   "pos": "K",
+   "proTeamId": 30,
+   "lineupSlot": "K",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1795096203131,
+   "eligibleSlots": [
+    "K",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": -16016,
+   "name": "Vikings D/ST",
+   "pos": "D/ST",
+   "proTeamId": 16,
+   "lineupSlot": "D/ST",
+   "injuryStatus": null,
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1795162274444,
+   "eligibleSlots": [
+    "D/ST",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4575131,
+   "name": "Jacory Croskey-Merritt",
+   "pos": "RB",
+   "proTeamId": 28,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1795597613583,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4688380,
+   "name": "Cam Ward",
+   "pos": "QB",
+   "proTeamId": 10,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1796870124386,
+   "eligibleSlots": [
+    "QB",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4243331,
+   "name": "Cade Otton",
+   "pos": "TE",
+   "proTeamId": 27,
+   "lineupSlot": "TE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1796870217697,
+   "eligibleSlots": [
+    "WR/TE",
+    "TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  }
+ ],
+ "7": [
+  {
+   "playerId": 4430807,
+   "name": "Bijan Robinson",
+   "pos": "RB",
+   "proTeamId": 1,
+   "lineupSlot": "RB",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4432665,
+   "name": "Brock Bowers",
+   "pos": "TE",
+   "proTeamId": 13,
+   "lineupSlot": "TE",
+   "injuryStatus": "QUESTIONABLE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "WR/TE",
+    "TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4361307,
+   "name": "Trey McBride",
+   "pos": "TE",
+   "proTeamId": 22,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "WR/TE",
+    "TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4239993,
+   "name": "Tee Higgins",
+   "pos": "WR",
+   "proTeamId": 4,
+   "lineupSlot": "WR",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4696981,
+   "name": "Cam Skattebo",
+   "pos": "RB",
+   "proTeamId": 19,
+   "lineupSlot": "BE",
+   "injuryStatus": "QUESTIONABLE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4360310,
+   "name": "Trevor Lawrence",
+   "pos": "QB",
+   "proTeamId": 30,
+   "lineupSlot": "QB",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "QB",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4047650,
+   "name": "DK Metcalf",
+   "pos": "WR",
+   "proTeamId": 23,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 3916148,
+   "name": "Tony Pollard",
+   "pos": "RB",
+   "proTeamId": 10,
+   "lineupSlot": "RB",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 2976212,
+   "name": "Stefon Diggs",
+   "pos": "WR",
+   "proTeamId": 28,
+   "lineupSlot": "WR",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4701936,
+   "name": "Matthew Golden",
+   "pos": "WR",
+   "proTeamId": 9,
+   "lineupSlot": "FLEX",
+   "injuryStatus": "QUESTIONABLE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4697815,
+   "name": "Rachaad White",
+   "pos": "RB",
+   "proTeamId": 28,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 12483,
+   "name": "Matthew Stafford",
+   "pos": "QB",
+   "proTeamId": 14,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "QB",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4428557,
+   "name": "Tyjae Spears",
+   "pos": "RB",
+   "proTeamId": 10,
+   "lineupSlot": "BE",
+   "injuryStatus": "INJURY_RESERVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 3925357,
+   "name": "Calvin Ridley",
+   "pos": "WR",
+   "proTeamId": 10,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4689936,
+   "name": "Jake Bates",
+   "pos": "K",
+   "proTeamId": 8,
+   "lineupSlot": "K",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "K",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": -16002,
+   "name": "Bills D/ST",
+   "pos": "D/ST",
+   "proTeamId": 2,
+   "lineupSlot": "D/ST",
+   "injuryStatus": null,
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1794519996806,
+   "eligibleSlots": [
+    "D/ST",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  }
+ ],
+ "8": [
+  {
+   "playerId": 4429795,
+   "name": "Jahmyr Gibbs",
+   "pos": "RB",
+   "proTeamId": 8,
+   "lineupSlot": "RB",
+   "injuryStatus": "QUESTIONABLE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4567048,
+   "name": "Kenneth Walker III",
+   "pos": "RB",
+   "proTeamId": 12,
+   "lineupSlot": "RB",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4258173,
+   "name": "Nico Collins",
+   "pos": "WR",
+   "proTeamId": 34,
+   "lineupSlot": "WR",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4427366,
+   "name": "Breece Hall",
+   "pos": "RB",
+   "proTeamId": 20,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4248528,
+   "name": "Christian Watson",
+   "pos": "WR",
+   "proTeamId": 9,
+   "lineupSlot": "WR",
+   "injuryStatus": "QUESTIONABLE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4431611,
+   "name": "Caleb Williams",
+   "pos": "QB",
+   "proTeamId": 3,
+   "lineupSlot": "QB",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "QB",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 3121023,
+   "name": "Dallas Goedert",
+   "pos": "TE",
+   "proTeamId": 21,
+   "lineupSlot": "BE",
+   "injuryStatus": "QUESTIONABLE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "WR/TE",
+    "TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 3139477,
+   "name": "Patrick Mahomes",
+   "pos": "QB",
+   "proTeamId": 12,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "QB",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4710714,
+   "name": "De'Zhaun Stribling",
+   "pos": "WR",
+   "proTeamId": 25,
+   "lineupSlot": "IR",
+   "injuryStatus": "INJURY_RESERVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    25,
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 17427,
+   "name": "Cairo Santos",
+   "pos": "K",
+   "proTeamId": 3,
+   "lineupSlot": "K",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "K",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 2578570,
+   "name": "Jacoby Brissett",
+   "pos": "QB",
+   "proTeamId": 33,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1791726562194,
+   "eligibleSlots": [
+    "QB",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 3054850,
+   "name": "Alvin Kamara",
+   "pos": "RB",
+   "proTeamId": 18,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1792289224482,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4723820,
+   "name": "Omar Cooper Jr.",
+   "pos": "WR",
+   "proTeamId": 20,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1792586092004,
+   "eligibleSlots": [
+    25,
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": -16004,
+   "name": "Bengals D/ST",
+   "pos": "D/ST",
+   "proTeamId": 4,
+   "lineupSlot": "D/ST",
+   "injuryStatus": null,
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1793211580947,
+   "eligibleSlots": [
+    "D/ST",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4597500,
+   "name": "Adonai Mitchell",
+   "pos": "WR",
+   "proTeamId": 20,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1795180459196,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4372016,
+   "name": "Jaylen Waddle",
+   "pos": "WR",
+   "proTeamId": 7,
+   "lineupSlot": "FLEX",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1795335356564,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4360248,
+   "name": "Kyle Pitts Sr.",
+   "pos": "TE",
+   "proTeamId": 1,
+   "lineupSlot": "TE",
+   "injuryStatus": "QUESTIONABLE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1796275623511,
+   "eligibleSlots": [
+    "WR/TE",
+    "TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  }
+ ],
+ "9": [
+  {
+   "playerId": 4379399,
+   "name": "James Cook III",
+   "pos": "RB",
+   "proTeamId": 2,
+   "lineupSlot": "RB",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4241389,
+   "name": "CeeDee Lamb",
+   "pos": "WR",
+   "proTeamId": 6,
+   "lineupSlot": "WR",
+   "injuryStatus": "QUESTIONABLE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4569618,
+   "name": "Garrett Wilson",
+   "pos": "WR",
+   "proTeamId": 20,
+   "lineupSlot": "WR",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 3918298,
+   "name": "Josh Allen",
+   "pos": "QB",
+   "proTeamId": 2,
+   "lineupSlot": "QB",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "QB",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4882093,
+   "name": "Bhayshul Tuten",
+   "pos": "RB",
+   "proTeamId": 30,
+   "lineupSlot": "RB",
+   "injuryStatus": "QUESTIONABLE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4431459,
+   "name": "Tyler Warren",
+   "pos": "TE",
+   "proTeamId": 11,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "WR/TE",
+    "TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 16737,
+   "name": "Mike Evans",
+   "pos": "WR",
+   "proTeamId": 25,
+   "lineupSlot": "FLEX",
+   "injuryStatus": "QUESTIONABLE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4569173,
+   "name": "Rhamondre Stevenson",
+   "pos": "RB",
+   "proTeamId": 17,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4371733,
+   "name": "Kenny Gainwell",
+   "pos": "RB",
+   "proTeamId": 27,
+   "lineupSlot": "BE",
+   "injuryStatus": "INJURY_RESERVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4685415,
+   "name": "Travis Hunter",
+   "pos": "WR",
+   "proTeamId": 30,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR",
+    12,
+    14,
+    15
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4429205,
+   "name": "Jordan Addison",
+   "pos": "WR",
+   "proTeamId": 16,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4361050,
+   "name": "Isaiah Likely",
+   "pos": "TE",
+   "proTeamId": 19,
+   "lineupSlot": "TE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "WR/TE",
+    "TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4362249,
+   "name": "Jayden Reed",
+   "pos": "WR",
+   "proTeamId": 9,
+   "lineupSlot": "BE",
+   "injuryStatus": "INJURY_RESERVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4429096,
+   "name": "Blake Corum",
+   "pos": "RB",
+   "proTeamId": 14,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": -16023,
+   "name": "Steelers D/ST",
+   "pos": "D/ST",
+   "proTeamId": 23,
+   "lineupSlot": "D/ST",
+   "injuryStatus": null,
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "D/ST",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4574716,
+   "name": "Harrison Mevis",
+   "pos": "K",
+   "proTeamId": 0,
+   "lineupSlot": "K",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "K",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  }
+ ],
+ "10": [
+  {
+   "playerId": 3117251,
+   "name": "Christian McCaffrey",
+   "pos": "RB",
+   "proTeamId": 25,
+   "lineupSlot": "RB",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4262921,
+   "name": "Justin Jefferson",
+   "pos": "WR",
+   "proTeamId": 16,
+   "lineupSlot": "WR",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4361579,
+   "name": "Javonte Williams",
+   "pos": "RB",
+   "proTeamId": 6,
+   "lineupSlot": "BE",
+   "injuryStatus": "QUESTIONABLE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4241478,
+   "name": "DeVonta Smith",
+   "pos": "WR",
+   "proTeamId": 21,
+   "lineupSlot": "FLEX",
+   "injuryStatus": "QUESTIONABLE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4431452,
+   "name": "Drake Maye",
+   "pos": "QB",
+   "proTeamId": 17,
+   "lineupSlot": "IR",
+   "injuryStatus": "OUT",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "QB",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4871023,
+   "name": "Carnell Tate",
+   "pos": "WR",
+   "proTeamId": 10,
+   "lineupSlot": "WR",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    25,
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4572680,
+   "name": "Tucker Kraft",
+   "pos": "TE",
+   "proTeamId": 9,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "WR/TE",
+    "TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4568490,
+   "name": "RJ Harvey",
+   "pos": "RB",
+   "proTeamId": 7,
+   "lineupSlot": "RB",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4373678,
+   "name": "Khalil Shakir",
+   "pos": "WR",
+   "proTeamId": 2,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 3046779,
+   "name": "Jared Goff",
+   "pos": "QB",
+   "proTeamId": 8,
+   "lineupSlot": "QB",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "QB",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4430539,
+   "name": "Brenton Strange",
+   "pos": "TE",
+   "proTeamId": 30,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "DRAFT",
+   "acquisitionDate": 1788128466286,
+   "eligibleSlots": [
+    "WR/TE",
+    "TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4635008,
+   "name": "Keon Coleman",
+   "pos": "WR",
+   "proTeamId": 2,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1791502696533,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4361432,
+   "name": "Romeo Doubs",
+   "pos": "WR",
+   "proTeamId": 17,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1791502820711,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4427095,
+   "name": "DeMario Douglas",
+   "pos": "WR",
+   "proTeamId": 17,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1793545252315,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 3917232,
+   "name": "Tyler Bass",
+   "pos": "K",
+   "proTeamId": 2,
+   "lineupSlot": "K",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1793545276043,
+   "eligibleSlots": [
+    "K",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4036133,
+   "name": "T.J. Hockenson",
+   "pos": "TE",
+   "proTeamId": 16,
+   "lineupSlot": "TE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1795354052058,
+   "eligibleSlots": [
+    "WR/TE",
+    "TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": -16005,
+   "name": "Browns D/ST",
+   "pos": "D/ST",
+   "proTeamId": 5,
+   "lineupSlot": "D/ST",
+   "injuryStatus": null,
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1796946292507,
+   "eligibleSlots": [
+    "D/ST",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  }
+ ]
+}
