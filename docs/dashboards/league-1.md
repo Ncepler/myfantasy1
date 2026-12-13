@@ -1,60 +1,53 @@
 **[League 1 (Noah Cepler)](league-1.md) · [League 2 (Fresca)](league-2.md)**
 
-# League 1: Noah Cepler (6-6, seed 7 of 12)
+# League 1: Noah Cepler (6-7, seed 9 of 12)
 
-> **TIME-SENSITIVE: trade deadline is Wed Dec 9, 12:00 PM ET.** Send offers by Tuesday.
+_Saturday lineup. ESPN data from 2026-12-12 18:09 UTC (Sat 1:09 PM ET). Full reasoning: [report](../reports/league-1/2026-12-12-saturday.md)._
 
-_Monday recap, rechecked 5:06 PM ET (no change). ESPN data from 2026-12-07 19:03 UTC (2:03 PM ET). Lamb's status unverified. Full reasoning: [report](../reports/league-1/2026-12-07-monday.md)._
+## Right now (week 14, final regular-season week)
+**Up 11.0 to 0.0 vs Chuck** (Mason is done). **About 64% to win.** Chuck is starting Montgomery, who's on IR, and Gibbs is QUESTIONABLE (ankle).
 
-## Right now (week 13)
-**Lost, about 99%.** 98.1 vs Blake Corum's 99.5. I have nobody left; he has CeeDee Lamb tonight. I'll be 6-7.
+## Playoff odds: about 16% (model)
+Win, ideally 130+, and root for:
+- Blake Corum over Noah's Nifty (biggest)
+- Jamarican over Chin Mole ("5")
+- Garr Bears over Keenan
 
-## Playoff odds: about 11% (model)
-I must **beat Chuck in week 14**, ideally with **130+** (points tiebreak; I'm 17 behind seed 6). I also need help:
-- Tonight: Keenan holds off Noah's Nifty (Javonte Williams under ~13.4)
-- Week 14: Blake Corum beats Noah's Nifty, Garr Bears beat Keenan, Jamarican beats "5"
-
-## Start/Sit, week 14 (vs Chuck; I'm about 45% to win)
+## Start/Sit, week 14
 | Slot | Player | Proj | Conf | Why |
 |---|---|---|---|---|
-| QB | Lawrence | 15.4 | High | Prescott 0.0 (bye?) |
-| RB | Warren | 11.5 | Med | |
-| RB | Mason | 9.3 | Med | Sampson close |
-| WR | St. Brown | 21.0 | High | |
-| WR | **Flowers** | 13.9 | Med | Over Jeudy, +7.7 |
-| TE | Likely | 11.0 | Med | |
-| FLEX | LaPorta | 10.4 | Med | |
-| K | Dicker | 10.0 | Med | Sanders is a toss-up |
-| D/ST | Bills | 6.9 | Low | Seahawks/Bears are a toss-up |
+| QB | Lawrence | 15.4 | High | MNF |
+| RB | Mason | 11.0 | — | Final |
+| RB | Warren | 12.9 | Med | MNF |
+| WR | St. Brown | 20.3 | High | |
+| WR | Flowers | 14.0 | Med | |
+| TE | LaPorta | 11.1 | Med | |
+| FLEX | **Sampson** or Likely | 13.4 / 11.3 | Low | Toss-up; Judkins OUT (ESPN) |
+| K | Dicker | 10.0 | Med | |
+| D/ST | Seahawks | 8.0 | Low | |
 
-Chuck's score hinges on Gibbs (QUESTIONABLE, proj 30).
+Sunday 11:30 check: if Judkins is active, start Likely.
 
-## Waiver targets (free agents, instant)
-None worth a move. Best options (Bears or Seahawks D/ST, K Sanders, QB Bo Nix) beat your starters only 54-62% of the time, close to a coin flip.
+## Waiver targets
+None worth a move.
 
 ## Trade ideas
-- **Garr Bears:** Prescott for **Hampton** (RB 16.0); fallback Swift
-- **Mix' and Cook:** Prescott for Cook; fallback Etienne or Harvey
-- Avoid rivals East Hills and "5" unless both fail
+Trade deadline passed (Dec 9).
 
-## League activity (since Nov 30)
-- **Trade Dec 2:** LosPollosTv got Pickens and Pollard; East Hills got McCaffrey
-- 5 offers declined. Adds: Cousins, Mayfield, McCarthy, Ridley, Darnold
-
-## Standings (before week 13 is final)
+## Standings (after week 13)
 | # | Team | W-L | PF |
 |---|---|---|---|
-| 1 | Jonah And Friends | 8-4 | 1516 |
-| 2 | Jamarican Ninja Warrior | 8-4 | 1463 |
-| 3 | Blake Corum | 7-5 | 1397 |
-| 4 | East Hills Dynasty | 7-5 | 1378 |
-| 5 | Noah's Nifty Team | 6-6 | 1396 |
-| 6 | "5" | 6-6 | 1389 |
-| **7** | **Noah Cepler** | 6-6 | 1372 |
-| 8 | LosPollosTv | 6-6 | 1371 |
-| 9 | Keenan's Happy Hour | 6-6 | 1344 |
-| 10 | Mix' and Cook | 5-7 | 1400 |
-| 11 | Garr Bears | 4-8 | 1356 |
-| 12 | Chuck | 3-9 | 1290 |
+| 1 | Jonah And Friends | 9-4 | 1620 |
+| 2 | Jamarican Ninja Warrior | 9-4 | 1567 |
+| 3 | Blake Corum | 8-5 | 1517 |
+| 4 | LosPollosTv | 7-6 | 1505 |
+| 5 | East Hills Dynasty | 7-6 | 1494 |
+| 6 | Keenan's Happy Hour | 7-6 | 1464 |
+| 7 | Noah's Nifty Team | 6-7 | 1510 |
+| 8 | Chin Mole ("5") | 6-7 | 1480 |
+| **9** | **Noah Cepler** | 6-7 | 1471 |
+| 10 | Mix' and Cook | 5-8 | 1500 |
+| 11 | Garr Bears | 5-8 | 1491 |
+| 12 | Chuck | 3-10 | 1377 |
 
-Top 6 make the playoffs (weeks 15-17). Week 14 is the last regular-season week.
+Top 6 make it; tiebreak is total points.
