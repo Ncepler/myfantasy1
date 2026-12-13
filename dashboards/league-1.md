@@ -2,12 +2,12 @@
 
 # League 1: Noah Cepler (6-7, seed 9 of 12)
 
-_Saturday lineup. ESPN data from 2026-12-12 18:09 UTC (Sat 1:09 PM ET). Full reasoning: [report](../reports/league-1/2026-12-12-saturday.md)._
+_Sunday check. ESPN data from 2026-12-13 13:39 UTC (Sun 8:39 AM ET). [Sunday note](../reports/league-1/2026-12-13-sunday.md) · [Saturday report](../reports/league-1/2026-12-12-saturday.md)._
 
 ## Right now (week 14, final regular-season week)
-**Up 11.0 to 0.0 vs Chuck** (Mason is done). **About 64% to win.** Chuck is starting Montgomery, who's on IR, and Gibbs is QUESTIONABLE (ankle).
+**Up 11.0 to 0.0 vs Chuck** (Mason is done). **About 81% to win** (ESPN now projects Gibbs at 0; he's still QUESTIONABLE, unverified). Chuck is starting Montgomery, who's on IR.
 
-## Playoff odds: about 16% (model)
+## Playoff odds: about 17.5% (model)
 Win, ideally 130+, and root for:
 - Blake Corum over Noah's Nifty (biggest)
 - Jamarican over Chin Mole ("5")

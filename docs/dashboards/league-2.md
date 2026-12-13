@@ -2,12 +2,12 @@
 
 # League 2: Fresca (11-2, seed 1 of 10)
 
-_Saturday lineup. ESPN data from 2026-12-12 18:09 UTC (Sat 1:09 PM ET). Full reasoning: [report](../reports/league-2/2026-12-12-saturday.md)._
+_Sunday check. ESPN data from 2026-12-13 13:39 UTC (Sun 8:39 AM ET). [Sunday note](../reports/league-2/2026-12-13-sunday.md) · [Saturday report](../reports/league-2/2026-12-12-saturday.md)._
 
 **#1 seed and bye clinched.** Week 15 is the bye; the first playoff game is week 16.
 
 ## Right now (week 14)
-0-0 vs Baby Back Gibbs, **about 46%.** It doesn't matter for seeding.
+0-0 vs Baby Back Gibbs, **about 80%** (ESPN projects their Gibbs at 0; unverified). It doesn't matter for seeding.
 
 ## Start/Sit, week 14
 | Slot | Player | Proj | Conf |
