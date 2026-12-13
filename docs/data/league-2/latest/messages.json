@@ -9,17 +9,33 @@
     "source": "NightlyLeagueUpdateTaskProcessor"
    },
    "date": 1788246091394,
-   "dateEdited": 1797035943674,
+   "dateEdited": 1797135834559,
    "id": "052dab1b-fab1-343a-a3a0-38fdaa79dd20",
    "isDeleted": false,
    "isEdited": true,
    "lastUpdateInfo": {
     "clientAddress": null,
-    "date": 1797035943674,
+    "date": 1797135834559,
     "platform": null,
     "source": "LM"
    },
    "messages": [
+    {
+     "author": "LM",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1797135834559,
+      "platform": null,
+      "source": "LM"
+     },
+     "date": 1797135834559,
+     "id": "b1379806-91de-4412-9c83-1698488bb59b",
+     "isDeleted": false,
+     "isEdited": false,
+     "isUnread": true,
+     "messageTypeId": 266,
+     "topicId": "052dab1b-fab1-343a-a3a0-38fdaa79dd20"
+    },
     {
      "author": "LM",
      "creationInfo": {
@@ -2530,9 +2546,9 @@
      "topicId": "052dab1b-fab1-343a-a3a0-38fdaa79dd20"
     }
    ],
-   "totalMessageCount": 156,
+   "totalMessageCount": 157,
    "type": "CHAT_ALL_MEMBERS",
-   "unreadMessageCount": 156
+   "unreadMessageCount": 157
   }
  ],
  "CHAT_DIRECT_MESSAGE": [
@@ -6650,6 +6666,67 @@
     }
    ],
    "targetId": 13,
+   "totalMessageCount": 2,
+   "type": "ACTIVITY_TRANSACTIONS",
+   "unreadMessageCount": 2
+  },
+  {
+   "author": "{BDBC04B2-3A57-4DCC-88D6-1155AB20D2DC}",
+   "creationInfo": {
+    "clientAddress": null,
+    "date": 1797135834556,
+    "platform": "espn-fantasy-app-ios",
+    "source": "{BDBC04B2-3A57-4DCC-88D6-1155AB20D2DC}"
+   },
+   "date": 1797135834556,
+   "dateEdited": 1797135834556,
+   "id": "2564bd5e-df6f-4ab2-8860-16e3daa9a040",
+   "isDeleted": false,
+   "isEdited": true,
+   "lastUpdateInfo": {
+    "clientAddress": null,
+    "date": 1797135834556,
+    "platform": "espn-fantasy-app-ios",
+    "source": "{BDBC04B2-3A57-4DCC-88D6-1155AB20D2DC}"
+   },
+   "messages": [
+    {
+     "author": "{BDBC04B2-3A57-4DCC-88D6-1155AB20D2DC}",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1797135834556,
+      "platform": "espn-fantasy-app-ios",
+      "source": "{BDBC04B2-3A57-4DCC-88D6-1155AB20D2DC}"
+     },
+     "date": 1797135834556,
+     "id": "3fcfe0df-880d-49c9-bef6-a0f0c11a869c",
+     "isDeleted": false,
+     "isEdited": false,
+     "isUnread": true,
+     "messageTypeId": 178,
+     "targetId": 4879194,
+     "to": 6,
+     "topicId": "2564bd5e-df6f-4ab2-8860-16e3daa9a040"
+    },
+    {
+     "author": "{BDBC04B2-3A57-4DCC-88D6-1155AB20D2DC}",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1797135834556,
+      "platform": "espn-fantasy-app-ios",
+      "source": "{BDBC04B2-3A57-4DCC-88D6-1155AB20D2DC}"
+     },
+     "date": 1797135834556,
+     "id": "5b69ab56-be29-40f9-a60f-23de3d36cf5c",
+     "isDeleted": false,
+     "isEdited": false,
+     "isUnread": true,
+     "messageTypeId": 179,
+     "targetId": 4880281,
+     "to": 6,
+     "topicId": "2564bd5e-df6f-4ab2-8860-16e3daa9a040"
+    }
+   ],
    "totalMessageCount": 2,
    "type": "ACTIVITY_TRANSACTIONS",
    "unreadMessageCount": 2

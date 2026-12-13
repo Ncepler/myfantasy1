@@ -908,7 +908,7 @@
      "name": "Parker Washington",
      "playerId": 4432620,
      "proTeamId": 30,
-     "slot": "WR",
+     "slot": "BE",
      "points": 0.0
     },
     {
@@ -964,7 +964,7 @@
      "name": "Pat Bryant",
      "playerId": 4600981,
      "proTeamId": 7,
-     "slot": "BE",
+     "slot": "WR",
      "points": 0.0
     }
    ]
@@ -1257,7 +1257,7 @@
      "name": "David Montgomery",
      "playerId": 4035538,
      "proTeamId": 34,
-     "slot": "RB",
+     "slot": "BE",
      "points": 0.0
     },
     {
@@ -1324,17 +1324,17 @@
      "points": 0.0
     },
     {
-     "name": "Xavier Hutchinson",
-     "playerId": 4686422,
-     "proTeamId": 34,
-     "slot": "BE",
-     "points": 0.0
-    },
-    {
      "name": "49ers D/ST",
      "playerId": -16025,
      "proTeamId": 25,
      "slot": "D/ST",
+     "points": 0.0
+    },
+    {
+     "name": "Sione Vaki",
+     "playerId": 4912274,
+     "proTeamId": 8,
+     "slot": "RB",
      "points": 0.0
     }
    ]

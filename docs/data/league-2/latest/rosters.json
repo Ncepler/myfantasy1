@@ -578,7 +578,7 @@
    "pos": "WR",
    "proTeamId": 30,
    "lineupSlot": "BE",
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "active": true,
    "acquisitionType": "ADD",
    "acquisitionDate": 1794418979986,
@@ -1779,7 +1779,7 @@
    "pos": "WR",
    "proTeamId": 30,
    "lineupSlot": "BE",
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "OUT",
    "active": true,
    "acquisitionType": "DRAFT",
    "acquisitionDate": 1788128466286,
@@ -1872,28 +1872,6 @@
    "status": "NORMAL"
   },
   {
-   "playerId": 4880281,
-   "name": "Jordyn Tyson",
-   "pos": "WR",
-   "proTeamId": 18,
-   "lineupSlot": "BE",
-   "injuryStatus": "ACTIVE",
-   "active": true,
-   "acquisitionType": "ADD",
-   "acquisitionDate": 1794989587088,
-   "eligibleSlots": [
-    25,
-    "RB/WR",
-    "WR",
-    "WR/TE",
-    "FLEX",
-    "OP",
-    "BE",
-    "IR"
-   ],
-   "status": "NORMAL"
-  },
-  {
    "playerId": 4686361,
    "name": "Cam Little",
    "pos": "K",
@@ -1978,6 +1956,28 @@
    "eligibleSlots": [
     "WR/TE",
     "TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4879194,
+   "name": "Josh Cameron",
+   "pos": "WR",
+   "proTeamId": 30,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1797135834541,
+   "eligibleSlots": [
+    25,
+    "RB/WR",
+    "WR",
+    "WR/TE",
     "FLEX",
     "OP",
     "BE",
