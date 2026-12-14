@@ -2,35 +2,26 @@
 
 # League 2: Fresca (11-2, seed 1 of 10)
 
-_Sunday check. ESPN data from 2026-12-13 13:39 UTC (Sun 8:39 AM ET). [Sunday note](../reports/league-2/2026-12-13-sunday.md) · [Saturday report](../reports/league-2/2026-12-12-saturday.md)._
+_Monday recap. ESPN data from 2026-12-14 19:11 UTC (2:11 PM ET). Full reasoning: [report](../reports/league-2/2026-12-14-monday.md)._
 
 **#1 seed and bye clinched.** Week 15 is the bye; the first playoff game is week 16.
 
 ## Right now (week 14)
-0-0 vs Baby Back Gibbs, **about 80%** (ESPN projects their Gibbs at 0; unverified). It doesn't matter for seeding.
+**Down 92.5 to 112.6** vs Baby Back Gibbs. Lawrence (MNF) needs 20.1+. **About 27%.** It doesn't matter for seeding.
 
-## Start/Sit, week 14
-| Slot | Player | Proj | Conf |
-|---|---|---|---|
-| QB | Lawrence | 15.4 | High |
-| RB | Robinson | 18.0 | High |
-| RB | Pollard | 17.0 | Med |
-| WR | Higgins | 13.3 | Med |
-| WR | Diggs | 10.5 | Low |
-| TE | **Bowers (Q)** | 15.7 | Low |
-| FLEX | Golden | 16.7 | Med |
-| K | Bates | 11.1 | Med |
-| D/ST | Bills | 5.6 | Low |
-
-If Bowers is inactive (about 2:35 PM): add TE Chig Okonkwo, drop Rachaad White. McBride is on bye.
+## Start/Sit
+Nothing to set for week 15 (bye). The week-16 lineup comes Thursday.
 
 ## Waiver targets
-Only the Bowers fallback above. Keep McBride, Bowers, Higgins for week 16.
+None. Keep Bowers, McBride, Higgins.
 
 ## Trade ideas
 Trade deadline passed.
 
-## Standings (after week 13)
+## Playoff field (set)
+Fresca (1, bye), Commisioners List, I Chase Brown Kids, Jaron, Baby Back Gibbs, bathroom method. Seeds 2-6 settle tonight.
+
+## Standings (before week 14 is final)
 | # | Team | W-L | PF |
 |---|---|---|---|
 | **1** | **Fresca** | 11-2 | 1598 |

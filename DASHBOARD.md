@@ -2,13 +2,13 @@
 
 **[League 1: Noah Cepler](dashboards/league-1.md) · [League 2: Fresca](dashboards/league-2.md)**
 
-_Sunday check. ESPN snapshot 2026-12-13 13:39 UTC (8:39 AM ET). No alerts. No lineup changes since Saturday._
+_Monday recap. ESPN snapshot 2026-12-14 19:10 UTC (2:10 PM ET). No alerts._
 
-| League | Record | Seed | Week 14 | Playoffs | Trades |
-|---|---|---|---|---|---|
-| 1: Noah Cepler | 6-7 | 9 of 12 | Up 11-0, ~81% | ~17.5% | Deadline passed |
-| 2: Fresca | 11-2 | 1 | 0-0, ~80% | Bye clinched | Deadline passed |
+| League | Record | Week 14 | Playoffs | Trades |
+|---|---|---|---|---|
+| 1: Noah Cepler | 6-7 | Down 102-116, ~65% | ~1% | Deadline passed |
+| 2: Fresca | 11-2 | Down 93-113, ~27% | #1 seed, bye | Deadline passed |
 
-**Do before Sunday:**
-1. League 1: toss-up at FLEX. Lean Sampson over Likely (Judkins OUT on ESPN). If Judkins is active Sunday, keep Likely. Chuck is starting an IR player and Gibbs is QUESTIONABLE ([details](dashboards/league-1.md)).
-2. League 2: lineup is set. If Bowers is ruled out, add TE Okonkwo and drop Rachaad White ([details](dashboards/league-2.md)).
+**Tonight (MNF, 8:15 PM ET):**
+1. League 1: Lawrence + Warren need to beat Metcalf by 14 to win. Playoffs would also need 49+ from the two of them; realistically out ([details](dashboards/league-1.md)).
+2. League 2: Lawrence needs 20+ to win. Seeding is locked. Week 15 is your bye ([details](dashboards/league-2.md)).

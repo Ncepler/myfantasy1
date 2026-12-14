@@ -2,39 +2,28 @@
 
 # League 1: Noah Cepler (6-7, seed 9 of 12)
 
-_Sunday check. ESPN data from 2026-12-13 13:39 UTC (Sun 8:39 AM ET). [Sunday note](../reports/league-1/2026-12-13-sunday.md) · [Saturday report](../reports/league-1/2026-12-12-saturday.md)._
+_Monday recap. ESPN data from 2026-12-14 19:10 UTC (2:10 PM ET). Full reasoning: [report](../reports/league-1/2026-12-14-monday.md)._
 
 ## Right now (week 14, final regular-season week)
-**Up 11.0 to 0.0 vs Chuck** (Mason is done). **About 81% to win** (ESPN now projects Gibbs at 0; he's still QUESTIONABLE, unverified). Chuck is starting Montgomery, who's on IR.
+**Down 102.4 to 116.0 vs Chuck.** I have Lawrence and Warren tonight; he has Metcalf. **About 65% I win.**
 
-## Playoff odds: about 17.5% (model)
-Win, ideally 130+, and root for:
-- Blake Corum over Noah's Nifty (biggest)
-- Jamarican over Chin Mole ("5")
-- Garr Bears over Keenan
+## Playoff odds: about 1% (model)
+Even with a win, I need **49+ combined from Lawrence and Warren** to pass LosPollosTv on points. Realistically out.
 
-## Start/Sit, week 14
-| Slot | Player | Proj | Conf | Why |
-|---|---|---|---|---|
-| QB | Lawrence | 15.4 | High | MNF |
-| RB | Mason | 11.0 | — | Final |
-| RB | Warren | 12.9 | Med | MNF |
-| WR | St. Brown | 20.3 | High | |
-| WR | Flowers | 14.0 | Med | |
-| TE | LaPorta | 11.1 | Med | |
-| FLEX | **Sampson** or Likely | 13.4 / 11.3 | Low | Toss-up; Judkins OUT (ESPN) |
-| K | Dicker | 10.0 | Med | |
-| D/ST | Seahawks | 8.0 | Low | |
-
-Sunday 11:30 check: if Judkins is active, start Likely.
+## Start/Sit
+Week 14 lineup is locked. Next week depends on final standings.
 
 ## Waiver targets
-None worth a move.
+None now.
 
 ## Trade ideas
 Trade deadline passed (Dec 9).
 
-## Standings (after week 13)
+## League activity (since Dec 7)
+- My Dec 10 trade with Chin Mole (Prescott + Likely) was reversed on Dec 11
+- Adds: Bo Nix (Jonah), Pacheco (Jamarican), Shedeur Sanders (Chin Mole), Pat Bryant (LosPollos)
+
+## Standings (before week 14 is final)
 | # | Team | W-L | PF |
 |---|---|---|---|
 | 1 | Jonah And Friends | 9-4 | 1620 |
@@ -50,4 +39,4 @@ Trade deadline passed (Dec 9).
 | 11 | Garr Bears | 5-8 | 1491 |
 | 12 | Chuck | 3-10 | 1377 |
 
-Top 6 make it; tiebreak is total points.
+Week 14 so far: Chin Mole, East Hills, Garr Bears and Mix' and Cook won. Blake Corum leads Noah's Nifty.
