@@ -132,7 +132,7 @@
      "name": "Ashton Jeanty",
      "playerId": 4890973,
      "proTeamId": 13,
-     "slot": "RB",
+     "slot": "FLEX",
      "points": 0.0
     },
     {
@@ -140,13 +140,6 @@
      "playerId": 4431452,
      "proTeamId": 17,
      "slot": "IR",
-     "points": 0.0
-    },
-    {
-     "name": "Tucker Kraft",
-     "playerId": 4572680,
-     "proTeamId": 9,
-     "slot": "BE",
      "points": 0.0
     },
     {
@@ -216,20 +209,13 @@
      "name": "Christian McCaffrey",
      "playerId": 3117251,
      "proTeamId": 25,
-     "slot": "FLEX",
+     "slot": "RB",
      "points": 0.0
     },
     {
      "name": "Elic Ayomanor",
      "playerId": 4883647,
      "proTeamId": 10,
-     "slot": "BE",
-     "points": 0.0
-    },
-    {
-     "name": "Bears D/ST",
-     "playerId": -16003,
-     "proTeamId": 3,
      "slot": "BE",
      "points": 0.0
     },
@@ -245,6 +231,20 @@
      "playerId": -16023,
      "proTeamId": 23,
      "slot": "D/ST",
+     "points": 0.0
+    },
+    {
+     "name": "Jonnu Smith",
+     "playerId": 3054212,
+     "proTeamId": 9,
+     "slot": "BE",
+     "points": 0.0
+    },
+    {
+     "name": "Anthony Richardson Sr.",
+     "playerId": 4429084,
+     "proTeamId": 11,
+     "slot": "BE",
      "points": 0.0
     }
    ]
@@ -266,13 +266,6 @@
      "playerId": 4431299,
      "proTeamId": 3,
      "slot": "WR",
-     "points": 0.0
-    },
-    {
-     "name": "Wan'Dale Robinson",
-     "playerId": 4569587,
-     "proTeamId": 10,
-     "slot": "BE",
      "points": 0.0
     },
     {
@@ -364,6 +357,13 @@
      "playerId": 3052587,
      "proTeamId": 27,
      "slot": "QB",
+     "points": 0.0
+    },
+    {
+     "name": "Buccaneers D/ST",
+     "playerId": -16027,
+     "proTeamId": 27,
+     "slot": "BE",
      "points": 0.0
     }
    ]
@@ -475,17 +475,17 @@
      "points": 0.0
     },
     {
-     "name": "Raiders D/ST",
-     "playerId": -16013,
-     "proTeamId": 13,
-     "slot": "BE",
-     "points": 0.0
-    },
-    {
      "name": "Cairo Santos",
      "playerId": 17427,
      "proTeamId": 3,
      "slot": "K",
+     "points": 0.0
+    },
+    {
+     "name": "J.K. Dobbins",
+     "playerId": 4241985,
+     "proTeamId": 30,
+     "slot": "BE",
      "points": 0.0
     }
    ]
@@ -559,13 +559,6 @@
      "points": 0.0
     },
     {
-     "name": "Emanuel Wilson",
-     "playerId": 4887558,
-     "proTeamId": 26,
-     "slot": "BE",
-     "points": 0.0
-    },
-    {
      "name": "Jason Sanders",
      "playerId": 3124679,
      "proTeamId": 20,
@@ -604,6 +597,13 @@
      "name": "Jaylen Wright",
      "playerId": 4682745,
      "proTeamId": 15,
+     "slot": "BE",
+     "points": 0.0
+    },
+    {
+     "name": "Sean Tucker",
+     "playerId": 4430871,
+     "proTeamId": 27,
      "slot": "BE",
      "points": 0.0
     }
@@ -709,13 +709,6 @@
      "points": 0.0
     },
     {
-     "name": "Josh Cameron",
-     "playerId": 4879194,
-     "proTeamId": 30,
-     "slot": "BE",
-     "points": 0.0
-    },
-    {
      "name": "Bengals D/ST",
      "playerId": -16004,
      "proTeamId": 4,
@@ -734,6 +727,13 @@
      "playerId": 4361529,
      "proTeamId": 8,
      "slot": "RB",
+     "points": 0.0
+    },
+    {
+     "name": "Konata Mumpfield",
+     "playerId": 4710855,
+     "proTeamId": 14,
+     "slot": "BE",
      "points": 0.0
     }
    ]
@@ -964,13 +964,6 @@
      "points": 0.0
     },
     {
-     "name": "Joe Milton III",
-     "playerId": 4360698,
-     "proTeamId": 21,
-     "slot": "BE",
-     "points": 0.0
-    },
-    {
      "name": "Eagles D/ST",
      "playerId": -16021,
      "proTeamId": 21,
@@ -982,6 +975,13 @@
      "playerId": 4688380,
      "proTeamId": 10,
      "slot": "QB",
+     "points": 0.0
+    },
+    {
+     "name": "De'Von Achane",
+     "playerId": 4429160,
+     "proTeamId": 15,
+     "slot": "BE",
      "points": 0.0
     }
    ]
@@ -1131,7 +1131,7 @@
      "name": "Travis Etienne Jr.",
      "playerId": 4239996,
      "proTeamId": 18,
-     "slot": "FLEX",
+     "slot": "BE",
      "points": 0.0
     },
     {
@@ -1145,7 +1145,7 @@
      "name": "RJ Harvey",
      "playerId": 4568490,
      "proTeamId": 7,
-     "slot": "BE",
+     "slot": "FLEX",
      "points": 0.0
     },
     {
@@ -1177,20 +1177,6 @@
      "points": 0.0
     },
     {
-     "name": "Omar Cooper Jr.",
-     "playerId": 4723820,
-     "proTeamId": 20,
-     "slot": "BE",
-     "points": 0.0
-    },
-    {
-     "name": "Makai Lemon",
-     "playerId": 4870795,
-     "proTeamId": 21,
-     "slot": "BE",
-     "points": 0.0
-    },
-    {
      "name": "James Cook III",
      "playerId": 4379399,
      "proTeamId": 2,
@@ -1201,7 +1187,7 @@
      "name": "Colston Loveland",
      "playerId": 4723086,
      "proTeamId": 3,
-     "slot": "IR",
+     "slot": "BE",
      "points": 0.0
     },
     {

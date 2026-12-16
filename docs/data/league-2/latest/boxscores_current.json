@@ -251,7 +251,7 @@
      "name": "Jahmyr Gibbs",
      "playerId": 4429795,
      "proTeamId": 8,
-     "slot": "BE",
+     "slot": "RB",
      "points": 0.0
     },
     {
@@ -272,7 +272,7 @@
      "name": "Breece Hall",
      "playerId": 4427366,
      "proTeamId": 20,
-     "slot": "RB",
+     "slot": "FLEX",
      "points": 0.0
     },
     {
@@ -339,13 +339,6 @@
      "points": 0.0
     },
     {
-     "name": "Bengals D/ST",
-     "playerId": -16004,
-     "proTeamId": 4,
-     "slot": "D/ST",
-     "points": 0.0
-    },
-    {
      "name": "Adonai Mitchell",
      "playerId": 4597500,
      "proTeamId": 20,
@@ -356,7 +349,7 @@
      "name": "Jaylen Waddle",
      "playerId": 4372016,
      "proTeamId": 7,
-     "slot": "FLEX",
+     "slot": "BE",
      "points": 0.0
     },
     {
@@ -364,6 +357,13 @@
      "playerId": 4360248,
      "proTeamId": 1,
      "slot": "TE",
+     "points": 0.0
+    },
+    {
+     "name": "49ers D/ST",
+     "playerId": -16025,
+     "proTeamId": 25,
+     "slot": "D/ST",
      "points": 0.0
     }
    ]
@@ -454,24 +454,10 @@
      "points": 0.0
     },
     {
-     "name": "Denzel Boston",
-     "playerId": 4832800,
-     "proTeamId": 5,
-     "slot": "BE",
-     "points": 0.0
-    },
-    {
      "name": "Broncos D/ST",
      "playerId": -16007,
      "proTeamId": 7,
      "slot": "D/ST",
-     "points": 0.0
-    },
-    {
-     "name": "Joe Milton III",
-     "playerId": 4360698,
-     "proTeamId": 21,
-     "slot": "QB",
      "points": 0.0
     },
     {
@@ -492,6 +478,20 @@
      "name": "Kyle Monangai",
      "playerId": 4608686,
      "proTeamId": 3,
+     "slot": "BE",
+     "points": 0.0
+    },
+    {
+     "name": "Anthony Richardson Sr.",
+     "playerId": 4429084,
+     "proTeamId": 11,
+     "slot": "QB",
+     "points": 0.0
+    },
+    {
+     "name": "Sean Tucker",
+     "playerId": 4430871,
+     "proTeamId": 27,
      "slot": "BE",
      "points": 0.0
     }
@@ -615,9 +615,9 @@
      "points": 0.0
     },
     {
-     "name": "Josh Cameron",
-     "playerId": 4879194,
-     "proTeamId": 30,
+     "name": "Pat Bryant",
+     "playerId": 4600981,
+     "proTeamId": 7,
      "slot": "BE",
      "points": 0.0
     }

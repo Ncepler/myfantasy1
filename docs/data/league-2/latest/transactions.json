@@ -73,9 +73,530 @@
    "status": "EXECUTED",
    "teamId": 3,
    "type": "ROSTER"
+  },
+  {
+   "bidAmount": 0,
+   "executionType": "PROCESS",
+   "id": "02b87760-afee-473f-bbf3-e26b3b9d57d2",
+   "isActingAsTeamOwner": false,
+   "isLeagueManager": false,
+   "isPending": false,
+   "items": [
+    {
+     "fromLineupSlotId": -1,
+     "fromTeamId": 0,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": 4430871,
+     "toLineupSlotId": 20,
+     "toTeamId": 3,
+     "type": "ADD"
+    },
+    {
+     "fromLineupSlotId": 20,
+     "fromTeamId": 3,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": 4832800,
+     "toLineupSlotId": -1,
+     "toTeamId": 0,
+     "type": "DROP"
+    }
+   ],
+   "memberId": "NightlyLeagueUpdateTaskProcessor",
+   "processDate": 1797409137548,
+   "proposedDate": 1797409137482,
+   "rating": 0,
+   "relatedTransactionId": "b5b67ec0-f53c-4cc4-a94d-359a80cbb36b",
+   "scoringPeriodId": 15,
+   "status": "EXECUTED",
+   "teamId": 3,
+   "type": "WAIVER"
+  },
+  {
+   "bidAmount": 0,
+   "executionType": "PROCESS",
+   "id": "635d7cf8-64b8-456c-bf87-a6d7f111ca21",
+   "isActingAsTeamOwner": false,
+   "isLeagueManager": false,
+   "isPending": false,
+   "items": [
+    {
+     "fromLineupSlotId": -1,
+     "fromTeamId": 0,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": 4832955,
+     "toLineupSlotId": -1,
+     "toTeamId": 6,
+     "type": "ADD"
+    },
+    {
+     "fromLineupSlotId": 20,
+     "fromTeamId": 6,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": 4879194,
+     "toLineupSlotId": -1,
+     "toTeamId": 0,
+     "type": "DROP"
+    }
+   ],
+   "memberId": "NightlyLeagueUpdateTaskProcessor",
+   "processDate": 1797409137547,
+   "proposedDate": 1797409137482,
+   "rating": 0,
+   "relatedTransactionId": "ab029f4b-a6b8-46c6-a6f3-3fd9bfc85863",
+   "scoringPeriodId": 15,
+   "status": "FAILED_PLAYERALREADYDROPPED",
+   "teamId": 6,
+   "type": "WAIVER"
+  },
+  {
+   "bidAmount": 0,
+   "executionType": "PROCESS",
+   "id": "4040e01d-2e72-4016-8f21-a198c8598164",
+   "isActingAsTeamOwner": false,
+   "isLeagueManager": false,
+   "isPending": false,
+   "items": [
+    {
+     "fromLineupSlotId": -1,
+     "fromTeamId": 0,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": -16025,
+     "toLineupSlotId": 16,
+     "toTeamId": 8,
+     "type": "ADD"
+    },
+    {
+     "fromLineupSlotId": 16,
+     "fromTeamId": 8,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": -16004,
+     "toLineupSlotId": -1,
+     "toTeamId": 0,
+     "type": "DROP"
+    }
+   ],
+   "memberId": "NightlyLeagueUpdateTaskProcessor",
+   "processDate": 1797409137547,
+   "proposedDate": 1797409137482,
+   "rating": 0,
+   "relatedTransactionId": "f6e14188-85c6-4040-a6a2-5c316da719ea",
+   "scoringPeriodId": 15,
+   "status": "EXECUTED",
+   "teamId": 8,
+   "type": "WAIVER"
+  },
+  {
+   "bidAmount": 0,
+   "executionType": "PROCESS",
+   "id": "3da1025b-0b96-4912-afde-b6e57498cd48",
+   "isActingAsTeamOwner": false,
+   "isLeagueManager": false,
+   "isPending": false,
+   "items": [
+    {
+     "fromLineupSlotId": -1,
+     "fromTeamId": 0,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": 4600981,
+     "toLineupSlotId": 20,
+     "toTeamId": 6,
+     "type": "ADD"
+    },
+    {
+     "fromLineupSlotId": 20,
+     "fromTeamId": 6,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": 4879194,
+     "toLineupSlotId": -1,
+     "toTeamId": 0,
+     "type": "DROP"
+    }
+   ],
+   "memberId": "NightlyLeagueUpdateTaskProcessor",
+   "processDate": 1797409137546,
+   "proposedDate": 1797409137482,
+   "rating": 0,
+   "relatedTransactionId": "96004607-b5ae-492c-aa3e-2d3413af9f97",
+   "scoringPeriodId": 15,
+   "status": "EXECUTED",
+   "teamId": 6,
+   "type": "WAIVER"
+  },
+  {
+   "bidAmount": 0,
+   "executionType": "PROCESS",
+   "id": "a83c49c6-e8c9-44db-8dfa-d8b4a87c11bf",
+   "isActingAsTeamOwner": false,
+   "isLeagueManager": false,
+   "isPending": false,
+   "items": [
+    {
+     "fromLineupSlotId": -1,
+     "fromTeamId": 0,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": 4429084,
+     "toLineupSlotId": 0,
+     "toTeamId": 3,
+     "type": "ADD"
+    },
+    {
+     "fromLineupSlotId": 0,
+     "fromTeamId": 3,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": 4360698,
+     "toLineupSlotId": -1,
+     "toTeamId": 0,
+     "type": "DROP"
+    }
+   ],
+   "memberId": "NightlyLeagueUpdateTaskProcessor",
+   "processDate": 1797409137547,
+   "proposedDate": 1797409137482,
+   "rating": 0,
+   "relatedTransactionId": "33cee0bf-9d00-4591-9721-a267ce775d9b",
+   "scoringPeriodId": 15,
+   "status": "EXECUTED",
+   "teamId": 3,
+   "type": "WAIVER"
+  },
+  {
+   "bidAmount": 0,
+   "executionType": "EXECUTE",
+   "id": "e71325e4-2953-4178-951d-be142bb3ac49",
+   "isActingAsTeamOwner": false,
+   "isLeagueManager": false,
+   "isPending": false,
+   "items": [
+    {
+     "fromLineupSlotId": 20,
+     "fromTeamId": 0,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": 4427366,
+     "toLineupSlotId": 23,
+     "toTeamId": 0,
+     "type": "LINEUP"
+    },
+    {
+     "fromLineupSlotId": 23,
+     "fromTeamId": 0,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": 4372016,
+     "toLineupSlotId": 20,
+     "toTeamId": 0,
+     "type": "LINEUP"
+    }
+   ],
+   "memberId": "{E73EB71B-EF02-4EE2-991F-917A7F582B9B}",
+   "proposedDate": 1797399398891,
+   "rating": 0,
+   "scoringPeriodId": 15,
+   "status": "EXECUTED",
+   "teamId": 8,
+   "type": "ROSTER"
+  },
+  {
+   "bidAmount": 0,
+   "executionType": "EXECUTE",
+   "id": "757a472c-0656-41fd-a6bc-8c706aaf8a81",
+   "isActingAsTeamOwner": false,
+   "isLeagueManager": false,
+   "isPending": false,
+   "items": [
+    {
+     "fromLineupSlotId": 2,
+     "fromTeamId": 0,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": 4427366,
+     "toLineupSlotId": 20,
+     "toTeamId": 0,
+     "type": "LINEUP"
+    },
+    {
+     "fromLineupSlotId": 20,
+     "fromTeamId": 0,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": 4429795,
+     "toLineupSlotId": 2,
+     "toTeamId": 0,
+     "type": "LINEUP"
+    }
+   ],
+   "memberId": "{E73EB71B-EF02-4EE2-991F-917A7F582B9B}",
+   "proposedDate": 1797399391117,
+   "rating": 0,
+   "scoringPeriodId": 15,
+   "status": "EXECUTED",
+   "teamId": 8,
+   "type": "ROSTER"
   }
  ],
  "activity_feed": [
+  {
+   "author": "NightlyLeagueUpdateTaskProcessor",
+   "creationInfo": {
+    "clientAddress": null,
+    "date": 1797409137631,
+    "platform": "lm-processor",
+    "source": "NightlyLeagueUpdateTaskProcessor"
+   },
+   "date": 1797409137631,
+   "dateEdited": 1797409137631,
+   "for": 5,
+   "id": "d49a94da-3b2b-4b5f-9b27-ac0d176cc72b",
+   "isDeleted": false,
+   "isEdited": true,
+   "lastUpdateInfo": {
+    "clientAddress": null,
+    "date": 1797409137631,
+    "platform": "lm-processor",
+    "source": "NightlyLeagueUpdateTaskProcessor"
+   },
+   "messages": [
+    {
+     "author": "NightlyLeagueUpdateTaskProcessor",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1797409137631,
+      "platform": "lm-processor",
+      "source": "NightlyLeagueUpdateTaskProcessor"
+     },
+     "date": 1797409137631,
+     "for": 5,
+     "from": 0,
+     "id": "f48e7fa8-aa7f-4ac1-9ecc-c3c3ffa924db",
+     "isAlternateFormat": false,
+     "isDeleted": false,
+     "isEdited": false,
+     "messageTypeId": 180,
+     "targetId": 4430871,
+     "to": 3,
+     "topicId": "d49a94da-3b2b-4b5f-9b27-ac0d176cc72b"
+    },
+    {
+     "author": "NightlyLeagueUpdateTaskProcessor",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1797409137631,
+      "platform": "lm-processor",
+      "source": "NightlyLeagueUpdateTaskProcessor"
+     },
+     "date": 1797409137631,
+     "id": "bfef8ba4-1c67-41a2-9f5e-18a875b54c97",
+     "isAlternateFormat": false,
+     "isDeleted": false,
+     "isEdited": false,
+     "messageTypeId": 181,
+     "targetId": 4832800,
+     "to": 3,
+     "topicId": "d49a94da-3b2b-4b5f-9b27-ac0d176cc72b"
+    }
+   ],
+   "totalMessageCount": 2,
+   "type": "ACTIVITY_TRANSACTIONS"
+  },
+  {
+   "author": "NightlyLeagueUpdateTaskProcessor",
+   "creationInfo": {
+    "clientAddress": null,
+    "date": 1797409137631,
+    "platform": "lm-processor",
+    "source": "NightlyLeagueUpdateTaskProcessor"
+   },
+   "date": 1797409137631,
+   "dateEdited": 1797409137631,
+   "for": 3,
+   "id": "4bcdcc8e-3704-4109-8951-263c15f0a09d",
+   "isDeleted": false,
+   "isEdited": true,
+   "lastUpdateInfo": {
+    "clientAddress": null,
+    "date": 1797409137631,
+    "platform": "lm-processor",
+    "source": "NightlyLeagueUpdateTaskProcessor"
+   },
+   "messages": [
+    {
+     "author": "NightlyLeagueUpdateTaskProcessor",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1797409137631,
+      "platform": "lm-processor",
+      "source": "NightlyLeagueUpdateTaskProcessor"
+     },
+     "date": 1797409137631,
+     "for": 3,
+     "from": 0,
+     "id": "e03ca8cd-1bcf-4c3f-ae29-d89308e2c2f5",
+     "isAlternateFormat": false,
+     "isDeleted": false,
+     "isEdited": false,
+     "messageTypeId": 180,
+     "targetId": 4429084,
+     "to": 3,
+     "topicId": "4bcdcc8e-3704-4109-8951-263c15f0a09d"
+    },
+    {
+     "author": "NightlyLeagueUpdateTaskProcessor",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1797409137631,
+      "platform": "lm-processor",
+      "source": "NightlyLeagueUpdateTaskProcessor"
+     },
+     "date": 1797409137631,
+     "id": "3a608972-b97f-4685-890b-07972b2485f9",
+     "isAlternateFormat": false,
+     "isDeleted": false,
+     "isEdited": false,
+     "messageTypeId": 181,
+     "targetId": 4360698,
+     "to": 3,
+     "topicId": "4bcdcc8e-3704-4109-8951-263c15f0a09d"
+    }
+   ],
+   "totalMessageCount": 2,
+   "type": "ACTIVITY_TRANSACTIONS"
+  },
+  {
+   "author": "NightlyLeagueUpdateTaskProcessor",
+   "creationInfo": {
+    "clientAddress": null,
+    "date": 1797409137631,
+    "platform": "lm-processor",
+    "source": "NightlyLeagueUpdateTaskProcessor"
+   },
+   "date": 1797409137631,
+   "dateEdited": 1797409137631,
+   "for": 2,
+   "id": "ba0eb619-d303-4d51-901d-d94602eeb934",
+   "isDeleted": false,
+   "isEdited": true,
+   "lastUpdateInfo": {
+    "clientAddress": null,
+    "date": 1797409137631,
+    "platform": "lm-processor",
+    "source": "NightlyLeagueUpdateTaskProcessor"
+   },
+   "messages": [
+    {
+     "author": "NightlyLeagueUpdateTaskProcessor",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1797409137631,
+      "platform": "lm-processor",
+      "source": "NightlyLeagueUpdateTaskProcessor"
+     },
+     "date": 1797409137631,
+     "id": "560e70bb-7aaa-4453-a1b4-25c9a8da5e48",
+     "isAlternateFormat": false,
+     "isDeleted": false,
+     "isEdited": false,
+     "messageTypeId": 181,
+     "targetId": -16004,
+     "to": 8,
+     "topicId": "ba0eb619-d303-4d51-901d-d94602eeb934"
+    },
+    {
+     "author": "NightlyLeagueUpdateTaskProcessor",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1797409137631,
+      "platform": "lm-processor",
+      "source": "NightlyLeagueUpdateTaskProcessor"
+     },
+     "date": 1797409137631,
+     "for": 2,
+     "from": 0,
+     "id": "b653da97-a14c-4d11-baaf-733d5b6ab0c4",
+     "isAlternateFormat": false,
+     "isDeleted": false,
+     "isEdited": false,
+     "messageTypeId": 180,
+     "targetId": -16025,
+     "to": 8,
+     "topicId": "ba0eb619-d303-4d51-901d-d94602eeb934"
+    }
+   ],
+   "totalMessageCount": 2,
+   "type": "ACTIVITY_TRANSACTIONS"
+  },
+  {
+   "author": "NightlyLeagueUpdateTaskProcessor",
+   "creationInfo": {
+    "clientAddress": null,
+    "date": 1797409137631,
+    "platform": "lm-processor",
+    "source": "NightlyLeagueUpdateTaskProcessor"
+   },
+   "date": 1797409137631,
+   "dateEdited": 1797409137631,
+   "for": 1,
+   "id": "4dd4174e-ccbc-4701-af8e-53df92425edb",
+   "isDeleted": false,
+   "isEdited": true,
+   "lastUpdateInfo": {
+    "clientAddress": null,
+    "date": 1797409137631,
+    "platform": "lm-processor",
+    "source": "NightlyLeagueUpdateTaskProcessor"
+   },
+   "messages": [
+    {
+     "author": "NightlyLeagueUpdateTaskProcessor",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1797409137631,
+      "platform": "lm-processor",
+      "source": "NightlyLeagueUpdateTaskProcessor"
+     },
+     "date": 1797409137631,
+     "id": "1985fc1a-02cb-4abf-8b52-79d1b1f9c5a4",
+     "isAlternateFormat": false,
+     "isDeleted": false,
+     "isEdited": false,
+     "messageTypeId": 181,
+     "targetId": 4879194,
+     "to": 6,
+     "topicId": "4dd4174e-ccbc-4701-af8e-53df92425edb"
+    },
+    {
+     "author": "NightlyLeagueUpdateTaskProcessor",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1797409137631,
+      "platform": "lm-processor",
+      "source": "NightlyLeagueUpdateTaskProcessor"
+     },
+     "date": 1797409137631,
+     "for": 1,
+     "from": 0,
+     "id": "52f9904b-b02c-4a1c-880d-a2a049fd1b67",
+     "isAlternateFormat": false,
+     "isDeleted": false,
+     "isEdited": false,
+     "messageTypeId": 180,
+     "targetId": 4600981,
+     "to": 6,
+     "topicId": "4dd4174e-ccbc-4701-af8e-53df92425edb"
+    }
+   ],
+   "totalMessageCount": 2,
+   "type": "ACTIVITY_TRANSACTIONS"
+  },
   {
    "author": "{AE605078-7504-480B-8D53-171A63D35E74}",
    "creationInfo": {
@@ -5759,249 +6280,6 @@
      "targetId": 3055899,
      "to": 1,
      "topicId": "152f103d-9eca-4805-a0d6-b63939f0128c"
-    }
-   ],
-   "totalMessageCount": 2,
-   "type": "ACTIVITY_TRANSACTIONS"
-  },
-  {
-   "author": "{E73EB71B-EF02-4EE2-991F-917A7F582B9B}",
-   "creationInfo": {
-    "clientAddress": null,
-    "date": 1791726583453,
-    "platform": "espn-fantasy-app-ios",
-    "source": "{E73EB71B-EF02-4EE2-991F-917A7F582B9B}"
-   },
-   "date": 1791726583453,
-   "dateEdited": 1791726583453,
-   "id": "ca6daa68-6530-4285-b9b4-0986f3404f8d",
-   "isDeleted": false,
-   "isEdited": true,
-   "lastUpdateInfo": {
-    "clientAddress": null,
-    "date": 1791726583453,
-    "platform": "espn-fantasy-app-ios",
-    "source": "{E73EB71B-EF02-4EE2-991F-917A7F582B9B}"
-   },
-   "messages": [
-    {
-     "author": "{E73EB71B-EF02-4EE2-991F-917A7F582B9B}",
-     "creationInfo": {
-      "clientAddress": null,
-      "date": 1791726583453,
-      "platform": "espn-fantasy-app-ios",
-      "source": "{E73EB71B-EF02-4EE2-991F-917A7F582B9B}"
-     },
-     "date": 1791726583453,
-     "id": "c70466f4-0e2e-4da3-9f79-d838a71ea5d0",
-     "isAlternateFormat": false,
-     "isDeleted": false,
-     "isEdited": false,
-     "messageTypeId": 179,
-     "targetId": -16012,
-     "to": 8,
-     "topicId": "ca6daa68-6530-4285-b9b4-0986f3404f8d"
-    },
-    {
-     "author": "{E73EB71B-EF02-4EE2-991F-917A7F582B9B}",
-     "creationInfo": {
-      "clientAddress": null,
-      "date": 1791726583453,
-      "platform": "espn-fantasy-app-ios",
-      "source": "{E73EB71B-EF02-4EE2-991F-917A7F582B9B}"
-     },
-     "date": 1791726583453,
-     "id": "7aaea65c-c8da-475d-a1ec-c5fd8a2bdf5f",
-     "isAlternateFormat": false,
-     "isDeleted": false,
-     "isEdited": false,
-     "messageTypeId": 178,
-     "targetId": -16028,
-     "to": 8,
-     "topicId": "ca6daa68-6530-4285-b9b4-0986f3404f8d"
-    }
-   ],
-   "totalMessageCount": 2,
-   "type": "ACTIVITY_TRANSACTIONS"
-  },
-  {
-   "author": "{E73EB71B-EF02-4EE2-991F-917A7F582B9B}",
-   "creationInfo": {
-    "clientAddress": null,
-    "date": 1791726562206,
-    "platform": "espn-fantasy-app-ios",
-    "source": "{E73EB71B-EF02-4EE2-991F-917A7F582B9B}"
-   },
-   "date": 1791726562206,
-   "dateEdited": 1791726562206,
-   "id": "8aafbd52-2b91-4e26-bc14-13b3f3fd326d",
-   "isDeleted": false,
-   "isEdited": true,
-   "lastUpdateInfo": {
-    "clientAddress": null,
-    "date": 1791726562206,
-    "platform": "espn-fantasy-app-ios",
-    "source": "{E73EB71B-EF02-4EE2-991F-917A7F582B9B}"
-   },
-   "messages": [
-    {
-     "author": "{E73EB71B-EF02-4EE2-991F-917A7F582B9B}",
-     "creationInfo": {
-      "clientAddress": null,
-      "date": 1791726562206,
-      "platform": "espn-fantasy-app-ios",
-      "source": "{E73EB71B-EF02-4EE2-991F-917A7F582B9B}"
-     },
-     "date": 1791726562206,
-     "id": "74e757e1-1863-4351-aa9f-61ed4fef6f72",
-     "isAlternateFormat": false,
-     "isDeleted": false,
-     "isEdited": false,
-     "messageTypeId": 178,
-     "targetId": 2578570,
-     "to": 8,
-     "topicId": "8aafbd52-2b91-4e26-bc14-13b3f3fd326d"
-    },
-    {
-     "author": "{E73EB71B-EF02-4EE2-991F-917A7F582B9B}",
-     "creationInfo": {
-      "clientAddress": null,
-      "date": 1791726562206,
-      "platform": "espn-fantasy-app-ios",
-      "source": "{E73EB71B-EF02-4EE2-991F-917A7F582B9B}"
-     },
-     "date": 1791726562206,
-     "id": "6203f1d9-8d6c-43e2-82b0-49cda29a794e",
-     "isAlternateFormat": false,
-     "isDeleted": false,
-     "isEdited": false,
-     "messageTypeId": 179,
-     "targetId": 4360248,
-     "to": 8,
-     "topicId": "8aafbd52-2b91-4e26-bc14-13b3f3fd326d"
-    }
-   ],
-   "totalMessageCount": 2,
-   "type": "ACTIVITY_TRANSACTIONS"
-  },
-  {
-   "author": "{B2692455-0D5F-4C67-A717-14E57191F86F}",
-   "creationInfo": {
-    "clientAddress": null,
-    "date": 1791575467889,
-    "platform": "espn-fantasy-app-ios",
-    "source": "{B2692455-0D5F-4C67-A717-14E57191F86F}"
-   },
-   "date": 1791575467889,
-   "dateEdited": 1791575467889,
-   "id": "b017095d-4434-4177-a3f2-fe9938a61040",
-   "isDeleted": false,
-   "isEdited": true,
-   "lastUpdateInfo": {
-    "clientAddress": null,
-    "date": 1791575467889,
-    "platform": "espn-fantasy-app-ios",
-    "source": "{B2692455-0D5F-4C67-A717-14E57191F86F}"
-   },
-   "messages": [
-    {
-     "author": "{B2692455-0D5F-4C67-A717-14E57191F86F}",
-     "creationInfo": {
-      "clientAddress": null,
-      "date": 1791575467889,
-      "platform": "espn-fantasy-app-ios",
-      "source": "{B2692455-0D5F-4C67-A717-14E57191F86F}"
-     },
-     "date": 1791575467889,
-     "id": "bee51cb2-43c5-4636-889d-36e4683230d1",
-     "isAlternateFormat": false,
-     "isDeleted": false,
-     "isEdited": false,
-     "messageTypeId": 178,
-     "targetId": -16020,
-     "to": 2,
-     "topicId": "b017095d-4434-4177-a3f2-fe9938a61040"
-    },
-    {
-     "author": "{B2692455-0D5F-4C67-A717-14E57191F86F}",
-     "creationInfo": {
-      "clientAddress": null,
-      "date": 1791575467889,
-      "platform": "espn-fantasy-app-ios",
-      "source": "{B2692455-0D5F-4C67-A717-14E57191F86F}"
-     },
-     "date": 1791575467889,
-     "id": "f0a77f47-9190-4b75-88ca-8ff21aa9db46",
-     "isAlternateFormat": false,
-     "isDeleted": false,
-     "isEdited": false,
-     "messageTypeId": 179,
-     "targetId": -16014,
-     "to": 2,
-     "topicId": "b017095d-4434-4177-a3f2-fe9938a61040"
-    }
-   ],
-   "totalMessageCount": 2,
-   "type": "ACTIVITY_TRANSACTIONS"
-  },
-  {
-   "author": "NightlyLeagueUpdateTaskProcessor",
-   "creationInfo": {
-    "clientAddress": null,
-    "date": 1791531197057,
-    "platform": "lm-processor",
-    "source": "NightlyLeagueUpdateTaskProcessor"
-   },
-   "date": 1791531197057,
-   "dateEdited": 1791531197057,
-   "for": 1,
-   "id": "d8741563-61ca-40aa-9d79-5b91559120dd",
-   "isDeleted": false,
-   "isEdited": true,
-   "lastUpdateInfo": {
-    "clientAddress": null,
-    "date": 1791531197057,
-    "platform": "lm-processor",
-    "source": "NightlyLeagueUpdateTaskProcessor"
-   },
-   "messages": [
-    {
-     "author": "NightlyLeagueUpdateTaskProcessor",
-     "creationInfo": {
-      "clientAddress": null,
-      "date": 1791531197057,
-      "platform": "lm-processor",
-      "source": "NightlyLeagueUpdateTaskProcessor"
-     },
-     "date": 1791531197057,
-     "for": 1,
-     "from": 0,
-     "id": "0e6bc6b2-ddfc-4701-b00f-20ffd0ba13ba",
-     "isAlternateFormat": false,
-     "isDeleted": false,
-     "isEdited": false,
-     "messageTypeId": 180,
-     "targetId": 3054850,
-     "to": 5,
-     "topicId": "d8741563-61ca-40aa-9d79-5b91559120dd"
-    },
-    {
-     "author": "NightlyLeagueUpdateTaskProcessor",
-     "creationInfo": {
-      "clientAddress": null,
-      "date": 1791531197057,
-      "platform": "lm-processor",
-      "source": "NightlyLeagueUpdateTaskProcessor"
-     },
-     "date": 1791531197057,
-     "id": "981cf2bd-625c-4a5f-bc90-7f6408bc8174",
-     "isAlternateFormat": false,
-     "isDeleted": false,
-     "isEdited": false,
-     "messageTypeId": 181,
-     "targetId": 4682745,
-     "to": 5,
-     "topicId": "d8741563-61ca-40aa-9d79-5b91559120dd"
     }
    ],
    "totalMessageCount": 2,

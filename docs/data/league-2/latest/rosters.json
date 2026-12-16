@@ -89,7 +89,7 @@
    "pos": "RB",
    "proTeamId": 3,
    "lineupSlot": "RB",
-   "injuryStatus": "QUESTIONABLE",
+   "injuryStatus": "ACTIVE",
    "active": true,
    "acquisitionType": "DRAFT",
    "acquisitionDate": 1788128466286,
@@ -881,28 +881,6 @@
    "status": "NORMAL"
   },
   {
-   "playerId": 4832800,
-   "name": "Denzel Boston",
-   "pos": "WR",
-   "proTeamId": 5,
-   "lineupSlot": "BE",
-   "injuryStatus": "QUESTIONABLE",
-   "active": true,
-   "acquisitionType": "ADD",
-   "acquisitionDate": 1790163547465,
-   "eligibleSlots": [
-    25,
-    "RB/WR",
-    "WR",
-    "WR/TE",
-    "FLEX",
-    "OP",
-    "BE",
-    "IR"
-   ],
-   "status": "NORMAL"
-  },
-  {
    "playerId": -16007,
    "name": "Broncos D/ST",
    "pos": "D/ST",
@@ -914,24 +892,6 @@
    "acquisitionDate": 1796198618200,
    "eligibleSlots": [
     "D/ST",
-    "BE",
-    "IR"
-   ],
-   "status": "NORMAL"
-  },
-  {
-   "playerId": 4360698,
-   "name": "Joe Milton III",
-   "pos": "QB",
-   "proTeamId": 21,
-   "lineupSlot": "QB",
-   "injuryStatus": "ACTIVE",
-   "active": true,
-   "acquisitionType": "ADD",
-   "acquisitionDate": 1796803516310,
-   "eligibleSlots": [
-    "QB",
-    "OP",
     "BE",
     "IR"
    ],
@@ -984,6 +944,44 @@
    "active": true,
    "acquisitionType": "ADD",
    "acquisitionDate": 1797175855914,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4429084,
+   "name": "Anthony Richardson Sr.",
+   "pos": "QB",
+   "proTeamId": 11,
+   "lineupSlot": "QB",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1797409137547,
+   "eligibleSlots": [
+    "QB",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4430871,
+   "name": "Sean Tucker",
+   "pos": "RB",
+   "proTeamId": 27,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1797409137548,
    "eligibleSlots": [
     "RB",
     "RB/WR",
@@ -1969,17 +1967,16 @@
    "status": "NORMAL"
   },
   {
-   "playerId": 4879194,
-   "name": "Josh Cameron",
+   "playerId": 4600981,
+   "name": "Pat Bryant",
    "pos": "WR",
-   "proTeamId": 30,
+   "proTeamId": 7,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
    "active": true,
    "acquisitionType": "ADD",
-   "acquisitionDate": 1797135834541,
+   "acquisitionDate": 1797409137547,
    "eligibleSlots": [
-    25,
     "RB/WR",
     "WR",
     "WR/TE",
@@ -2314,7 +2311,7 @@
    "name": "Jahmyr Gibbs",
    "pos": "RB",
    "proTeamId": 8,
-   "lineupSlot": "BE",
+   "lineupSlot": "RB",
    "injuryStatus": "QUESTIONABLE",
    "active": true,
    "acquisitionType": "DRAFT",
@@ -2375,7 +2372,7 @@
    "name": "Breece Hall",
    "pos": "RB",
    "proTeamId": 20,
-   "lineupSlot": "RB",
+   "lineupSlot": "FLEX",
    "injuryStatus": "ACTIVE",
    "active": true,
    "acquisitionType": "DRAFT",
@@ -2435,7 +2432,7 @@
    "pos": "TE",
    "proTeamId": 21,
    "lineupSlot": "BE",
-   "injuryStatus": "DOUBTFUL",
+   "injuryStatus": "QUESTIONABLE",
    "active": true,
    "acquisitionType": "DRAFT",
    "acquisitionDate": 1788128466286,
@@ -2567,23 +2564,6 @@
    "status": "NORMAL"
   },
   {
-   "playerId": -16004,
-   "name": "Bengals D/ST",
-   "pos": "D/ST",
-   "proTeamId": 4,
-   "lineupSlot": "D/ST",
-   "injuryStatus": null,
-   "active": true,
-   "acquisitionType": "ADD",
-   "acquisitionDate": 1793211580947,
-   "eligibleSlots": [
-    "D/ST",
-    "BE",
-    "IR"
-   ],
-   "status": "NORMAL"
-  },
-  {
    "playerId": 4597500,
    "name": "Adonai Mitchell",
    "pos": "WR",
@@ -2609,7 +2589,7 @@
    "name": "Jaylen Waddle",
    "pos": "WR",
    "proTeamId": 7,
-   "lineupSlot": "FLEX",
+   "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
    "active": true,
    "acquisitionType": "ADD",
@@ -2640,6 +2620,23 @@
     "TE",
     "FLEX",
     "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": -16025,
+   "name": "49ers D/ST",
+   "pos": "D/ST",
+   "proTeamId": 25,
+   "lineupSlot": "D/ST",
+   "injuryStatus": null,
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1797409137547,
+   "eligibleSlots": [
+    "D/ST",
     "BE",
     "IR"
    ],
