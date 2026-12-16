@@ -307,7 +307,7 @@
      "name": "Jaguars D/ST",
      "playerId": -16030,
      "proTeamId": 30,
-     "slot": "D/ST",
+     "slot": "BE",
      "points": 0.0
     },
     {
@@ -363,7 +363,7 @@
      "name": "Buccaneers D/ST",
      "playerId": -16027,
      "proTeamId": 27,
-     "slot": "BE",
+     "slot": "D/ST",
      "points": 0.0
     }
    ]
@@ -436,7 +436,7 @@
      "name": "Tyler Warren",
      "playerId": 4431459,
      "proTeamId": 11,
-     "slot": "BE",
+     "slot": "TE",
      "points": 0.0
     },
     {
@@ -471,7 +471,7 @@
      "name": "Cade Otton",
      "playerId": 4243331,
      "proTeamId": 27,
-     "slot": "TE",
+     "slot": "BE",
      "points": 0.0
     },
     {
@@ -482,9 +482,9 @@
      "points": 0.0
     },
     {
-     "name": "J.K. Dobbins",
-     "playerId": 4241985,
-     "proTeamId": 30,
+     "name": "Ted Hurst III",
+     "playerId": 5220680,
+     "proTeamId": 27,
      "slot": "BE",
      "points": 0.0
     }
@@ -534,7 +534,7 @@
      "name": "Vikings D/ST",
      "playerId": -16016,
      "proTeamId": 16,
-     "slot": "D/ST",
+     "slot": "BE",
      "points": 0.0
     },
     {
@@ -594,17 +594,17 @@
      "points": 0.0
     },
     {
-     "name": "Jaylen Wright",
-     "playerId": 4682745,
-     "proTeamId": 15,
-     "slot": "BE",
-     "points": 0.0
-    },
-    {
      "name": "Sean Tucker",
      "playerId": 4430871,
      "proTeamId": 27,
      "slot": "BE",
+     "points": 0.0
+    },
+    {
+     "name": "Jets D/ST",
+     "playerId": -16020,
+     "proTeamId": 20,
+     "slot": "D/ST",
      "points": 0.0
     }
    ]
@@ -883,7 +883,7 @@
      "name": "Aaron Jones Sr.",
      "playerId": 3042519,
      "proTeamId": 16,
-     "slot": "RB",
+     "slot": "BE",
      "points": 0.0
     },
     {
@@ -904,7 +904,7 @@
      "name": "Caleb Douglas",
      "playerId": 4869645,
      "proTeamId": 15,
-     "slot": "BE",
+     "slot": "FLEX",
      "points": 0.0
     },
     {
@@ -953,14 +953,14 @@
      "name": "Chase Brown",
      "playerId": 4362238,
      "proTeamId": 4,
-     "slot": "FLEX",
+     "slot": "RB",
      "points": 0.0
     },
     {
      "name": "Jordan Love",
      "playerId": 4036378,
      "proTeamId": 9,
-     "slot": "BE",
+     "slot": "QB",
      "points": 0.0
     },
     {
@@ -974,7 +974,7 @@
      "name": "Cam Ward",
      "playerId": 4688380,
      "proTeamId": 10,
-     "slot": "QB",
+     "slot": "BE",
      "points": 0.0
     },
     {
