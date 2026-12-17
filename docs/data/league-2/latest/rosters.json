@@ -881,23 +881,6 @@
    "status": "NORMAL"
   },
   {
-   "playerId": -16007,
-   "name": "Broncos D/ST",
-   "pos": "D/ST",
-   "proTeamId": 7,
-   "lineupSlot": "D/ST",
-   "injuryStatus": null,
-   "active": true,
-   "acquisitionType": "ADD",
-   "acquisitionDate": 1796198618200,
-   "eligibleSlots": [
-    "D/ST",
-    "BE",
-    "IR"
-   ],
-   "status": "NORMAL"
-  },
-  {
    "playerId": 4571557,
    "name": "Spencer Shrader",
    "pos": "K",
@@ -987,6 +970,23 @@
     "RB/WR",
     "FLEX",
     "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": -16012,
+   "name": "Chiefs D/ST",
+   "pos": "D/ST",
+   "proTeamId": 12,
+   "lineupSlot": "D/ST",
+   "injuryStatus": null,
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1797520998498,
+   "eligibleSlots": [
+    "D/ST",
     "BE",
     "IR"
    ],

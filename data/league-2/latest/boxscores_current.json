@@ -454,13 +454,6 @@
      "points": 0.0
     },
     {
-     "name": "Broncos D/ST",
-     "playerId": -16007,
-     "proTeamId": 7,
-     "slot": "D/ST",
-     "points": 0.0
-    },
-    {
      "name": "Spencer Shrader",
      "playerId": 4571557,
      "proTeamId": 11,
@@ -493,6 +486,13 @@
      "playerId": 4430871,
      "proTeamId": 27,
      "slot": "FLEX",
+     "points": 0.0
+    },
+    {
+     "name": "Chiefs D/ST",
+     "playerId": -16012,
+     "proTeamId": 12,
+     "slot": "D/ST",
      "points": 0.0
     }
    ]
