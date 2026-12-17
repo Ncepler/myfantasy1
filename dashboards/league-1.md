@@ -1,42 +1,43 @@
 **[League 1 (Noah Cepler)](league-1.md) · [League 2 (Fresca)](league-2.md)**
 
-# League 1: Noah Cepler (6-7, seed 9 of 12)
+# League 1: Noah Cepler (6-8, eliminated)
 
-_Monday recap. ESPN data from 2026-12-14 19:10 UTC (2:10 PM ET). Full reasoning: [report](../reports/league-1/2026-12-14-monday.md)._
+_Thursday, week 15. ESPN data from 2026-12-17 17:55 UTC. [Report](../reports/league-1/2026-12-17-thursday.md)._
 
-## Right now (week 14, final regular-season week)
-**Down 102.4 to 116.0 vs Chuck.** I have Lawrence and Warren tonight; he has Metcalf. **About 65% I win.**
+## Season over
+Lost week 14 to Chuck (102.4 to 116.0) and missed the playoffs. Week 15 is a consolation game vs Chuck with no stakes.
 
-## Playoff odds: about 1% (model)
-Even with a win, I need **49+ combined from Lawrence and Warren** to pass LosPollosTv on points. Realistically out.
-
-## Start/Sit
-Week 14 lineup is locked. Next week depends on final standings.
+## Start/Sit, week 15 (consolation)
+| Slot | Player | Proj | Conf |
+|---|---|---|---|
+| QB | Lawrence | 16.9 | Med |
+| RB | Warren | 14.5 | Med |
+| RB | Skattebo/Mason | 9.9/8.9 | Toss-up |
+| WR | St. Brown | 17.8 | High |
+| WR | Flowers | 13.9 | Med |
+| TE | Likely | 12.4 | Med |
+| FLEX | LaPorta | 9.7 | Med |
+| K | Dicker | 8.7 | Low |
+| D/ST | Seahawks | 9.3 | Low |
 
 ## Waiver targets
-None now.
+None.
 
 ## Trade ideas
-Trade deadline passed (Dec 9).
+Trade deadline passed.
 
-## League activity (since Dec 7)
-- My Dec 10 trade with Chin Mole (Prescott + Likely) was reversed on Dec 11
-- Adds: Bo Nix (Jonah), Pacheco (Jamarican), Shedeur Sanders (Chin Mole), Pat Bryant (LosPollos)
-
-## Standings (before week 14 is final)
+## Final standings
 | # | Team | W-L | PF |
 |---|---|---|---|
-| 1 | Jonah And Friends | 9-4 | 1620 |
-| 2 | Jamarican Ninja Warrior | 9-4 | 1567 |
-| 3 | Blake Corum | 8-5 | 1517 |
-| 4 | LosPollosTv | 7-6 | 1505 |
-| 5 | East Hills Dynasty | 7-6 | 1494 |
-| 6 | Keenan's Happy Hour | 7-6 | 1464 |
-| 7 | Noah's Nifty Team | 6-7 | 1510 |
-| 8 | Chin Mole ("5") | 6-7 | 1480 |
-| **9** | **Noah Cepler** | 6-7 | 1471 |
-| 10 | Mix' and Cook | 5-8 | 1500 |
-| 11 | Garr Bears | 5-8 | 1491 |
-| 12 | Chuck | 3-10 | 1377 |
-
-Week 14 so far: Chin Mole, East Hills, Garr Bears and Mix' and Cook won. Blake Corum leads Noah's Nifty.
+| 1 | Jonah And Friends (bye) | 9-5 | 1716 |
+| 2 | Jamarican (bye) | 9-5 | 1661 |
+| 3 | Blake Corum | 8-6 | 1640 |
+| 4 | East Hills Dynasty | 8-6 | 1634 |
+| 5 | Noah's Nifty Team | 7-7 | 1643 |
+| 6 | Chin Mole ("5") | 7-7 | 1641 |
+| 7 | LosPollosTv | 7-7 | 1623 |
+| 8 | Keenan's Happy Hour | 7-7 | 1570 |
+| 9 | Garr Bears | 6-8 | 1649 |
+| 10 | Mix' and Cook | 6-8 | 1618 |
+| **11** | **Noah Cepler** | 6-8 | 1590 |
+| 12 | Chuck | 4-10 | 1505 |
