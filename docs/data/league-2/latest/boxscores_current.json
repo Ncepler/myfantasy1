@@ -374,7 +374,7 @@
   "home": {
    "teamId": 3,
    "totalPoints": 0.0,
-   "liveTotal": 13.8,
+   "liveTotal": 21.2,
    "lineup": [
     {
      "name": "Amon-Ra St. Brown",
@@ -444,7 +444,7 @@
      "playerId": 4426385,
      "proTeamId": 26,
      "slot": "RB",
-     "points": 0.0
+     "points": 7.4
     },
     {
      "name": "Deebo Samuel Sr.",
@@ -500,21 +500,21 @@
   "away": {
    "teamId": 6,
    "totalPoints": 0.0,
-   "liveTotal": 0,
+   "liveTotal": 9.0,
    "lineup": [
     {
      "name": "Jaxon Smith-Njigba",
      "playerId": 4430878,
      "proTeamId": 26,
      "slot": "WR",
-     "points": 0.0
+     "points": 9.0
     },
     {
      "name": "Saquon Barkley",
      "playerId": 3929630,
      "proTeamId": 21,
      "slot": "BE",
-     "points": 0.0
+     "points": 7.6000000000000005
     },
     {
      "name": "Jeremiyah Love",
@@ -629,7 +629,7 @@
   "home": {
    "teamId": 10,
    "totalPoints": 0.0,
-   "liveTotal": 28.2,
+   "liveTotal": 44.5,
    "lineup": [
     {
      "name": "Christian McCaffrey",
@@ -657,7 +657,7 @@
      "playerId": 4241478,
      "proTeamId": 21,
      "slot": "FLEX",
-     "points": 0.0
+     "points": 16.3
     },
     {
      "name": "Drake Maye",
@@ -758,7 +758,7 @@
   "home": {
    "teamId": 2,
    "totalPoints": 0.0,
-   "liveTotal": 0,
+   "liveTotal": 6.3,
    "lineup": [
     {
      "name": "Ashton Jeanty",
@@ -863,7 +863,7 @@
      "playerId": 4576297,
      "proTeamId": 26,
      "slot": "TE",
-     "points": 0.0
+     "points": 6.3
     },
     {
      "name": "Sione Vaki",
@@ -897,7 +897,7 @@
      "name": "George Pickens",
      "playerId": 4426354,
      "proTeamId": 6,
-     "slot": "BE",
+     "slot": "WR",
      "points": 0.0
     },
     {
@@ -995,7 +995,7 @@
      "name": "Malachi Fields",
      "playerId": 4682648,
      "proTeamId": 19,
-     "slot": "WR",
+     "slot": "BE",
      "points": 0.0
     }
    ]
@@ -1006,7 +1006,7 @@
   "home": {
    "teamId": 1,
    "totalPoints": 0.0,
-   "liveTotal": 22.44,
+   "liveTotal": 28.44,
    "lineup": [
     {
      "name": "Ja'Marr Chase",
@@ -1104,7 +1104,7 @@
      "playerId": -16026,
      "proTeamId": 26,
      "slot": "D/ST",
-     "points": 0.0
+     "points": 6.0
     },
     {
      "name": "Courtland Sutton",
