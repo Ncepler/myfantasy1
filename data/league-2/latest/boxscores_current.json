@@ -4,7 +4,7 @@
   "home": {
    "teamId": 7,
    "totalPoints": 0.0,
-   "liveTotal": 0,
+   "liveTotal": -1.0,
    "lineup": [
     {
      "name": "Bijan Robinson",
@@ -116,7 +116,7 @@
      "playerId": -16002,
      "proTeamId": 2,
      "slot": "D/ST",
-     "points": 0.0
+     "points": -1.0
     }
    ]
   }
@@ -126,7 +126,7 @@
   "home": {
    "teamId": 4,
    "totalPoints": 0.0,
-   "liveTotal": 8.6,
+   "liveTotal": 29.8,
    "lineup": [
     {
      "name": "Jonathan Taylor",
@@ -175,7 +175,7 @@
      "playerId": 4685278,
      "proTeamId": 3,
      "slot": "WR",
-     "points": 0.0
+     "points": 21.200000000000003
     },
     {
      "name": "Sam LaPorta",
@@ -210,7 +210,7 @@
      "playerId": 4385690,
      "proTeamId": 2,
      "slot": "BE",
-     "points": 0.0
+     "points": 1.6
     },
     {
      "name": "Brock Purdy",
@@ -245,7 +245,7 @@
   "away": {
    "teamId": 8,
    "totalPoints": 0.0,
-   "liveTotal": 8.0,
+   "liveTotal": 43.54,
    "lineup": [
     {
      "name": "Jahmyr Gibbs",
@@ -287,7 +287,7 @@
      "playerId": 4431611,
      "proTeamId": 3,
      "slot": "QB",
-     "points": 0.0
+     "points": 32.540000000000006
     },
     {
      "name": "Dallas Goedert",
@@ -315,7 +315,7 @@
      "playerId": 17427,
      "proTeamId": 3,
      "slot": "K",
-     "points": 0.0
+     "points": 3.0
     },
     {
      "name": "Jacoby Brissett",
@@ -374,7 +374,7 @@
   "home": {
    "teamId": 3,
    "totalPoints": 0.0,
-   "liveTotal": 21.2,
+   "liveTotal": 21.5,
    "lineup": [
     {
      "name": "Amon-Ra St. Brown",
@@ -416,14 +416,14 @@
      "playerId": 3915416,
      "proTeamId": 2,
      "slot": "BE",
-     "points": 0.0
+     "points": 29.3
     },
     {
      "name": "Rome Odunze",
      "playerId": 4431299,
      "proTeamId": 3,
      "slot": "BE",
-     "points": 0.0
+     "points": 15.200000000000001
     },
     {
      "name": "George Kittle",
@@ -444,7 +444,7 @@
      "playerId": 4426385,
      "proTeamId": 26,
      "slot": "RB",
-     "points": 7.4
+     "points": 7.7
     },
     {
      "name": "Deebo Samuel Sr.",
@@ -472,7 +472,7 @@
      "playerId": 4608686,
      "proTeamId": 3,
      "slot": "BE",
-     "points": 0.0
+     "points": 12.9
     },
     {
      "name": "Anthony Richardson Sr.",
@@ -500,14 +500,14 @@
   "away": {
    "teamId": 6,
    "totalPoints": 0.0,
-   "liveTotal": 9.0,
+   "liveTotal": 17.5,
    "lineup": [
     {
      "name": "Jaxon Smith-Njigba",
      "playerId": 4430878,
      "proTeamId": 26,
      "slot": "WR",
-     "points": 9.0
+     "points": 17.5
     },
     {
      "name": "Saquon Barkley",
@@ -629,7 +629,7 @@
   "home": {
    "teamId": 10,
    "totalPoints": 0.0,
-   "liveTotal": 44.5,
+   "liveTotal": 57.1,
    "lineup": [
     {
      "name": "Christian McCaffrey",
@@ -657,7 +657,7 @@
      "playerId": 4241478,
      "proTeamId": 21,
      "slot": "FLEX",
-     "points": 16.3
+     "points": 19.9
     },
     {
      "name": "Drake Maye",
@@ -692,7 +692,7 @@
      "playerId": 4373678,
      "proTeamId": 2,
      "slot": "BE",
-     "points": 0.0
+     "points": 25.0
     },
     {
      "name": "Jared Goff",
@@ -727,7 +727,7 @@
      "playerId": 3917232,
      "proTeamId": 2,
      "slot": "K",
-     "points": 0.0
+     "points": 9.0
     },
     {
      "name": "T.J. Hockenson",
@@ -758,7 +758,7 @@
   "home": {
    "teamId": 2,
    "totalPoints": 0.0,
-   "liveTotal": 6.3,
+   "liveTotal": 8.0,
    "lineup": [
     {
      "name": "Ashton Jeanty",
@@ -863,7 +863,7 @@
      "playerId": 4576297,
      "proTeamId": 26,
      "slot": "TE",
-     "points": 6.3
+     "points": 8.0
     },
     {
      "name": "Sione Vaki",
@@ -1006,7 +1006,7 @@
   "home": {
    "teamId": 1,
    "totalPoints": 0.0,
-   "liveTotal": 28.44,
+   "liveTotal": 44.94,
    "lineup": [
     {
      "name": "Ja'Marr Chase",
@@ -1041,7 +1041,7 @@
      "playerId": 4259545,
      "proTeamId": 3,
      "slot": "RB",
-     "points": 0.0
+     "points": 16.5
     },
     {
      "name": "David Montgomery",
@@ -1132,14 +1132,14 @@
   "away": {
    "teamId": 9,
    "totalPoints": 0.0,
-   "liveTotal": 15.6,
+   "liveTotal": 59.64,
    "lineup": [
     {
      "name": "James Cook III",
      "playerId": 4379399,
      "proTeamId": 2,
      "slot": "RB",
-     "points": 0.0
+     "points": 11.5
     },
     {
      "name": "CeeDee Lamb",
@@ -1160,7 +1160,7 @@
      "playerId": 3918298,
      "proTeamId": 2,
      "slot": "QB",
-     "points": 0.0
+     "points": 32.54
     },
     {
      "name": "Bhayshul Tuten",

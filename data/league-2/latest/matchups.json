@@ -1337,7 +1337,7 @@
    "teamId": 7,
    "totalPoints": 0.0,
    "pointsByScoringPeriod": {
-    "15": 0.0
+    "15": -1.0
    }
   }
  },
@@ -1349,14 +1349,14 @@
    "teamId": 4,
    "totalPoints": 0.0,
    "pointsByScoringPeriod": {
-    "15": 8.6
+    "15": 29.8
    }
   },
   "away": {
    "teamId": 8,
    "totalPoints": 0.0,
    "pointsByScoringPeriod": {
-    "15": 8.0
+    "15": 43.54
    }
   }
  },
@@ -1368,14 +1368,14 @@
    "teamId": 3,
    "totalPoints": 0.0,
    "pointsByScoringPeriod": {
-    "15": 21.2
+    "15": 21.5
    }
   },
   "away": {
    "teamId": 6,
    "totalPoints": 0.0,
    "pointsByScoringPeriod": {
-    "15": 9.0
+    "15": 17.5
    }
   }
  },
@@ -1387,7 +1387,7 @@
    "teamId": 10,
    "totalPoints": 0.0,
    "pointsByScoringPeriod": {
-    "15": 44.5
+    "15": 57.1
    }
   }
  },
@@ -1399,7 +1399,7 @@
    "teamId": 2,
    "totalPoints": 0.0,
    "pointsByScoringPeriod": {
-    "15": 6.3
+    "15": 8.0
    }
   },
   "away": {
@@ -1418,14 +1418,14 @@
    "teamId": 1,
    "totalPoints": 0.0,
    "pointsByScoringPeriod": {
-    "15": 28.44
+    "15": 44.94
    }
   },
   "away": {
    "teamId": 9,
    "totalPoints": 0.0,
    "pointsByScoringPeriod": {
-    "15": 15.6
+    "15": 59.64
    }
   }
  }
