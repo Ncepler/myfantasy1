@@ -4,6 +4,8 @@
 
 _Thursday, week 15. ESPN data from 2026-12-17 17:55 UTC. [Report](../reports/league-1/2026-12-17-thursday.md)._
 
+> Lawrence is OUT (ESPN); Prescott is already starting. [Saturday note](../reports/league-1/2026-12-19-saturday.md)
+
 ## Season over
 Lost week 14 to Chuck (102.4 to 116.0) and missed the playoffs. Week 15 is a consolation game vs Chuck with no stakes.
 

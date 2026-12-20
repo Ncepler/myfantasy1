@@ -4,6 +4,8 @@
 
 _Thursday, week 15. ESPN data from 2026-12-17 17:55 UTC. [Report](../reports/league-2/2026-12-17-thursday.md)._
 
+> **Lawrence is OUT (ESPN, Sat Dec 19).** Reason unverified. For the week-16 semifinal: add QB **Bo Nix** (free agent), drop Rachaad White; Stafford is the backup. [Saturday note](../reports/league-2/2026-12-19-saturday.md)
+
 ## Week 15: bye
 No game this week. The semifinal is week 16 against a winner of:
 - Jaron vs Baby Back Gibbs
