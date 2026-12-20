@@ -859,6 +859,43 @@
   {
    "bidAmount": 0,
    "executionType": "EXECUTE",
+   "id": "4e6686e0-62cb-45df-a6e0-ba60dfe58613",
+   "isActingAsTeamOwner": false,
+   "isLeagueManager": false,
+   "isPending": false,
+   "items": [
+    {
+     "fromLineupSlotId": 20,
+     "fromTeamId": 0,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": 4431459,
+     "toLineupSlotId": 6,
+     "toTeamId": 0,
+     "type": "LINEUP"
+    },
+    {
+     "fromLineupSlotId": 6,
+     "fromTeamId": 0,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": 4243331,
+     "toLineupSlotId": 20,
+     "toTeamId": 0,
+     "type": "LINEUP"
+    }
+   ],
+   "memberId": "{AF04ABBF-95D1-4681-A4BD-A8174545307F}",
+   "proposedDate": 1797800839565,
+   "rating": 0,
+   "scoringPeriodId": 16,
+   "status": "EXECUTED",
+   "teamId": 1,
+   "type": "FUTURE_ROSTER"
+  },
+  {
+   "bidAmount": 0,
+   "executionType": "EXECUTE",
    "id": "9cd2cf7b-0ba8-478f-b25c-f060715638b7",
    "isActingAsTeamOwner": false,
    "isLeagueManager": false,
@@ -914,6 +951,43 @@
    ],
    "memberId": "{AF04ABBF-95D1-4681-A4BD-A8174545307F}",
    "proposedDate": 1797793653994,
+   "rating": 0,
+   "scoringPeriodId": 16,
+   "status": "EXECUTED",
+   "teamId": 1,
+   "type": "FUTURE_ROSTER"
+  },
+  {
+   "bidAmount": 0,
+   "executionType": "EXECUTE",
+   "id": "bd228fa8-2ac3-444a-bf28-45abeb7c64ee",
+   "isActingAsTeamOwner": false,
+   "isLeagueManager": false,
+   "isPending": false,
+   "items": [
+    {
+     "fromLineupSlotId": 20,
+     "fromTeamId": 0,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": 4688813,
+     "toLineupSlotId": 23,
+     "toTeamId": 0,
+     "type": "LINEUP"
+    },
+    {
+     "fromLineupSlotId": 23,
+     "fromTeamId": 0,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": 4373626,
+     "toLineupSlotId": 20,
+     "toTeamId": 0,
+     "type": "LINEUP"
+    }
+   ],
+   "memberId": "{AF04ABBF-95D1-4681-A4BD-A8174545307F}",
+   "proposedDate": 1797798038555,
    "rating": 0,
    "scoringPeriodId": 16,
    "status": "EXECUTED",

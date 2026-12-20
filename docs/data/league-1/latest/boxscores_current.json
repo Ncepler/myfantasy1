@@ -11,14 +11,14 @@
      "playerId": 4567750,
      "proTeamId": 27,
      "slot": "BE",
-     "points": 1.2
+     "points": 4.1
     },
     {
      "name": "Tee Higgins",
      "playerId": 4239993,
      "proTeamId": 4,
      "slot": "BE",
-     "points": 19.200000000000003
+     "points": 21.6
     },
     {
      "name": "Travis Kelce",
@@ -46,14 +46,14 @@
      "playerId": 4432577,
      "proTeamId": 34,
      "slot": "BE",
-     "points": -0.5599999999999998
+     "points": 8.9
     },
     {
      "name": "Bhayshul Tuten",
      "playerId": 4882093,
      "proTeamId": 30,
      "slot": "BE",
-     "points": 9.8
+     "points": 13.9
     },
     {
      "name": "DeVonta Smith",
@@ -74,14 +74,14 @@
      "playerId": 4880281,
      "proTeamId": 18,
      "slot": "BE",
-     "points": 6.4
+     "points": 7.800000000000001
     },
     {
      "name": "Jonah Coleman",
      "playerId": 4702555,
      "proTeamId": 7,
      "slot": "BE",
-     "points": 0.0
+     "points": 2.3
     },
     {
      "name": "Adonai Mitchell",
@@ -95,7 +95,7 @@
      "playerId": -16007,
      "proTeamId": 7,
      "slot": "BE",
-     "points": 0.0
+     "points": 11.0
     },
     {
      "name": "Mike Washington Jr.",
@@ -109,14 +109,14 @@
      "playerId": 4426338,
      "proTeamId": 7,
      "slot": "BE",
-     "points": 0.0
+     "points": 1.56
     },
     {
      "name": "Ka'imi Fairbairn",
      "playerId": 2971573,
      "proTeamId": 34,
      "slot": "BE",
-     "points": 5.0
+     "points": 6.0
     }
    ]
   }
@@ -126,14 +126,14 @@
   "home": {
    "teamId": 11,
    "totalPoints": 0.0,
-   "liveTotal": 81.68,
+   "liveTotal": 102.1,
    "lineup": [
     {
      "name": "Ashton Jeanty",
      "playerId": 4890973,
      "proTeamId": 13,
      "slot": "FLEX",
-     "points": 0.0
+     "points": 0.8
     },
     {
      "name": "Drake Maye",
@@ -161,7 +161,7 @@
      "playerId": 4685247,
      "proTeamId": 20,
      "slot": "BE",
-     "points": 0.0
+     "points": 1.1
     },
     {
      "name": "Ollie Gordon II",
@@ -175,7 +175,7 @@
      "playerId": 4571557,
      "proTeamId": 11,
      "slot": "K",
-     "points": 1.0
+     "points": 2.0
     },
     {
      "name": "Deebo Samuel Sr.",
@@ -217,49 +217,49 @@
      "playerId": 4883647,
      "proTeamId": 10,
      "slot": "BE",
-     "points": 17.4
+     "points": 19.0
     },
     {
      "name": "Mason Taylor",
      "playerId": 4808766,
      "proTeamId": 20,
      "slot": "TE",
-     "points": 0.0
+     "points": 10.0
     },
     {
      "name": "Steelers D/ST",
      "playerId": -16023,
      "proTeamId": 23,
      "slot": "D/ST",
-     "points": 7.0
+     "points": 10.0
     },
     {
      "name": "Jonnu Smith",
      "playerId": 3054212,
      "proTeamId": 9,
      "slot": "BE",
-     "points": 1.5
+     "points": 3.3
     },
     {
      "name": "Anthony Richardson Sr.",
      "playerId": 4429084,
      "proTeamId": 11,
      "slot": "QB",
-     "points": 10.780000000000001
+     "points": 16.4
     }
    ]
   },
   "away": {
    "teamId": 3,
    "totalPoints": 0.0,
-   "liveTotal": 51.2,
+   "liveTotal": 55.68,
    "lineup": [
     {
      "name": "Javonte Williams",
      "playerId": 4361579,
      "proTeamId": 6,
      "slot": "RB",
-     "points": 0.0
+     "points": 0.6000000000000001
     },
     {
      "name": "Rome Odunze",
@@ -280,21 +280,21 @@
      "playerId": 4870653,
      "proTeamId": 5,
      "slot": "WR",
-     "points": 3.0
+     "points": 5.6
     },
     {
      "name": "Alvin Kamara",
      "playerId": 3054850,
      "proTeamId": 18,
      "slot": "BE",
-     "points": 1.0
+     "points": 1.9000000000000001
     },
     {
      "name": "Cam Little",
      "playerId": 4686361,
      "proTeamId": 30,
      "slot": "K",
-     "points": 8.0
+     "points": 12.0
     },
     {
      "name": "Denzel Boston",
@@ -308,14 +308,14 @@
      "playerId": -16030,
      "proTeamId": 30,
      "slot": "BE",
-     "points": 14.0
+     "points": 13.0
     },
     {
      "name": "Bryce Young",
      "playerId": 4685720,
      "proTeamId": 29,
      "slot": "BE",
-     "points": 18.82
+     "points": 30.5
     },
     {
      "name": "T.J. Hockenson",
@@ -329,7 +329,7 @@
      "playerId": 3043078,
      "proTeamId": 33,
      "slot": "RB",
-     "points": 9.9
+     "points": 13.4
     },
     {
      "name": "Jakobi Meyers",
@@ -350,21 +350,21 @@
      "playerId": 4360635,
      "proTeamId": 28,
      "slot": "BE",
-     "points": 0.0
+     "points": 1.9
     },
     {
      "name": "Baker Mayfield",
      "playerId": 3052587,
      "proTeamId": 27,
      "slot": "QB",
-     "points": 5.1
+     "points": 3.88
     },
     {
      "name": "Buccaneers D/ST",
      "playerId": -16027,
      "proTeamId": 27,
      "slot": "D/ST",
-     "points": 10.0
+     "points": 5.0
     }
    ]
   }
@@ -374,7 +374,7 @@
   "home": {
    "teamId": 1,
    "totalPoints": 0.0,
-   "liveTotal": 80.14,
+   "liveTotal": 109.94,
    "lineup": [
     {
      "name": "Josh Allen",
@@ -388,14 +388,14 @@
      "playerId": 4373626,
      "proTeamId": 22,
      "slot": "FLEX",
-     "points": 0.0
+     "points": 2.5
     },
     {
      "name": "Tank Dell",
      "playerId": 4366031,
      "proTeamId": 34,
      "slot": "BE",
-     "points": 1.8
+     "points": 11.8
     },
     {
      "name": "CeeDee Lamb",
@@ -409,7 +409,7 @@
      "playerId": 4429096,
      "proTeamId": 14,
      "slot": "RB",
-     "points": 0.0
+     "points": 2.6
     },
     {
      "name": "DJ Moore",
@@ -430,21 +430,21 @@
      "playerId": 4038441,
      "proTeamId": 33,
      "slot": "BE",
-     "points": 6.2
+     "points": 13.0
     },
     {
      "name": "Tyler Warren",
      "playerId": 4431459,
      "proTeamId": 11,
      "slot": "TE",
-     "points": 1.5
+     "points": 12.5
     },
     {
      "name": "Josh Jacobs",
      "playerId": 4047365,
      "proTeamId": 9,
      "slot": "RB",
-     "points": 5.800000000000001
+     "points": 17.5
     },
     {
      "name": "Josh Downs",
@@ -458,7 +458,7 @@
      "playerId": -16009,
      "proTeamId": 9,
      "slot": "D/ST",
-     "points": 8.0
+     "points": 10.0
     },
     {
      "name": "Mike Gesicki",
@@ -472,7 +472,7 @@
      "playerId": 4243331,
      "proTeamId": 27,
      "slot": "BE",
-     "points": 2.5
+     "points": 5.2
     },
     {
      "name": "Cairo Santos",
@@ -486,21 +486,21 @@
      "playerId": 5220680,
      "proTeamId": 27,
      "slot": "BE",
-     "points": 1.9000000000000001
+     "points": 3.9000000000000004
     }
    ]
   },
   "away": {
    "teamId": 8,
    "totalPoints": 0.0,
-   "liveTotal": 32.62,
+   "liveTotal": 79.28,
    "lineup": [
     {
      "name": "Jonathan Taylor",
      "playerId": 4242335,
      "proTeamId": 11,
      "slot": "RB",
-     "points": 2.6
+     "points": 9.6
     },
     {
      "name": "Drake London",
@@ -514,21 +514,21 @@
      "playerId": 4427366,
      "proTeamId": 20,
      "slot": "BE",
-     "points": 0.0
+     "points": 4.1000000000000005
     },
     {
      "name": "Jayden Daniels",
      "playerId": 4426348,
      "proTeamId": 28,
      "slot": "QB",
-     "points": 10.620000000000001
+     "points": 13.78
     },
     {
      "name": "Christian Watson",
      "playerId": 4248528,
      "proTeamId": 9,
      "slot": "WR",
-     "points": 3.9000000000000004
+     "points": 17.6
     },
     {
      "name": "Vikings D/ST",
@@ -563,21 +563,21 @@
      "playerId": 3124679,
      "proTeamId": 20,
      "slot": "K",
-     "points": 0.0
+     "points": 1.0
     },
     {
      "name": "Shedeur Sanders",
      "playerId": 4432762,
      "proTeamId": 5,
      "slot": "BE",
-     "points": 3.5000000000000004
+     "points": 4.5200000000000005
     },
     {
      "name": "Jacory Croskey-Merritt",
      "playerId": 4575131,
      "proTeamId": 28,
      "slot": "FLEX",
-     "points": 2.3000000000000003
+     "points": 1.4000000000000004
     },
     {
      "name": "Kyren Williams",
@@ -598,14 +598,14 @@
      "playerId": 4430871,
      "proTeamId": 27,
      "slot": "RB",
-     "points": 11.600000000000001
+     "points": 21.3
     },
     {
      "name": "Jets D/ST",
      "playerId": -16020,
      "proTeamId": 20,
      "slot": "D/ST",
-     "points": 0.0
+     "points": 13.0
     }
    ]
   }
@@ -615,14 +615,14 @@
   "home": {
    "teamId": 10,
    "totalPoints": 0.0,
-   "liveTotal": 50.76,
+   "liveTotal": 82.38,
    "lineup": [
     {
      "name": "Ja'Marr Chase",
      "playerId": 4362628,
      "proTeamId": 4,
      "slot": "WR",
-     "points": 12.3
+     "points": 27.1
     },
     {
      "name": "Trey McBride",
@@ -636,7 +636,7 @@
      "playerId": 4595348,
      "proTeamId": 19,
      "slot": "WR",
-     "points": 3.1
+     "points": 21.4
     },
     {
      "name": "Quinshon Judkins",
@@ -650,7 +650,7 @@
      "playerId": 3915511,
      "proTeamId": 4,
      "slot": "QB",
-     "points": 10.36
+     "points": 16.18
     },
     {
      "name": "Mike Evans",
@@ -685,14 +685,14 @@
      "playerId": 4362619,
      "proTeamId": 30,
      "slot": "BE",
-     "points": 0.8
+     "points": 1.5
     },
     {
      "name": "Austin Ekeler",
      "playerId": 3068267,
      "proTeamId": 28,
      "slot": "RB",
-     "points": 1.8
+     "points": 2.5
     },
     {
      "name": "Chris Boswell",
@@ -713,14 +713,14 @@
      "playerId": -16004,
      "proTeamId": 4,
      "slot": "D/ST",
-     "points": 0.0
+     "points": -8.0
     },
     {
      "name": "Colby Parkinson",
      "playerId": 4242557,
      "proTeamId": 14,
      "slot": "BE",
-     "points": 0.0
+     "points": 1.2
     },
     {
      "name": "Isiah Pacheco",
@@ -734,7 +734,7 @@
      "playerId": 4710855,
      "proTeamId": 14,
      "slot": "BE",
-     "points": 0.0
+     "points": 3.1
     }
    ]
   }
@@ -744,21 +744,21 @@
   "home": {
    "teamId": 2,
    "totalPoints": 0.0,
-   "liveTotal": 58.78,
+   "liveTotal": 75.18,
    "lineup": [
     {
      "name": "Bijan Robinson",
      "playerId": 4430807,
      "proTeamId": 1,
      "slot": "RB",
-     "points": 9.1
+     "points": 11.5
     },
     {
      "name": "Kyle Pitts Sr.",
      "playerId": 4360248,
      "proTeamId": 1,
      "slot": "BE",
-     "points": 0.0
+     "points": 17.7
     },
     {
      "name": "Darius Cooper",
@@ -807,14 +807,14 @@
      "playerId": 4432620,
      "proTeamId": 30,
      "slot": "WR",
-     "points": 0.0
+     "points": 8.3
     },
     {
      "name": "Chase McLaughlin",
      "playerId": 3150744,
      "proTeamId": 27,
      "slot": "K",
-     "points": 4.0
+     "points": 10.0
     },
     {
      "name": "Michael Mayer",
@@ -828,7 +828,7 @@
      "playerId": 5081432,
      "proTeamId": 28,
      "slot": "BE",
-     "points": 3.4000000000000004
+     "points": 14.600000000000001
     },
     {
      "name": "Fernando Mendoza",
@@ -849,28 +849,28 @@
      "playerId": 3916148,
      "proTeamId": 10,
      "slot": "RB",
-     "points": 10.100000000000001
+     "points": 17.8
     },
     {
      "name": "Browns D/ST",
      "playerId": -16005,
      "proTeamId": 5,
      "slot": "D/ST",
-     "points": 13.0
+     "points": 5.0
     },
     {
      "name": "Pat Bryant",
      "playerId": 4600981,
      "proTeamId": 7,
      "slot": "BE",
-     "points": 0.0
+     "points": 4.6
     }
    ]
   },
   "away": {
    "teamId": 5,
    "totalPoints": 0.0,
-   "liveTotal": 92.42,
+   "liveTotal": 104.3,
    "lineup": [
     {
      "name": "Tetairoa McMillan",
@@ -933,7 +933,7 @@
      "playerId": 4429059,
      "proTeamId": 34,
      "slot": "BE",
-     "points": 2.0
+     "points": 4.6
     },
     {
      "name": "Stefon Diggs",
@@ -954,14 +954,14 @@
      "playerId": 4362238,
      "proTeamId": 4,
      "slot": "RB",
-     "points": 8.0
+     "points": 11.100000000000001
     },
     {
      "name": "Jordan Love",
      "playerId": 4036378,
      "proTeamId": 9,
      "slot": "QB",
-     "points": 18.52
+     "points": 27.3
     },
     {
      "name": "Eagles D/ST",
@@ -975,7 +975,7 @@
      "playerId": 4688380,
      "proTeamId": 10,
      "slot": "BE",
-     "points": 17.22
+     "points": 18.76
     },
     {
      "name": "De'Von Achane",
@@ -992,7 +992,7 @@
   "home": {
    "teamId": 6,
    "totalPoints": 0.0,
-   "liveTotal": 72.84,
+   "liveTotal": 101.04,
    "lineup": [
     {
      "name": "Omarion Hampton",
@@ -1048,14 +1048,14 @@
      "playerId": 4361411,
      "proTeamId": 23,
      "slot": "BE",
-     "points": 3.9000000000000004
+     "points": 9.4
     },
     {
      "name": "Germie Bernard",
      "playerId": 4685261,
      "proTeamId": 23,
      "slot": "BE",
-     "points": 5.2
+     "points": 10.600000000000001
     },
     {
      "name": "AJ Barner",
@@ -1069,21 +1069,21 @@
      "playerId": 4241416,
      "proTeamId": 29,
      "slot": "RB",
-     "points": 13.600000000000001
+     "points": 26.0
     },
     {
      "name": "Matthew Golden",
      "playerId": 4701936,
      "proTeamId": 9,
      "slot": "WR",
-     "points": 2.9000000000000004
+     "points": 8.4
     },
     {
      "name": "Harold Fannin Jr.",
      "playerId": 5083076,
      "proTeamId": 5,
      "slot": "TE",
-     "points": 10.100000000000001
+     "points": 18.4
     },
     {
      "name": "Chiefs D/ST",
@@ -1104,14 +1104,14 @@
      "playerId": 5081335,
      "proTeamId": 28,
      "slot": "K",
-     "points": 0.0
+     "points": 2.0
     }
    ]
   },
   "away": {
    "teamId": 12,
    "totalPoints": 0.0,
-   "liveTotal": 42.3,
+   "liveTotal": 58.0,
    "lineup": [
     {
      "name": "Kenneth Walker III",
@@ -1125,14 +1125,14 @@
      "playerId": 4361370,
      "proTeamId": 18,
      "slot": "WR",
-     "points": 5.9
+     "points": 19.4
     },
     {
      "name": "Travis Etienne Jr.",
      "playerId": 4239996,
      "proTeamId": 18,
      "slot": "BE",
-     "points": 3.8000000000000003
+     "points": 14.4
     },
     {
      "name": "Luther Burden III",
@@ -1146,7 +1146,7 @@
      "playerId": 4568490,
      "proTeamId": 7,
      "slot": "FLEX",
-     "points": 0.0
+     "points": 0.7000000000000001
     },
     {
      "name": "Devaughn Vele",
@@ -1202,7 +1202,7 @@
      "playerId": 4367209,
      "proTeamId": 15,
      "slot": "TE",
-     "points": 3.7
+     "points": 5.2
     }
    ]
   }
@@ -1212,7 +1212,7 @@
   "home": {
    "teamId": 4,
    "totalPoints": 0.0,
-   "liveTotal": 22.4,
+   "liveTotal": 52.8,
    "lineup": [
     {
      "name": "Amon-Ra St. Brown",
@@ -1233,14 +1233,14 @@
      "playerId": 4429615,
      "proTeamId": 33,
      "slot": "WR",
-     "points": 2.8
+     "points": 10.4
     },
     {
      "name": "Cam Skattebo",
      "playerId": 4696981,
      "proTeamId": 19,
      "slot": "FLEX",
-     "points": 2.3
+     "points": 19.200000000000003
     },
     {
      "name": "Sam LaPorta",
@@ -1254,14 +1254,14 @@
      "playerId": 4038815,
      "proTeamId": 23,
      "slot": "BE",
-     "points": 4.9
+     "points": 6.800000000000001
     },
     {
      "name": "Jaylen Warren",
      "playerId": 4569987,
      "proTeamId": 23,
      "slot": "RB",
-     "points": 1.3
+     "points": 4.9
     },
     {
      "name": "Trevor Lawrence",
@@ -1289,7 +1289,7 @@
      "playerId": 3929645,
      "proTeamId": 18,
      "slot": "BE",
-     "points": 8.0
+     "points": 11.5
     },
     {
      "name": "Dylan Sampson",
@@ -1317,14 +1317,14 @@
      "playerId": 2577417,
      "proTeamId": 6,
      "slot": "QB",
-     "points": 0.0
+     "points": 0.1
     },
     {
      "name": "Isaiah Likely",
      "playerId": 4361050,
      "proTeamId": 19,
      "slot": "TE",
-     "points": 1.8
+     "points": 4.0
     },
     {
      "name": "Keaton Mitchell",
@@ -1338,7 +1338,7 @@
   "away": {
    "teamId": 7,
    "totalPoints": 0.0,
-   "liveTotal": 48.6,
+   "liveTotal": 72.4,
    "lineup": [
     {
      "name": "Jahmyr Gibbs",
@@ -1359,7 +1359,7 @@
      "playerId": 4258173,
      "proTeamId": 34,
      "slot": "WR",
-     "points": 5.800000000000001
+     "points": 8.7
     },
     {
      "name": "Lamar Jackson",
@@ -1387,7 +1387,7 @@
      "playerId": 4047650,
      "proTeamId": 23,
      "slot": "FLEX",
-     "points": 5.2
+     "points": 12.7
     },
     {
      "name": "Dallas Goedert",
@@ -1415,7 +1415,7 @@
      "playerId": 4695883,
      "proTeamId": 29,
      "slot": "WR",
-     "points": 2.6
+     "points": 4.8
     },
     {
      "name": "DeMario Douglas",
@@ -1450,14 +1450,14 @@
      "playerId": 4601080,
      "proTeamId": 5,
      "slot": "RB",
-     "points": 11.4
+     "points": 12.2
     },
     {
      "name": "Tommy Tremble",
      "playerId": 4372780,
      "proTeamId": 29,
      "slot": "TE",
-     "points": 6.6
+     "points": 17.0
     }
    ]
   }
