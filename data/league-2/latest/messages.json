@@ -9,17 +9,50 @@
     "source": "NightlyLeagueUpdateTaskProcessor"
    },
    "date": 1788246091394,
-   "dateEdited": 1797520998524,
+   "dateEdited": 1797956782688,
    "id": "052dab1b-fab1-343a-a3a0-38fdaa79dd20",
    "isDeleted": false,
    "isEdited": true,
    "lastUpdateInfo": {
     "clientAddress": null,
-    "date": 1797520998524,
+    "date": 1797956782688,
     "platform": null,
     "source": "LM"
    },
    "messages": [
+    {
+     "author": "LM",
+     "content": "What a matchup! Check out your league's recap in the Fantasy app.",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1797956782688,
+      "platform": null,
+      "source": "LM"
+     },
+     "date": 1797956782688,
+     "id": "3027952b-5526-44d7-b3e6-06a75c2b44fc",
+     "isDeleted": false,
+     "isEdited": false,
+     "isUnread": true,
+     "messageTypeId": 270,
+     "topicId": "052dab1b-fab1-343a-a3a0-38fdaa79dd20"
+    },
+    {
+     "author": "LM",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1797956782688,
+      "platform": null,
+      "source": "LM"
+     },
+     "date": 1797956782688,
+     "id": "3f523ecd-fcd5-403c-b9f2-965036959631",
+     "isDeleted": false,
+     "isEdited": false,
+     "isUnread": true,
+     "messageTypeId": 281,
+     "topicId": "052dab1b-fab1-343a-a3a0-38fdaa79dd20"
+    },
     {
      "author": "LM",
      "creationInfo": {
@@ -2659,9 +2692,9 @@
      "topicId": "052dab1b-fab1-343a-a3a0-38fdaa79dd20"
     }
    ],
-   "totalMessageCount": 164,
+   "totalMessageCount": 166,
    "type": "CHAT_ALL_MEMBERS",
-   "unreadMessageCount": 164
+   "unreadMessageCount": 166
   }
  ],
  "CHAT_DIRECT_MESSAGE": [
@@ -14475,6 +14508,89 @@
    "totalMessageCount": 4,
    "type": "ACTIVITY_TRANSACTIONS",
    "unreadMessageCount": 4
+  },
+  {
+   "author": "NightlyLeagueUpdateTaskProcessor",
+   "creationInfo": {
+    "clientAddress": null,
+    "date": 1797928186375,
+    "platform": "lm-processor",
+    "source": "NightlyLeagueUpdateTaskProcessor"
+   },
+   "date": 1797928186375,
+   "dateEdited": 1797928186375,
+   "id": "5f504a77-f8d4-4b61-8fe3-2705da369372",
+   "isDeleted": false,
+   "isEdited": true,
+   "lastUpdateInfo": {
+    "clientAddress": null,
+    "date": 1797928186375,
+    "platform": "lm-processor",
+    "source": "NightlyLeagueUpdateTaskProcessor"
+   },
+   "messages": [
+    {
+     "author": "NightlyLeagueUpdateTaskProcessor",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1797928186375,
+      "platform": "lm-processor",
+      "source": "NightlyLeagueUpdateTaskProcessor"
+     },
+     "date": 1797928186375,
+     "from": 2,
+     "id": "17c99693-3e29-4f28-925d-695a720e8451",
+     "isDeleted": false,
+     "isEdited": false,
+     "isUnread": true,
+     "messageTypeId": 188,
+     "targetId": 4575131,
+     "to": 20,
+     "topicId": "5f504a77-f8d4-4b61-8fe3-2705da369372"
+    },
+    {
+     "author": "NightlyLeagueUpdateTaskProcessor",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1797928186375,
+      "platform": "lm-processor",
+      "source": "NightlyLeagueUpdateTaskProcessor"
+     },
+     "date": 1797928186375,
+     "from": 20,
+     "id": "e2890a48-5cbf-4a8f-98d3-9fbf06f63f6e",
+     "isDeleted": false,
+     "isEdited": false,
+     "isUnread": true,
+     "messageTypeId": 188,
+     "targetId": 4432620,
+     "to": 23,
+     "topicId": "5f504a77-f8d4-4b61-8fe3-2705da369372"
+    },
+    {
+     "author": "NightlyLeagueUpdateTaskProcessor",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1797928186375,
+      "platform": "lm-processor",
+      "source": "NightlyLeagueUpdateTaskProcessor"
+     },
+     "date": 1797928186375,
+     "from": 23,
+     "id": "7f29d1c3-b6a5-45d4-8b9f-2dd752909a17",
+     "isDeleted": false,
+     "isEdited": false,
+     "isUnread": true,
+     "messageTypeId": 188,
+     "targetId": 4047365,
+     "to": 2,
+     "topicId": "5f504a77-f8d4-4b61-8fe3-2705da369372"
+    }
+   ],
+   "targetId": 0,
+   "totalMessageCount": 3,
+   "type": "ACTIVITY_TRANSACTIONS",
+   "unreadMessageCount": 3
   },
   {
    "author": "{AE605078-7504-480B-8D53-171A63D35E74}",
