@@ -103,7 +103,7 @@
   "injuryStatus": "ACTIVE",
   "percentOwned": 52.88,
   "percentOwnedChange": 0.03,
-  "percentStarted": 8.39,
+  "percentStarted": 8.4,
   "auctionValueAverage": 0.0,
   "projected_week": 9.43129627,
   "actual_week": 15.8,
@@ -133,7 +133,7 @@
   "pos": "D/ST",
   "proTeamId": 2,
   "injuryStatus": null,
-  "percentOwned": 51.52,
+  "percentOwned": 51.51,
   "percentOwnedChange": 0.08,
   "percentStarted": 30.57,
   "auctionValueAverage": 0.0,
@@ -213,15 +213,15 @@
   "pos": "RB",
   "proTeamId": 17,
   "injuryStatus": "INJURY_RESERVE",
-  "percentOwned": 39.12,
+  "percentOwned": 39.11,
   "percentOwnedChange": -0.02,
   "percentStarted": 4.06,
   "auctionValueAverage": 0.0,
   "projected_week": 0.0,
-  "actual_week": null,
+  "actual_week": 0.0,
   "season_points": 33.8,
   "onTeamId": 0,
-  "status": "FREEAGENT"
+  "status": "WAIVERS"
  },
  {
   "playerId": -16033,
@@ -388,16 +388,16 @@
   "name": "Harrison Butker",
   "pos": "K",
   "proTeamId": 12,
-  "injuryStatus": "ACTIVE",
-  "percentOwned": 29.69,
+  "injuryStatus": "OUT",
+  "percentOwned": 29.64,
   "percentOwnedChange": -0.14,
-  "percentStarted": 18.61,
+  "percentStarted": 18.55,
   "auctionValueAverage": 0.0,
   "projected_week": 0.0,
-  "actual_week": null,
+  "actual_week": 0.0,
   "season_points": 79.0,
   "onTeamId": 0,
-  "status": "FREEAGENT"
+  "status": "WAIVERS"
  },
  {
   "playerId": 4569587,
@@ -470,14 +470,14 @@
   "proTeamId": 17,
   "injuryStatus": null,
   "percentOwned": 26.8,
-  "percentOwnedChange": 0.04,
+  "percentOwnedChange": 0.03,
   "percentStarted": 16.01,
   "auctionValueAverage": 0.0,
   "projected_week": 3.07623971,
-  "actual_week": null,
-  "season_points": 67.0,
+  "actual_week": 5.0,
+  "season_points": 72.0,
   "onTeamId": 0,
-  "status": "FREEAGENT"
+  "status": "WAIVERS"
  },
  {
   "playerId": 5082424,
@@ -564,7 +564,7 @@
   "name": "Xavier Hutchinson",
   "pos": "WR",
   "proTeamId": 34,
-  "injuryStatus": "ACTIVE",
+  "injuryStatus": "QUESTIONABLE",
   "percentOwned": 25.57,
   "percentOwnedChange": 0.06,
   "percentStarted": 5.05,
@@ -711,7 +711,7 @@
   "injuryStatus": "ACTIVE",
   "percentOwned": 21.72,
   "percentOwnedChange": 0.05,
-  "percentStarted": 13.99,
+  "percentStarted": 14.0,
   "auctionValueAverage": 0.0,
   "projected_week": 9.38495494,
   "actual_week": 14.0,
@@ -1077,15 +1077,15 @@
   "pos": "K",
   "proTeamId": 12,
   "injuryStatus": "ACTIVE",
-  "percentOwned": 12.2,
-  "percentOwnedChange": 0.27,
-  "percentStarted": 10.16,
+  "percentOwned": 12.26,
+  "percentOwnedChange": 0.23,
+  "percentStarted": 10.21,
   "auctionValueAverage": 0.0,
   "projected_week": 9.61573893,
-  "actual_week": null,
-  "season_points": 18.0,
+  "actual_week": 2.0,
+  "season_points": 20.0,
   "onTeamId": 0,
-  "status": "FREEAGENT"
+  "status": "WAIVERS"
  },
  {
   "playerId": -16024,
@@ -1258,10 +1258,10 @@
   "percentStarted": 1.01,
   "auctionValueAverage": 0.0,
   "projected_week": 2.59073389,
-  "actual_week": null,
-  "season_points": 40.0,
+  "actual_week": 1.3,
+  "season_points": 41.3,
   "onTeamId": 0,
-  "status": "FREEAGENT"
+  "status": "WAIVERS"
  },
  {
   "playerId": 4428850,
@@ -1285,7 +1285,7 @@
   "pos": "QB",
   "proTeamId": 0,
   "injuryStatus": "ACTIVE",
-  "percentOwned": 7.64,
+  "percentOwned": 7.63,
   "percentOwnedChange": -0.01,
   "percentStarted": 1.12,
   "auctionValueAverage": 0.0,
@@ -1527,13 +1527,13 @@
   "injuryStatus": "ACTIVE",
   "percentOwned": 4.63,
   "percentOwnedChange": 0.01,
-  "percentStarted": 1.52,
+  "percentStarted": 1.53,
   "auctionValueAverage": 0.0,
   "projected_week": 5.93911481,
-  "actual_week": null,
-  "season_points": 76.1,
+  "actual_week": 14.1,
+  "season_points": 90.2,
   "onTeamId": 0,
-  "status": "FREEAGENT"
+  "status": "WAIVERS"
  },
  {
   "playerId": 4686468,
@@ -1685,7 +1685,7 @@
   "pos": "WR",
   "proTeamId": 0,
   "injuryStatus": "SUSPENSION",
-  "percentOwned": 3.71,
+  "percentOwned": 3.7,
   "percentOwnedChange": -0.01,
   "percentStarted": 0.08,
   "auctionValueAverage": 0.0,
@@ -1908,16 +1908,16 @@
   "name": "Tommy DeVito",
   "pos": "QB",
   "proTeamId": 17,
-  "injuryStatus": "QUESTIONABLE",
-  "percentOwned": 2.62,
+  "injuryStatus": "ACTIVE",
+  "percentOwned": 2.63,
   "percentOwnedChange": 0.03,
-  "percentStarted": 0.67,
+  "percentStarted": 0.68,
   "auctionValueAverage": 0.0,
   "projected_week": 11.88998701,
-  "actual_week": null,
-  "season_points": 48.62,
+  "actual_week": 7.4,
+  "season_points": 56.02,
   "onTeamId": 0,
-  "status": "FREEAGENT"
+  "status": "WAIVERS"
  },
  {
   "playerId": 4431545,
@@ -2198,7 +2198,7 @@
   "proTeamId": 0,
   "injuryStatus": "ACTIVE",
   "percentOwned": 1.87,
-  "percentOwnedChange": -0.01,
+  "percentOwnedChange": 0.0,
   "percentStarted": 0.15,
   "auctionValueAverage": 0.0,
   "projected_week": 0.0,
@@ -2229,8 +2229,8 @@
   "pos": "RB",
   "proTeamId": 0,
   "injuryStatus": "ACTIVE",
-  "percentOwned": 1.84,
-  "percentOwnedChange": -0.01,
+  "percentOwned": 1.83,
+  "percentOwnedChange": 0.0,
   "percentStarted": 0.04,
   "auctionValueAverage": 0.0,
   "projected_week": null,
@@ -2375,7 +2375,7 @@
   "injuryStatus": null,
   "percentOwned": 1.43,
   "percentOwnedChange": 0.0,
-  "percentStarted": 0.69,
+  "percentStarted": 0.7,
   "auctionValueAverage": 0.0,
   "projected_week": 4.32122211,
   "actual_week": 11.0,
@@ -2517,15 +2517,15 @@
   "pos": "K",
   "proTeamId": 17,
   "injuryStatus": "ACTIVE",
-  "percentOwned": 1.03,
+  "percentOwned": 1.04,
   "percentOwnedChange": 0.04,
-  "percentStarted": 0.6,
+  "percentStarted": 0.61,
   "auctionValueAverage": 0.0,
   "projected_week": 6.44774745,
-  "actual_week": null,
-  "season_points": 94.0,
+  "actual_week": 8.0,
+  "season_points": 102.0,
   "onTeamId": 0,
-  "status": "FREEAGENT"
+  "status": "WAIVERS"
  },
  {
   "playerId": 4869132,
@@ -2714,10 +2714,10 @@
   "percentStarted": 0.09,
   "auctionValueAverage": 0.0,
   "projected_week": 1.21660562,
-  "actual_week": null,
+  "actual_week": 0.0,
   "season_points": 50.84,
   "onTeamId": 0,
-  "status": "FREEAGENT"
+  "status": "WAIVERS"
  },
  {
   "playerId": 4431353,
@@ -2890,10 +2890,10 @@
   "percentStarted": 0.11,
   "auctionValueAverage": 0.0,
   "projected_week": 5.96617716,
-  "actual_week": null,
-  "season_points": 47.2,
+  "actual_week": 0.6,
+  "season_points": 47.8,
   "onTeamId": 0,
-  "status": "FREEAGENT"
+  "status": "WAIVERS"
  },
  {
   "playerId": 3051889,
@@ -2966,7 +2966,7 @@
   "proTeamId": 8,
   "injuryStatus": "ACTIVE",
   "percentOwned": 0.56,
-  "percentOwnedChange": 0.02,
+  "percentOwnedChange": 0.0,
   "percentStarted": 0.17,
   "auctionValueAverage": 0.0,
   "projected_week": 3.76779696,
@@ -3258,10 +3258,10 @@
   "percentStarted": 0.02,
   "auctionValueAverage": 0.0,
   "projected_week": 0.0,
-  "actual_week": null,
+  "actual_week": 0.0,
   "season_points": 44.9,
   "onTeamId": 0,
-  "status": "FREEAGENT"
+  "status": "WAIVERS"
  },
  {
   "playerId": 4613202,
@@ -3274,10 +3274,10 @@
   "percentStarted": 0.04,
   "auctionValueAverage": 0.0,
   "projected_week": 0.0,
-  "actual_week": null,
-  "season_points": 38.0,
+  "actual_week": 3.3,
+  "season_points": 41.3,
   "onTeamId": 0,
-  "status": "FREEAGENT"
+  "status": "WAIVERS"
  },
  {
   "playerId": 4240603,
@@ -3299,17 +3299,17 @@
   "playerId": 4243371,
   "name": "Riley Patterson",
   "pos": "K",
-  "proTeamId": 0,
+  "proTeamId": 33,
   "injuryStatus": "ACTIVE",
   "percentOwned": 0.35,
-  "percentOwnedChange": -0.01,
+  "percentOwnedChange": 0.0,
   "percentStarted": 0.17,
   "auctionValueAverage": 0.0,
   "projected_week": 0.0,
   "actual_week": null,
   "season_points": 56.0,
   "onTeamId": 0,
-  "status": "FREEAGENT"
+  "status": "WAIVERS"
  },
  {
   "playerId": 4722893,
@@ -3482,10 +3482,10 @@
   "percentStarted": 0.02,
   "auctionValueAverage": 0.0,
   "projected_week": 0.0,
-  "actual_week": null,
+  "actual_week": 0.0,
   "season_points": 1.4,
   "onTeamId": 0,
-  "status": "FREEAGENT"
+  "status": "WAIVERS"
  },
  {
   "playerId": 4240472,
@@ -3498,10 +3498,10 @@
   "percentStarted": 0.07,
   "auctionValueAverage": 0.0,
   "projected_week": 4.54861389,
-  "actual_week": null,
+  "actual_week": 0.0,
   "season_points": 60.9,
   "onTeamId": 0,
-  "status": "FREEAGENT"
+  "status": "WAIVERS"
  },
  {
   "playerId": 15835,
@@ -3610,10 +3610,10 @@
   "percentStarted": 0.02,
   "auctionValueAverage": 0.0,
   "projected_week": 0.0,
-  "actual_week": null,
+  "actual_week": 0.0,
   "season_points": -2.3,
   "onTeamId": 0,
-  "status": "FREEAGENT"
+  "status": "WAIVERS"
  },
  {
   "playerId": 4685307,
@@ -3668,7 +3668,7 @@
   "name": "Eli Stowers",
   "pos": "TE",
   "proTeamId": 21,
-  "injuryStatus": "ACTIVE",
+  "injuryStatus": "QUESTIONABLE",
   "percentOwned": 0.23,
   "percentOwnedChange": 0.0,
   "percentStarted": 0.04,
@@ -3734,7 +3734,7 @@
   "proTeamId": 16,
   "injuryStatus": "ACTIVE",
   "percentOwned": 0.21,
-  "percentOwnedChange": 0.01,
+  "percentOwnedChange": 0.0,
   "percentStarted": 0.01,
   "auctionValueAverage": 0.0,
   "projected_week": 2.70082462,
@@ -3834,10 +3834,10 @@
   "percentStarted": 0.02,
   "auctionValueAverage": 0.0,
   "projected_week": 0.0,
-  "actual_week": null,
+  "actual_week": 0.0,
   "season_points": 21.8,
   "onTeamId": 0,
-  "status": "FREEAGENT"
+  "status": "WAIVERS"
  },
  {
   "playerId": 4036131,
@@ -4010,10 +4010,10 @@
   "percentStarted": 0.03,
   "auctionValueAverage": 0.0,
   "projected_week": 1.2870654,
-  "actual_week": null,
+  "actual_week": 0.0,
   "season_points": 14.6,
   "onTeamId": 0,
-  "status": "FREEAGENT"
+  "status": "WAIVERS"
  },
  {
   "playerId": 4874509,
@@ -4074,10 +4074,10 @@
   "percentStarted": 0.02,
   "auctionValueAverage": 0.0,
   "projected_week": 0.0,
-  "actual_week": null,
+  "actual_week": 0.0,
   "season_points": 3.1,
   "onTeamId": 0,
-  "status": "FREEAGENT"
+  "status": "WAIVERS"
  },
  {
   "playerId": 4038524,
