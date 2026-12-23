@@ -10,7 +10,7 @@
      "name": "Emeka Egbuka",
      "playerId": 4567750,
      "proTeamId": 27,
-     "slot": "FLEX",
+     "slot": "BE",
      "points": 0.0
     },
     {
@@ -25,13 +25,6 @@
      "playerId": 15847,
      "proTeamId": 12,
      "slot": "TE",
-     "points": 0.0
-    },
-    {
-     "name": "Brenton Strange",
-     "playerId": 4430539,
-     "proTeamId": 30,
-     "slot": "BE",
      "points": 0.0
     },
     {
@@ -91,13 +84,6 @@
      "points": 0.0
     },
     {
-     "name": "Broncos D/ST",
-     "playerId": -16007,
-     "proTeamId": 7,
-     "slot": "D/ST",
-     "points": 0.0
-    },
-    {
      "name": "Mike Washington Jr.",
      "playerId": 4686658,
      "proTeamId": 13,
@@ -115,6 +101,20 @@
      "name": "Harrison Wallace III",
      "playerId": 4699354,
      "proTeamId": 22,
+     "slot": "FLEX",
+     "points": 0.0
+    },
+    {
+     "name": "Chargers D/ST",
+     "playerId": -16024,
+     "proTeamId": 24,
+     "slot": "D/ST",
+     "points": 0.0
+    },
+    {
+     "name": "Eli Raridon",
+     "playerId": 4831959,
+     "proTeamId": 17,
      "slot": "BE",
      "points": 0.0
     }
@@ -272,14 +272,14 @@
      "name": "Malik Nabers",
      "playerId": 4595348,
      "proTeamId": 19,
-     "slot": "WR",
+     "slot": "FLEX",
      "points": 0.0
     },
     {
      "name": "Quinshon Judkins",
      "playerId": 4685702,
      "proTeamId": 5,
-     "slot": "IR",
+     "slot": "RB",
      "points": 0.0
     },
     {
@@ -293,7 +293,7 @@
      "name": "Mike Evans",
      "playerId": 16737,
      "proTeamId": 25,
-     "slot": "FLEX",
+     "slot": "WR",
      "points": 0.0
     },
     {
@@ -318,23 +318,9 @@
      "points": 0.0
     },
     {
-     "name": "Chris Rodriguez Jr.",
-     "playerId": 4362619,
-     "proTeamId": 30,
-     "slot": "BE",
-     "points": 0.0
-    },
-    {
      "name": "Austin Ekeler",
      "playerId": 3068267,
      "proTeamId": 28,
-     "slot": "RB",
-     "points": 0.0
-    },
-    {
-     "name": "Colby Parkinson",
-     "playerId": 4242557,
-     "proTeamId": 14,
      "slot": "BE",
      "points": 0.0
     },
@@ -371,6 +357,13 @@
      "playerId": 4249087,
      "proTeamId": 13,
      "slot": "K",
+     "points": 0.0
+    },
+    {
+     "name": "Brian Robinson Jr.",
+     "playerId": 4241474,
+     "proTeamId": 1,
+     "slot": "BE",
      "points": 0.0
     }
    ]
@@ -451,13 +444,6 @@
      "points": 0.0
     },
     {
-     "name": "Packers D/ST",
-     "playerId": -16009,
-     "proTeamId": 9,
-     "slot": "D/ST",
-     "points": 0.0
-    },
-    {
      "name": "Mike Gesicki",
      "playerId": 3116164,
      "proTeamId": 4,
@@ -489,6 +475,13 @@
      "name": "Texans D/ST",
      "playerId": -16034,
      "proTeamId": 34,
+     "slot": "D/ST",
+     "points": 0.0
+    },
+    {
+     "name": "Emanuel Wilson",
+     "playerId": 4887558,
+     "proTeamId": 26,
      "slot": "BE",
      "points": 0.0
     }
@@ -639,7 +632,7 @@
      "name": "Breece Hall",
      "playerId": 4427366,
      "proTeamId": 20,
-     "slot": "RB",
+     "slot": "BE",
      "points": 0.0
     },
     {
@@ -681,7 +674,7 @@
      "name": "Dalton Kincaid",
      "playerId": 4385690,
      "proTeamId": 2,
-     "slot": "BE",
+     "slot": "TE",
      "points": 0.0
     },
     {
@@ -695,7 +688,7 @@
      "name": "Shedeur Sanders",
      "playerId": 4432762,
      "proTeamId": 5,
-     "slot": "BE",
+     "slot": "QB",
      "points": 0.0
     },
     {
@@ -723,7 +716,7 @@
      "name": "Sean Tucker",
      "playerId": 4430871,
      "proTeamId": 27,
-     "slot": "BE",
+     "slot": "RB",
      "points": 0.0
     },
     {
