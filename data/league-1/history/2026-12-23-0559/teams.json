@@ -1,0 +1,374 @@
+[
+ {
+  "id": 1,
+  "name": "Blake Corum",
+  "abbrev": "BC",
+  "owner_ids": [
+   "{AF04ABBF-95D1-4681-A4BD-A8174545307F}"
+  ],
+  "owners": [
+   "ESPNFAN9524932629"
+  ],
+  "record": {
+   "wins": 8,
+   "losses": 6,
+   "ties": 0,
+   "pointsFor": 1640.3200000000004,
+   "pointsAgainst": 1586.48,
+   "streakLength": 1,
+   "streakType": "LOSS"
+  },
+  "standing": 3,
+  "playoffSeed": 3,
+  "clinch": "PLAYOFFS",
+  "points": 1640.3200000000004,
+  "waiverRank": 10,
+  "faab_spent": 0,
+  "acquisitions": 39,
+  "drops": 35,
+  "trades": 10,
+  "moveToActive": 95,
+  "faab_remaining": 100
+ },
+ {
+  "id": 2,
+  "name": "LosPollosTv",
+  "abbrev": "LOS",
+  "owner_ids": [
+   "{C0EB3E58-A7A7-4635-A893-5727FD31F987}"
+  ],
+  "owners": [
+   "ESPNfan2201126711"
+  ],
+  "record": {
+   "wins": 7,
+   "losses": 7,
+   "ties": 0,
+   "pointsFor": 1622.72,
+   "pointsAgainst": 1602.3999999999999,
+   "streakLength": 1,
+   "streakType": "LOSS"
+  },
+  "standing": 7,
+  "playoffSeed": 7,
+  "clinch": "ELIMINATED",
+  "points": 1622.72,
+  "waiverRank": 6,
+  "faab_spent": 0,
+  "acquisitions": 20,
+  "drops": 16,
+  "trades": 11,
+  "moveToActive": 100,
+  "faab_remaining": 100
+ },
+ {
+  "id": 3,
+  "name": "Noah's Nifty Team",
+  "abbrev": "NNT",
+  "owner_ids": [
+   "{419295A2-BDEB-4118-A0AF-60D9CC571059}"
+  ],
+  "owners": [
+   "ESPNFAN3440059168"
+  ],
+  "record": {
+   "wins": 7,
+   "losses": 7,
+   "ties": 0,
+   "pointsFor": 1642.5,
+   "pointsAgainst": 1652.92,
+   "streakLength": 1,
+   "streakType": "WIN"
+  },
+  "standing": 5,
+  "playoffSeed": 5,
+  "clinch": "PLAYOFFS",
+  "points": 1642.5,
+  "waiverRank": 8,
+  "faab_spent": 0,
+  "acquisitions": 18,
+  "drops": 18,
+  "trades": 3,
+  "moveToActive": 64,
+  "faab_remaining": 100
+ },
+ {
+  "id": 4,
+  "name": "Noah Cepler ",
+  "abbrev": "Nc",
+  "owner_ids": [
+   "{93EAFE01-03D3-45C1-A0F3-3642F1293A3E}"
+  ],
+  "owners": [
+   "ESPNFAN1406300688"
+  ],
+  "record": {
+   "wins": 6,
+   "losses": 8,
+   "ties": 0,
+   "pointsFor": 1590.0000000000002,
+   "pointsAgainst": 1638.7399999999998,
+   "streakLength": 4,
+   "streakType": "LOSS"
+  },
+  "standing": 11,
+  "playoffSeed": 11,
+  "clinch": "ELIMINATED",
+  "points": 1590.0000000000002,
+  "waiverRank": 2,
+  "faab_spent": 0,
+  "acquisitions": 6,
+  "drops": 5,
+  "trades": 1,
+  "moveToActive": 38,
+  "faab_remaining": 100
+ },
+ {
+  "id": 5,
+  "name": "Keenan\u2019s Happy Hour",
+  "abbrev": "KSHH",
+  "owner_ids": [
+   "{111818ED-6AC7-4177-965C-ED5C9ADFD962}"
+  ],
+  "owners": [
+   "ESPNFAN2947050061"
+  ],
+  "record": {
+   "wins": 7,
+   "losses": 7,
+   "ties": 0,
+   "pointsFor": 1570.2600000000002,
+   "pointsAgainst": 1746.2000000000003,
+   "streakLength": 1,
+   "streakType": "LOSS"
+  },
+  "standing": 8,
+  "playoffSeed": 8,
+  "clinch": "ELIMINATED",
+  "points": 1570.2600000000002,
+  "waiverRank": 5,
+  "faab_spent": 0,
+  "acquisitions": 23,
+  "drops": 24,
+  "trades": 3,
+  "moveToActive": 73,
+  "faab_remaining": 100
+ },
+ {
+  "id": 6,
+  "name": "Garr Bears",
+  "abbrev": "OM",
+  "owner_ids": [
+   "{28062322-C4AF-4AA7-B5CA-7A3854C2F37F}"
+  ],
+  "owners": [
+   "ESPNfan2015764290"
+  ],
+  "record": {
+   "wins": 6,
+   "losses": 8,
+   "ties": 0,
+   "pointsFor": 1648.58,
+   "pointsAgainst": 1692.2000000000005,
+   "streakLength": 3,
+   "streakType": "WIN"
+  },
+  "standing": 9,
+  "playoffSeed": 9,
+  "clinch": "ELIMINATED",
+  "points": 1648.58,
+  "waiverRank": 4,
+  "faab_spent": 0,
+  "acquisitions": 23,
+  "drops": 25,
+  "trades": 1,
+  "moveToActive": 49,
+  "faab_remaining": 100
+ },
+ {
+  "id": 7,
+  "name": "Chuck",
+  "abbrev": "CCT",
+  "owner_ids": [
+   "{F61B4CA9-1A16-4233-BE77-06E3A70F63CF}"
+  ],
+  "owners": [
+   "ESPNfan1898058498"
+  ],
+  "record": {
+   "wins": 4,
+   "losses": 10,
+   "ties": 0,
+   "pointsFor": 1504.8999999999996,
+   "pointsAgainst": 1658.1200000000001,
+   "streakLength": 1,
+   "streakType": "WIN"
+  },
+  "standing": 12,
+  "playoffSeed": 12,
+  "clinch": "ELIMINATED",
+  "points": 1504.8999999999996,
+  "waiverRank": 1,
+  "faab_spent": 0,
+  "acquisitions": 20,
+  "drops": 20,
+  "trades": 0,
+  "moveToActive": 58,
+  "faab_remaining": 100
+ },
+ {
+  "id": 8,
+  "name": "Noah Cepler's Chin Mole",
+  "abbrev": " 5",
+  "owner_ids": [
+   "{1DBC3174-B0AE-4345-B8BE-8580C616B128}"
+  ],
+  "owners": [
+   "ESPNfan5444546197"
+  ],
+  "record": {
+   "wins": 7,
+   "losses": 7,
+   "ties": 0,
+   "pointsFor": 1640.66,
+   "pointsAgainst": 1611.46,
+   "streakLength": 1,
+   "streakType": "WIN"
+  },
+  "standing": 6,
+  "playoffSeed": 6,
+  "clinch": "PLAYOFFS",
+  "points": 1640.66,
+  "waiverRank": 7,
+  "faab_spent": 0,
+  "acquisitions": 48,
+  "drops": 48,
+  "trades": 3,
+  "moveToActive": 70,
+  "faab_remaining": 100
+ },
+ {
+  "id": 9,
+  "name": "Jonah And Friends",
+  "abbrev": "Nggi",
+  "owner_ids": [
+   "{F606984A-F23B-41B9-8275-6F0FE414E2DB}"
+  ],
+  "owners": [
+   "mogsteam22"
+  ],
+  "record": {
+   "wins": 9,
+   "losses": 5,
+   "ties": 0,
+   "pointsFor": 1716.2800000000002,
+   "pointsAgainst": 1611.1399999999999,
+   "streakLength": 1,
+   "streakType": "LOSS"
+  },
+  "standing": 1,
+  "playoffSeed": 1,
+  "clinch": "TOP_SEED_BYE",
+  "points": 1716.2800000000002,
+  "waiverRank": 12,
+  "faab_spent": 0,
+  "acquisitions": 16,
+  "drops": 16,
+  "trades": 5,
+  "moveToActive": 75,
+  "faab_remaining": 100
+ },
+ {
+  "id": 10,
+  "name": "Jamarican Ninja Warrior",
+  "abbrev": "JNW",
+  "owner_ids": [
+   "{CBBFEAAA-7545-4C4B-A89C-D544FB8F62BD}"
+  ],
+  "owners": [
+   "Alex Bracketology"
+  ],
+  "record": {
+   "wins": 9,
+   "losses": 5,
+   "ties": 0,
+   "pointsFor": 1660.6800000000003,
+   "pointsAgainst": 1579.3799999999999,
+   "streakLength": 1,
+   "streakType": "LOSS"
+  },
+  "standing": 2,
+  "playoffSeed": 2,
+  "clinch": "PLAYOFFS_BYE",
+  "points": 1660.6800000000003,
+  "waiverRank": 11,
+  "faab_spent": 0,
+  "acquisitions": 30,
+  "drops": 32,
+  "trades": 2,
+  "moveToActive": 58,
+  "faab_remaining": 100
+ },
+ {
+  "id": 11,
+  "name": "East Hills Dynasty",
+  "abbrev": "MRG",
+  "owner_ids": [
+   "{009F1E8C-ED80-4878-BF9B-956FF340550D}"
+  ],
+  "owners": [
+   "ESPNFAN5757273157"
+  ],
+  "record": {
+   "wins": 8,
+   "losses": 6,
+   "ties": 0,
+   "pointsFor": 1634.36,
+   "pointsAgainst": 1561.78,
+   "streakLength": 1,
+   "streakType": "WIN"
+  },
+  "standing": 4,
+  "playoffSeed": 4,
+  "clinch": "PLAYOFFS",
+  "points": 1634.36,
+  "waiverRank": 9,
+  "faab_spent": 0,
+  "acquisitions": 31,
+  "drops": 31,
+  "trades": 2,
+  "moveToActive": 101,
+  "faab_remaining": 100
+ },
+ {
+  "id": 12,
+  "name": "Mix' and Cook the kids",
+  "abbrev": "MMT",
+  "owner_ids": [
+   "{9A53B8FE-76AB-435A-87E9-394F9534CF72}"
+  ],
+  "owners": [
+   "ESPNFAN1450156390"
+  ],
+  "record": {
+   "wins": 6,
+   "losses": 8,
+   "ties": 0,
+   "pointsFor": 1618.32,
+   "pointsAgainst": 1548.7600000000002,
+   "streakLength": 1,
+   "streakType": "WIN"
+  },
+  "standing": 10,
+  "playoffSeed": 10,
+  "clinch": "ELIMINATED",
+  "points": 1618.32,
+  "waiverRank": 3,
+  "faab_spent": 0,
+  "acquisitions": 26,
+  "drops": 32,
+  "trades": 3,
+  "moveToActive": 51,
+  "faab_remaining": 100
+ }
+]
