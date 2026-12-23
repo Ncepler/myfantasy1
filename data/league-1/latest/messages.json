@@ -9,17 +9,33 @@
     "source": "{009F1E8C-ED80-4878-BF9B-956FF340550D}"
    },
    "date": 1756066054899,
-   "dateEdited": 1797998637791,
+   "dateEdited": 1798016733811,
    "id": "0b39be81-e27d-319b-bd4f-70688c10e054",
    "isDeleted": false,
    "isEdited": true,
    "lastUpdateInfo": {
     "clientAddress": null,
-    "date": 1797998637791,
+    "date": 1798016733811,
     "platform": null,
     "source": "LM"
    },
    "messages": [
+    {
+     "author": "LM",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1798016733811,
+      "platform": null,
+      "source": "LM"
+     },
+     "date": 1798016733811,
+     "id": "82c84c5a-73ec-4b8f-a8fb-3c119403c81d",
+     "isDeleted": false,
+     "isEdited": false,
+     "isUnread": true,
+     "messageTypeId": 273,
+     "topicId": "0b39be81-e27d-319b-bd4f-70688c10e054"
+    },
     {
      "author": "LM",
      "creationInfo": {
@@ -5272,9 +5288,9 @@
     }
    ],
    "subject": "My 2025 League",
-   "totalMessageCount": 327,
+   "totalMessageCount": 328,
    "type": "CHAT_ALL_MEMBERS",
-   "unreadMessageCount": 325
+   "unreadMessageCount": 326
   }
  ],
  "CHAT_DIRECT_MESSAGE": [
@@ -8381,6 +8397,68 @@
     }
    ],
    "targetId": 8,
+   "totalMessageCount": 2,
+   "type": "ACTIVITY_TRANSACTIONS",
+   "unreadMessageCount": 2
+  },
+  {
+   "author": "NightlyLeagueUpdateTaskProcessor",
+   "creationInfo": {
+    "clientAddress": null,
+    "date": 1798016733801,
+    "platform": "lm-processor",
+    "source": "NightlyLeagueUpdateTaskProcessor"
+   },
+   "date": 1798016733801,
+   "dateEdited": 1798016733801,
+   "id": "021db1bd-ef16-45ad-8003-356af1056ed1",
+   "isDeleted": false,
+   "isEdited": true,
+   "lastUpdateInfo": {
+    "clientAddress": null,
+    "date": 1798016733801,
+    "platform": "lm-processor",
+    "source": "NightlyLeagueUpdateTaskProcessor"
+   },
+   "messages": [
+    {
+     "author": "NightlyLeagueUpdateTaskProcessor",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1798016733801,
+      "platform": "lm-processor",
+      "source": "NightlyLeagueUpdateTaskProcessor"
+     },
+     "date": 1798016733801,
+     "from": 0,
+     "id": "f6617e72-201a-4656-b650-ee61eb385387",
+     "isDeleted": false,
+     "isEdited": false,
+     "isUnread": true,
+     "messageTypeId": 180,
+     "targetId": 4686728,
+     "to": 11,
+     "topicId": "021db1bd-ef16-45ad-8003-356af1056ed1"
+    },
+    {
+     "author": "NightlyLeagueUpdateTaskProcessor",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1798016733801,
+      "platform": "lm-processor",
+      "source": "NightlyLeagueUpdateTaskProcessor"
+     },
+     "date": 1798016733801,
+     "id": "4d184d17-6167-4e8d-83bf-666acf20e47a",
+     "isDeleted": false,
+     "isEdited": false,
+     "isUnread": true,
+     "messageTypeId": 181,
+     "targetId": 3054212,
+     "to": 11,
+     "topicId": "021db1bd-ef16-45ad-8003-356af1056ed1"
+    }
+   ],
    "totalMessageCount": 2,
    "type": "ACTIVITY_TRANSACTIONS",
    "unreadMessageCount": 2
@@ -14423,6 +14501,68 @@
      "targetId": -16028,
      "to": 3,
      "topicId": "18c07e54-8512-4995-9fd2-1463a6361eae"
+    }
+   ],
+   "totalMessageCount": 2,
+   "type": "ACTIVITY_TRANSACTIONS",
+   "unreadMessageCount": 2
+  },
+  {
+   "author": "NightlyLeagueUpdateTaskProcessor",
+   "creationInfo": {
+    "clientAddress": null,
+    "date": 1798016733801,
+    "platform": "lm-processor",
+    "source": "NightlyLeagueUpdateTaskProcessor"
+   },
+   "date": 1798016733801,
+   "dateEdited": 1798016733801,
+   "id": "18f62964-a1b5-48bb-ae29-c8431cbdd2cc",
+   "isDeleted": false,
+   "isEdited": true,
+   "lastUpdateInfo": {
+    "clientAddress": null,
+    "date": 1798016733801,
+    "platform": "lm-processor",
+    "source": "NightlyLeagueUpdateTaskProcessor"
+   },
+   "messages": [
+    {
+     "author": "NightlyLeagueUpdateTaskProcessor",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1798016733801,
+      "platform": "lm-processor",
+      "source": "NightlyLeagueUpdateTaskProcessor"
+     },
+     "date": 1798016733801,
+     "id": "b9538343-febd-419e-ba0e-866ee04a1c66",
+     "isDeleted": false,
+     "isEdited": false,
+     "isUnread": true,
+     "messageTypeId": 181,
+     "targetId": 4360438,
+     "to": 10,
+     "topicId": "18f62964-a1b5-48bb-ae29-c8431cbdd2cc"
+    },
+    {
+     "author": "NightlyLeagueUpdateTaskProcessor",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1798016733801,
+      "platform": "lm-processor",
+      "source": "NightlyLeagueUpdateTaskProcessor"
+     },
+     "date": 1798016733801,
+     "from": 0,
+     "id": "1edef324-9027-419e-9601-35616fc32444",
+     "isDeleted": false,
+     "isEdited": false,
+     "isUnread": true,
+     "messageTypeId": 180,
+     "targetId": 3116389,
+     "to": 10,
+     "topicId": "18f62964-a1b5-48bb-ae29-c8431cbdd2cc"
     }
    ],
    "totalMessageCount": 2,
@@ -26335,6 +26475,68 @@
    "author": "NightlyLeagueUpdateTaskProcessor",
    "creationInfo": {
     "clientAddress": null,
+    "date": 1798016733801,
+    "platform": "lm-processor",
+    "source": "NightlyLeagueUpdateTaskProcessor"
+   },
+   "date": 1798016733801,
+   "dateEdited": 1798016733801,
+   "id": "40f169c9-4068-409e-819e-21cd59686f03",
+   "isDeleted": false,
+   "isEdited": true,
+   "lastUpdateInfo": {
+    "clientAddress": null,
+    "date": 1798016733801,
+    "platform": "lm-processor",
+    "source": "NightlyLeagueUpdateTaskProcessor"
+   },
+   "messages": [
+    {
+     "author": "NightlyLeagueUpdateTaskProcessor",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1798016733801,
+      "platform": "lm-processor",
+      "source": "NightlyLeagueUpdateTaskProcessor"
+     },
+     "date": 1798016733801,
+     "id": "402ad309-0e0d-40bd-b464-9e7c4ed39d88",
+     "isDeleted": false,
+     "isEdited": false,
+     "isUnread": true,
+     "messageTypeId": 181,
+     "targetId": 2971573,
+     "to": 9,
+     "topicId": "40f169c9-4068-409e-819e-21cd59686f03"
+    },
+    {
+     "author": "NightlyLeagueUpdateTaskProcessor",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1798016733801,
+      "platform": "lm-processor",
+      "source": "NightlyLeagueUpdateTaskProcessor"
+     },
+     "date": 1798016733801,
+     "from": 0,
+     "id": "137cc9bf-0734-4eeb-8fd2-8b74fb9b3b62",
+     "isDeleted": false,
+     "isEdited": false,
+     "isUnread": true,
+     "messageTypeId": 180,
+     "targetId": 4699354,
+     "to": 9,
+     "topicId": "40f169c9-4068-409e-819e-21cd59686f03"
+    }
+   ],
+   "totalMessageCount": 2,
+   "type": "ACTIVITY_TRANSACTIONS",
+   "unreadMessageCount": 2
+  },
+  {
+   "author": "NightlyLeagueUpdateTaskProcessor",
+   "creationInfo": {
+    "clientAddress": null,
     "date": 1793783072377,
     "platform": "lm-processor",
     "source": "NightlyLeagueUpdateTaskProcessor"
@@ -29348,6 +29550,68 @@
      "targetId": 2473037,
      "to": 2,
      "topicId": "4b8826ba-3218-4b3c-a223-e6ed297e6414"
+    }
+   ],
+   "totalMessageCount": 2,
+   "type": "ACTIVITY_TRANSACTIONS",
+   "unreadMessageCount": 2
+  },
+  {
+   "author": "NightlyLeagueUpdateTaskProcessor",
+   "creationInfo": {
+    "clientAddress": null,
+    "date": 1798016733801,
+    "platform": "lm-processor",
+    "source": "NightlyLeagueUpdateTaskProcessor"
+   },
+   "date": 1798016733801,
+   "dateEdited": 1798016733801,
+   "id": "4ba45953-beb9-4f37-a747-0c6efd77d2d4",
+   "isDeleted": false,
+   "isEdited": true,
+   "lastUpdateInfo": {
+    "clientAddress": null,
+    "date": 1798016733801,
+    "platform": "lm-processor",
+    "source": "NightlyLeagueUpdateTaskProcessor"
+   },
+   "messages": [
+    {
+     "author": "NightlyLeagueUpdateTaskProcessor",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1798016733801,
+      "platform": "lm-processor",
+      "source": "NightlyLeagueUpdateTaskProcessor"
+     },
+     "date": 1798016733801,
+     "id": "8804308e-f63d-45ec-a83e-8749900c7a7f",
+     "isDeleted": false,
+     "isEdited": false,
+     "isUnread": true,
+     "messageTypeId": 181,
+     "targetId": 17372,
+     "to": 10,
+     "topicId": "4ba45953-beb9-4f37-a747-0c6efd77d2d4"
+    },
+    {
+     "author": "NightlyLeagueUpdateTaskProcessor",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1798016733801,
+      "platform": "lm-processor",
+      "source": "NightlyLeagueUpdateTaskProcessor"
+     },
+     "date": 1798016733801,
+     "from": 0,
+     "id": "e96bdbd2-ffb9-4340-9c1b-0d08c8cb86f6",
+     "isDeleted": false,
+     "isEdited": false,
+     "isUnread": true,
+     "messageTypeId": 180,
+     "targetId": 4249087,
+     "to": 10,
+     "topicId": "4ba45953-beb9-4f37-a747-0c6efd77d2d4"
     }
    ],
    "totalMessageCount": 2,
@@ -43600,6 +43864,68 @@
    "unreadMessageCount": 2
   },
   {
+   "author": "NightlyLeagueUpdateTaskProcessor",
+   "creationInfo": {
+    "clientAddress": null,
+    "date": 1798016733801,
+    "platform": "lm-processor",
+    "source": "NightlyLeagueUpdateTaskProcessor"
+   },
+   "date": 1798016733801,
+   "dateEdited": 1798016733801,
+   "id": "7453b14b-697c-4f38-85cf-4a67e83a3f25",
+   "isDeleted": false,
+   "isEdited": true,
+   "lastUpdateInfo": {
+    "clientAddress": null,
+    "date": 1798016733801,
+    "platform": "lm-processor",
+    "source": "NightlyLeagueUpdateTaskProcessor"
+   },
+   "messages": [
+    {
+     "author": "NightlyLeagueUpdateTaskProcessor",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1798016733801,
+      "platform": "lm-processor",
+      "source": "NightlyLeagueUpdateTaskProcessor"
+     },
+     "date": 1798016733801,
+     "id": "21d50a7c-c9de-4dd7-9412-468ea9416f5f",
+     "isDeleted": false,
+     "isEdited": false,
+     "isUnread": true,
+     "messageTypeId": 181,
+     "targetId": 4832955,
+     "to": 1,
+     "topicId": "7453b14b-697c-4f38-85cf-4a67e83a3f25"
+    },
+    {
+     "author": "NightlyLeagueUpdateTaskProcessor",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1798016733801,
+      "platform": "lm-processor",
+      "source": "NightlyLeagueUpdateTaskProcessor"
+     },
+     "date": 1798016733801,
+     "from": 0,
+     "id": "d3df8270-61a6-467d-9e6a-814464e408be",
+     "isDeleted": false,
+     "isEdited": false,
+     "isUnread": true,
+     "messageTypeId": 180,
+     "targetId": -16034,
+     "to": 1,
+     "topicId": "7453b14b-697c-4f38-85cf-4a67e83a3f25"
+    }
+   ],
+   "totalMessageCount": 2,
+   "type": "ACTIVITY_TRANSACTIONS",
+   "unreadMessageCount": 2
+  },
+  {
    "author": "{111818ED-6AC7-4177-965C-ED5C9ADFD962}",
    "creationInfo": {
     "clientAddress": null,
@@ -45459,6 +45785,70 @@
    "unreadMessageCount": 2
   },
   {
+   "author": "{009F1E8C-ED80-4878-BF9B-956FF340550D}",
+   "creationInfo": {
+    "clientAddress": null,
+    "date": 1798033099857,
+    "platform": "espn-fantasy-app-ios",
+    "source": "{009F1E8C-ED80-4878-BF9B-956FF340550D}"
+   },
+   "date": 1798033099857,
+   "dateEdited": 1798033099857,
+   "id": "7af009cf-8059-4e0f-8f73-750c7d253423",
+   "isDeleted": false,
+   "isEdited": true,
+   "lastUpdateInfo": {
+    "clientAddress": null,
+    "date": 1798033099857,
+    "platform": "espn-fantasy-app-ios",
+    "source": "{009F1E8C-ED80-4878-BF9B-956FF340550D}"
+   },
+   "messages": [
+    {
+     "author": "{009F1E8C-ED80-4878-BF9B-956FF340550D}",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1798033099857,
+      "platform": "espn-fantasy-app-ios",
+      "source": "{009F1E8C-ED80-4878-BF9B-956FF340550D}"
+     },
+     "date": 1798033099857,
+     "from": 20,
+     "id": "ff200961-5cc4-4286-b4f0-2076e6095551",
+     "isDeleted": false,
+     "isEdited": false,
+     "isUnread": true,
+     "messageTypeId": 188,
+     "targetId": 4426385,
+     "to": 23,
+     "topicId": "7af009cf-8059-4e0f-8f73-750c7d253423"
+    },
+    {
+     "author": "{009F1E8C-ED80-4878-BF9B-956FF340550D}",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1798033099857,
+      "platform": "espn-fantasy-app-ios",
+      "source": "{009F1E8C-ED80-4878-BF9B-956FF340550D}"
+     },
+     "date": 1798033099857,
+     "from": 23,
+     "id": "47f6c077-3e1a-49e8-947b-0fc72900ea4c",
+     "isDeleted": false,
+     "isEdited": false,
+     "isUnread": true,
+     "messageTypeId": 188,
+     "targetId": 4711533,
+     "to": 20,
+     "topicId": "7af009cf-8059-4e0f-8f73-750c7d253423"
+    }
+   ],
+   "targetId": 16,
+   "totalMessageCount": 2,
+   "type": "ACTIVITY_TRANSACTIONS",
+   "unreadMessageCount": 2
+  },
+  {
    "author": "NightlyLeagueUpdateTaskProcessor",
    "creationInfo": {
     "clientAddress": null,
@@ -46061,6 +46451,68 @@
      "targetId": -16026,
      "to": 5,
      "topicId": "7c208079-d1e8-4835-8dfd-fa853dc766fb"
+    }
+   ],
+   "totalMessageCount": 2,
+   "type": "ACTIVITY_TRANSACTIONS",
+   "unreadMessageCount": 2
+  },
+  {
+   "author": "NightlyLeagueUpdateTaskProcessor",
+   "creationInfo": {
+    "clientAddress": null,
+    "date": 1798016733801,
+    "platform": "lm-processor",
+    "source": "NightlyLeagueUpdateTaskProcessor"
+   },
+   "date": 1798016733801,
+   "dateEdited": 1798016733801,
+   "id": "7c4019cd-b27a-427b-916f-70f358e59756",
+   "isDeleted": false,
+   "isEdited": true,
+   "lastUpdateInfo": {
+    "clientAddress": null,
+    "date": 1798016733801,
+    "platform": "lm-processor",
+    "source": "NightlyLeagueUpdateTaskProcessor"
+   },
+   "messages": [
+    {
+     "author": "NightlyLeagueUpdateTaskProcessor",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1798016733801,
+      "platform": "lm-processor",
+      "source": "NightlyLeagueUpdateTaskProcessor"
+     },
+     "date": 1798016733801,
+     "from": 0,
+     "id": "1354f11c-5f1c-444c-aeab-4794832966da",
+     "isDeleted": false,
+     "isEdited": false,
+     "isUnread": true,
+     "messageTypeId": 180,
+     "targetId": -16018,
+     "to": 10,
+     "topicId": "7c4019cd-b27a-427b-916f-70f358e59756"
+    },
+    {
+     "author": "NightlyLeagueUpdateTaskProcessor",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1798016733801,
+      "platform": "lm-processor",
+      "source": "NightlyLeagueUpdateTaskProcessor"
+     },
+     "date": 1798016733801,
+     "id": "e4fa14be-3cce-46af-be9f-bafd4a024b83",
+     "isDeleted": false,
+     "isEdited": false,
+     "isUnread": true,
+     "messageTypeId": 181,
+     "targetId": -16004,
+     "to": 10,
+     "topicId": "7c4019cd-b27a-427b-916f-70f358e59756"
     }
    ],
    "totalMessageCount": 2,
@@ -56028,6 +56480,70 @@
    "totalMessageCount": 1,
    "type": "ACTIVITY_TRANSACTIONS",
    "unreadMessageCount": 1
+  },
+  {
+   "author": "{009F1E8C-ED80-4878-BF9B-956FF340550D}",
+   "creationInfo": {
+    "clientAddress": null,
+    "date": 1798033147732,
+    "platform": "espn-fantasy-app-ios",
+    "source": "{009F1E8C-ED80-4878-BF9B-956FF340550D}"
+   },
+   "date": 1798033147732,
+   "dateEdited": 1798033147732,
+   "id": "9d48f067-ef52-418f-b7b0-635383336d74",
+   "isDeleted": false,
+   "isEdited": true,
+   "lastUpdateInfo": {
+    "clientAddress": null,
+    "date": 1798033147732,
+    "platform": "espn-fantasy-app-ios",
+    "source": "{009F1E8C-ED80-4878-BF9B-956FF340550D}"
+   },
+   "messages": [
+    {
+     "author": "{009F1E8C-ED80-4878-BF9B-956FF340550D}",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1798033147732,
+      "platform": "espn-fantasy-app-ios",
+      "source": "{009F1E8C-ED80-4878-BF9B-956FF340550D}"
+     },
+     "date": 1798033147732,
+     "from": 6,
+     "id": "5497faee-9153-40e5-bf4f-f7a2d31cc882",
+     "isDeleted": false,
+     "isEdited": false,
+     "isUnread": true,
+     "messageTypeId": 188,
+     "targetId": 4808766,
+     "to": 20,
+     "topicId": "9d48f067-ef52-418f-b7b0-635383336d74"
+    },
+    {
+     "author": "{009F1E8C-ED80-4878-BF9B-956FF340550D}",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1798033147732,
+      "platform": "espn-fantasy-app-ios",
+      "source": "{009F1E8C-ED80-4878-BF9B-956FF340550D}"
+     },
+     "date": 1798033147732,
+     "from": 20,
+     "id": "e5bd2813-2817-4782-b136-9f122db55fde",
+     "isDeleted": false,
+     "isEdited": false,
+     "isUnread": true,
+     "messageTypeId": 188,
+     "targetId": 4686728,
+     "to": 6,
+     "topicId": "9d48f067-ef52-418f-b7b0-635383336d74"
+    }
+   ],
+   "targetId": 16,
+   "totalMessageCount": 2,
+   "type": "ACTIVITY_TRANSACTIONS",
+   "unreadMessageCount": 2
   },
   {
    "author": "{009F1E8C-ED80-4878-BF9B-956FF340550D}",
@@ -67826,6 +68342,70 @@
     }
    ],
    "targetId": 3,
+   "totalMessageCount": 2,
+   "type": "ACTIVITY_TRANSACTIONS",
+   "unreadMessageCount": 2
+  },
+  {
+   "author": "{009F1E8C-ED80-4878-BF9B-956FF340550D}",
+   "creationInfo": {
+    "clientAddress": null,
+    "date": 1798033093842,
+    "platform": "espn-fantasy-app-ios",
+    "source": "{009F1E8C-ED80-4878-BF9B-956FF340550D}"
+   },
+   "date": 1798033093842,
+   "dateEdited": 1798033093842,
+   "id": "c307e23f-c612-4ba3-ae3e-0e0373098af7",
+   "isDeleted": false,
+   "isEdited": true,
+   "lastUpdateInfo": {
+    "clientAddress": null,
+    "date": 1798033093842,
+    "platform": "espn-fantasy-app-ios",
+    "source": "{009F1E8C-ED80-4878-BF9B-956FF340550D}"
+   },
+   "messages": [
+    {
+     "author": "{009F1E8C-ED80-4878-BF9B-956FF340550D}",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1798033093842,
+      "platform": "espn-fantasy-app-ios",
+      "source": "{009F1E8C-ED80-4878-BF9B-956FF340550D}"
+     },
+     "date": 1798033093842,
+     "from": 2,
+     "id": "21ed5062-97b0-4c83-ab01-a0414553ad57",
+     "isDeleted": false,
+     "isEdited": false,
+     "isUnread": true,
+     "messageTypeId": 188,
+     "targetId": 4711533,
+     "to": 23,
+     "topicId": "c307e23f-c612-4ba3-ae3e-0e0373098af7"
+    },
+    {
+     "author": "{009F1E8C-ED80-4878-BF9B-956FF340550D}",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1798033093842,
+      "platform": "espn-fantasy-app-ios",
+      "source": "{009F1E8C-ED80-4878-BF9B-956FF340550D}"
+     },
+     "date": 1798033093842,
+     "from": 23,
+     "id": "5ebbff88-32ae-40fc-a815-84e45620074e",
+     "isDeleted": false,
+     "isEdited": false,
+     "isUnread": true,
+     "messageTypeId": 188,
+     "targetId": 4890973,
+     "to": 2,
+     "topicId": "c307e23f-c612-4ba3-ae3e-0e0373098af7"
+    }
+   ],
+   "targetId": 16,
    "totalMessageCount": 2,
    "type": "ACTIVITY_TRANSACTIONS",
    "unreadMessageCount": 2

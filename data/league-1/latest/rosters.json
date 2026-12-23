@@ -122,27 +122,6 @@
    "status": "NORMAL"
   },
   {
-   "playerId": 4832955,
-   "name": "Emmett Johnson",
-   "pos": "RB",
-   "proTeamId": 12,
-   "lineupSlot": "BE",
-   "injuryStatus": "ACTIVE",
-   "active": true,
-   "acquisitionType": "TRADE",
-   "acquisitionDate": 1794967355489,
-   "eligibleSlots": [
-    25,
-    "RB",
-    "RB/WR",
-    "FLEX",
-    "OP",
-    "BE",
-    "IR"
-   ],
-   "status": "NORMAL"
-  },
-  {
    "playerId": 4038441,
    "name": "Justice Hill",
    "pos": "RB",
@@ -314,6 +293,23 @@
     "WR/TE",
     "FLEX",
     "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": -16034,
+   "name": "Texans D/ST",
+   "pos": "D/ST",
+   "proTeamId": 34,
+   "lineupSlot": "BE",
+   "injuryStatus": null,
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1798016733598,
+   "eligibleSlots": [
+    "D/ST",
     "BE",
     "IR"
    ],
@@ -2907,17 +2903,22 @@
    "status": "NORMAL"
   },
   {
-   "playerId": 2971573,
-   "name": "Ka'imi Fairbairn",
-   "pos": "K",
-   "proTeamId": 34,
+   "playerId": 4699354,
+   "name": "Harrison Wallace III",
+   "pos": "WR",
+   "proTeamId": 22,
    "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
    "active": true,
    "acquisitionType": "ADD",
-   "acquisitionDate": 1796819967958,
+   "acquisitionDate": 1798016733609,
    "eligibleSlots": [
-    "K",
+    25,
+    "RB/WR",
+    "WR",
+    "WR/TE",
+    "FLEX",
+    "OP",
     "BE",
     "IR"
    ],
@@ -3149,61 +3150,6 @@
    "status": "NORMAL"
   },
   {
-   "playerId": 17372,
-   "name": "Chris Boswell",
-   "pos": "K",
-   "proTeamId": 23,
-   "lineupSlot": "K",
-   "injuryStatus": "QUESTIONABLE",
-   "active": true,
-   "acquisitionType": "ADD",
-   "acquisitionDate": 1794429772395,
-   "eligibleSlots": [
-    "K",
-    "BE",
-    "IR"
-   ],
-   "status": "NORMAL"
-  },
-  {
-   "playerId": 4360438,
-   "name": "Brandon Aiyuk",
-   "pos": "WR",
-   "proTeamId": 0,
-   "lineupSlot": "BE",
-   "injuryStatus": "ACTIVE",
-   "active": true,
-   "acquisitionType": "ADD",
-   "acquisitionDate": 1795641122810,
-   "eligibleSlots": [
-    "RB/WR",
-    "WR",
-    "WR/TE",
-    "FLEX",
-    "OP",
-    "BE",
-    "IR"
-   ],
-   "status": "NORMAL"
-  },
-  {
-   "playerId": -16004,
-   "name": "Bengals D/ST",
-   "pos": "D/ST",
-   "proTeamId": 4,
-   "lineupSlot": "D/ST",
-   "injuryStatus": null,
-   "active": true,
-   "acquisitionType": "ADD",
-   "acquisitionDate": 1796199829608,
-   "eligibleSlots": [
-    "D/ST",
-    "BE",
-    "IR"
-   ],
-   "status": "NORMAL"
-  },
-  {
    "playerId": 4242557,
    "name": "Colby Parkinson",
    "pos": "TE",
@@ -3263,6 +3209,60 @@
     "IR"
    ],
    "status": "NORMAL"
+  },
+  {
+   "playerId": 3116389,
+   "name": "Samaje Perine",
+   "pos": "RB",
+   "proTeamId": 4,
+   "lineupSlot": "BE",
+   "injuryStatus": "QUESTIONABLE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1798016733600,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": -16018,
+   "name": "Saints D/ST",
+   "pos": "D/ST",
+   "proTeamId": 18,
+   "lineupSlot": "D/ST",
+   "injuryStatus": null,
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1798016733610,
+   "eligibleSlots": [
+    "D/ST",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4249087,
+   "name": "Matt Gay",
+   "pos": "K",
+   "proTeamId": 13,
+   "lineupSlot": "K",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1798016733612,
+   "eligibleSlots": [
+    "K",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
   }
  ],
  "11": [
@@ -3271,7 +3271,7 @@
    "name": "Ashton Jeanty",
    "pos": "RB",
    "proTeamId": 13,
-   "lineupSlot": "FLEX",
+   "lineupSlot": "RB",
    "injuryStatus": "ACTIVE",
    "active": true,
    "acquisitionType": "DRAFT",
@@ -3309,7 +3309,7 @@
    "name": "Zach Charbonnet",
    "pos": "RB",
    "proTeamId": 26,
-   "lineupSlot": "BE",
+   "lineupSlot": "FLEX",
    "injuryStatus": "QUESTIONABLE",
    "active": true,
    "acquisitionType": "DRAFT",
@@ -3367,7 +3367,7 @@
    "name": "Ollie Gordon II",
    "pos": "RB",
    "proTeamId": 15,
-   "lineupSlot": "RB",
+   "lineupSlot": "BE",
    "injuryStatus": "QUESTIONABLE",
    "active": true,
    "acquisitionType": "ADD",
@@ -3528,7 +3528,7 @@
    "name": "Mason Taylor",
    "pos": "TE",
    "proTeamId": 20,
-   "lineupSlot": "TE",
+   "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
    "active": true,
    "acquisitionType": "ADD",
@@ -3561,26 +3561,6 @@
    "status": "NORMAL"
   },
   {
-   "playerId": 3054212,
-   "name": "Jonnu Smith",
-   "pos": "TE",
-   "proTeamId": 9,
-   "lineupSlot": "BE",
-   "injuryStatus": "ACTIVE",
-   "active": true,
-   "acquisitionType": "ADD",
-   "acquisitionDate": 1797409641203,
-   "eligibleSlots": [
-    "WR/TE",
-    "TE",
-    "FLEX",
-    "OP",
-    "BE",
-    "IR"
-   ],
-   "status": "NORMAL"
-  },
-  {
    "playerId": 4429084,
    "name": "Anthony Richardson Sr.",
    "pos": "QB",
@@ -3592,6 +3572,26 @@
    "acquisitionDate": 1797409641236,
    "eligibleSlots": [
     "QB",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4686728,
+   "name": "Gunnar Helm",
+   "pos": "TE",
+   "proTeamId": 10,
+   "lineupSlot": "TE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1798016733597,
+   "eligibleSlots": [
+    "WR/TE",
+    "TE",
+    "FLEX",
     "OP",
     "BE",
     "IR"
