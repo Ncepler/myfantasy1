@@ -3094,26 +3094,6 @@
    "status": "NORMAL"
   },
   {
-   "playerId": 3929630,
-   "name": "Saquon Barkley",
-   "pos": "RB",
-   "proTeamId": 21,
-   "lineupSlot": "RB",
-   "injuryStatus": "INJURY_RESERVE",
-   "active": true,
-   "acquisitionType": "TRADE",
-   "acquisitionDate": 1791397748005,
-   "eligibleSlots": [
-    "RB",
-    "RB/WR",
-    "FLEX",
-    "OP",
-    "BE",
-    "IR"
-   ],
-   "status": "NORMAL"
-  },
-  {
    "playerId": 3068267,
    "name": "Austin Ekeler",
    "pos": "RB",
@@ -3238,6 +3218,26 @@
    "active": true,
    "acquisitionType": "ADD",
    "acquisitionDate": 1798057339631,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4429013,
+   "name": "Tank Bigsby",
+   "pos": "RB",
+   "proTeamId": 21,
+   "lineupSlot": "RB",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1798083774508,
    "eligibleSlots": [
     "RB",
     "RB/WR",
