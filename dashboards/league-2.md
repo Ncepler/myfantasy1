@@ -1,32 +1,34 @@
 **[League 1 (Noah Cepler)](league-1.md) · [League 2 (Fresca)](league-2.md)**
 
-# League 2: Fresca (11-3, #1 seed)
+# League 2: Fresca (#1 seed) — SEMIFINAL
 
-_Thursday, week 15. ESPN data from 2026-12-17 17:55 UTC. [Report](../reports/league-2/2026-12-17-thursday.md)._
+_Thursday, week 16. ESPN data from 2026-12-24 18:44 UTC. [Report](../reports/league-2/2026-12-24-thursday.md)._
 
-> **Week-16 semifinal: probably vs Baby Back Gibbs** (fixed bracket; confirm in the app). Lawrence is still OUT (concussion; no clearance news). **Add QB Fernando Mendoza (proj 20.7), drop Rachaad White.** Bijan is QUESTIONABLE (reason unverified). [Monday report](../reports/league-2/2026-12-21-monday.md)
-
-## Week 15: bye
-No game this week. The semifinal is week 16 against a winner of:
-- Jaron vs Baby Back Gibbs
-- I Chase Brown Kids vs bathroom method
+## Week 16: vs Baby Back Gibbs (semifinal)
 
 ## Start/Sit
-Nothing to set. The week-16 lineup comes next Thursday.
+| Slot | Player | Proj | Conf |
+|---|---|---|---|
+| QB | **Mendoza (add)** | 21.2 | Med |
+| RB | Pollard | 22.1 | Med |
+| RB | Robinson (Q, knee) | 18.6 | Low |
+| WR | Golden | 16.5 | Med |
+| WR | Higgins | 14.0 | Med |
+| TE | Bowers (Q) | 16.7 | Low |
+| FLEX | **McBride** | 14.7 | High |
+| K | **J. Sanders (add)** | 12.7 | Med |
+| D/ST | Bills | 4.2 | Low |
 
-## Waiver targets (for week 16; decide next week)
-- K Jason Sanders over Bates, 49ers D/ST over Bills: both clear the bar for week 15, but recheck for week 16
-- Claims by Tuesday. Keep McBride, Bowers, Higgins
+If Bijan is out, start Skattebo. If Bowers is out, McBride goes to TE and Metcalf to FLEX.
+
+## Waiver targets (free agents, instant)
+1. QB Fernando Mendoza, drop Rachaad White
+2. K Jason Sanders, drop Tyjae Spears
+3. Optional: Saints D/ST, drop Calvin Ridley
 
 ## Trade ideas
 Trade deadline passed.
 
-## Playoff seeds
-| # | Team | W-L |
-|---|---|---|
-| **1** | **Fresca (bye)** | 11-3 |
-| 2 | Commisioners List (bye) | 8-6 |
-| 3 | I Chase Brown Kids | 8-6 |
-| 4 | Jaron | 8-6 |
-| 5 | Baby Back Gibbs | 7-7 |
-| 6 | bathroom method | 7-7 |
+## Bracket
+- Semis: **Fresca vs Baby Back Gibbs**; Commisioners List vs bathroom method
+- Final: week 17
