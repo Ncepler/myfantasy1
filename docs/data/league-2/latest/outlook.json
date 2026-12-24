@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-24T18:44:08.029840Z",
+ "generated_utc": "2026-12-24T23:41:49.378965Z",
  "current_week": 16,
  "next_week": 17,
  "final_regular_week": 14,
@@ -723,7 +723,7 @@
     "as": 0.0,
     "winner": "UNDECIDED",
     "live": true,
-    "p_home": 0.341,
+    "p_home": 0.348,
     "status": "open",
     "rem_home": [
      {
@@ -809,11 +809,11 @@
       "state": "pre"
      },
      {
-      "name": "Tetairoa McMillan",
+      "name": "Jameson Williams",
       "pos": "WR",
-      "team": 29,
-      "mean": 13.7,
-      "when": "12/27 - 1:00 PM EST",
+      "team": 8,
+      "mean": 13.1,
+      "when": "12/28 - 8:15 PM EST",
       "state": "pre"
      },
      {
@@ -1360,7 +1360,7 @@
     "id": 6,
     "name": "bathroom method",
     "p_playoffs": 1.0,
-    "exp_wins": 7.66
+    "exp_wins": 7.65
    },
    {
     "id": 7,
@@ -1378,7 +1378,7 @@
     "id": 10,
     "name": "Commisioners List",
     "p_playoffs": 1.0,
-    "exp_wins": 8.34
+    "exp_wins": 8.35
    },
    {
     "id": 1,
@@ -1586,7 +1586,7 @@
       "away": 6,
       "winner": 6,
       "mine": false,
-      "p": 0.659
+      "p": 0.652
      },
      {
       "week": 16,
@@ -1605,7 +1605,7 @@
       "p": 0.225
      }
     ],
-    "share": 0.044,
+    "share": 0.043,
     "p_playoffs": 1.0,
     "score_typical": null
    },
@@ -1625,7 +1625,7 @@
       "away": 6,
       "winner": 6,
       "mine": false,
-      "p": 0.659
+      "p": 0.652
      },
      {
       "week": 16,
@@ -1644,7 +1644,7 @@
       "p": 0.775
      }
     ],
-    "share": 0.09,
+    "share": 0.089,
     "p_playoffs": 1.0,
     "score_typical": null
    },
@@ -1664,7 +1664,7 @@
       "away": 6,
       "winner": 6,
       "mine": false,
-      "p": 0.659
+      "p": 0.652
      },
      {
       "week": 16,
@@ -1703,7 +1703,7 @@
       "away": 6,
       "winner": 6,
       "mine": false,
-      "p": 0.659
+      "p": 0.652
      },
      {
       "week": 16,
@@ -1722,7 +1722,7 @@
       "p": 0.775
      }
     ],
-    "share": 0.154,
+    "share": 0.153,
     "p_playoffs": 1.0,
     "score_typical": null
    },
@@ -1742,7 +1742,7 @@
       "away": 6,
       "winner": 10,
       "mine": false,
-      "p": 0.341
+      "p": 0.348
      },
      {
       "week": 16,
@@ -1761,7 +1761,7 @@
       "p": 0.775
      }
     ],
-    "share": 0.088,
+    "share": 0.09,
     "p_playoffs": 1.0,
     "score_typical": null
    }
@@ -1790,7 +1790,7 @@
     "name": "Trevor Lawrence",
     "pos": "QB",
     "slot": "QB",
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "team": 30,
     "proj": 15.9,
     "adj": 15.9,
@@ -1870,7 +1870,7 @@
     "name": "Brock Bowers",
     "pos": "TE",
     "slot": "TE",
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "team": 13,
     "proj": 16.0,
     "adj": 16.0,
