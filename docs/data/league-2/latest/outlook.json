@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-23T20:41:02.995612Z",
+ "generated_utc": "2026-12-24T01:29:07.811918Z",
  "current_week": 16,
  "next_week": 17,
  "final_regular_week": 14,
@@ -723,7 +723,7 @@
     "as": 0.0,
     "winner": "UNDECIDED",
     "live": true,
-    "p_home": 0.341,
+    "p_home": 0.348,
     "status": "open",
     "rem_home": [
      {
@@ -754,7 +754,7 @@
       "name": "DeVonta Smith",
       "pos": "WR",
       "team": 21,
-      "mean": 15.1,
+      "mean": 15.8,
       "when": "12/24 - 8:15 PM EST",
       "state": "pre"
      },
@@ -812,7 +812,7 @@
       "name": "Tetairoa McMillan",
       "pos": "WR",
       "team": 29,
-      "mean": 13.6,
+      "mean": 13.7,
       "when": "12/27 - 1:00 PM EST",
       "state": "pre"
      },
@@ -881,7 +881,7 @@
     "as": 0.0,
     "winner": "UNDECIDED",
     "live": true,
-    "p_home": 0.796,
+    "p_home": 0.625,
     "status": "open",
     "rem_home": [
      {
@@ -920,7 +920,7 @@
       "name": "Zach Charbonnet",
       "pos": "RB",
       "team": 26,
-      "mean": 15.7,
+      "mean": 0.0,
       "when": "12/25 - 8:15 PM EST",
       "state": "pre"
      },
@@ -1039,7 +1039,7 @@
     "as": 0.0,
     "winner": "UNDECIDED",
     "live": true,
-    "p_home": 0.224,
+    "p_home": 0.225,
     "status": "open",
     "rem_home": [
      {
@@ -1176,7 +1176,7 @@
       "name": "Steelers D/ST",
       "pos": "D/ST",
       "team": 23,
-      "mean": 6.4,
+      "mean": 6.3,
       "when": "12/27 - 1:00 PM EST",
       "state": "pre"
      }
@@ -1189,7 +1189,7 @@
     "as": 0.0,
     "winner": "UNDECIDED",
     "live": true,
-    "p_home": 0.241,
+    "p_home": 0.242,
     "status": "open",
     "rem_home": [
      {
@@ -1252,7 +1252,7 @@
       "name": "AJ Barner",
       "pos": "TE",
       "team": 26,
-      "mean": 7.1,
+      "mean": 7.2,
       "when": "12/25 - 8:15 PM EST",
       "state": "pre"
      },
@@ -1348,19 +1348,19 @@
     "id": 3,
     "name": "I Chase Brown Kids",
     "p_playoffs": 1.0,
-    "exp_wins": 8.8
+    "exp_wins": 8.62
    },
    {
     "id": 4,
     "name": "Jaron",
     "p_playoffs": 1.0,
-    "exp_wins": 8.2
+    "exp_wins": 8.38
    },
    {
     "id": 6,
     "name": "bathroom method",
     "p_playoffs": 1.0,
-    "exp_wins": 7.66
+    "exp_wins": 7.65
    },
    {
     "id": 7,
@@ -1378,7 +1378,7 @@
     "id": 10,
     "name": "Commisioners List",
     "p_playoffs": 1.0,
-    "exp_wins": 8.34
+    "exp_wins": 8.35
    },
    {
     "id": 1,
@@ -1586,7 +1586,7 @@
       "away": 6,
       "winner": 6,
       "mine": false,
-      "p": 0.659
+      "p": 0.652
      },
      {
       "week": 16,
@@ -1594,7 +1594,7 @@
       "away": 4,
       "winner": 3,
       "mine": false,
-      "p": 0.796
+      "p": 0.625
      },
      {
       "week": 16,
@@ -1602,10 +1602,10 @@
       "away": 9,
       "winner": 5,
       "mine": false,
-      "p": 0.224
+      "p": 0.225
      }
     ],
-    "share": 0.055,
+    "share": 0.043,
     "p_playoffs": 1.0,
     "score_typical": null
    },
@@ -1625,7 +1625,7 @@
       "away": 6,
       "winner": 6,
       "mine": false,
-      "p": 0.659
+      "p": 0.652
      },
      {
       "week": 16,
@@ -1633,7 +1633,7 @@
       "away": 4,
       "winner": 4,
       "mine": false,
-      "p": 0.204
+      "p": 0.375
      },
      {
       "week": 16,
@@ -1641,10 +1641,10 @@
       "away": 9,
       "winner": 9,
       "mine": false,
-      "p": 0.776
+      "p": 0.775
      }
     ],
-    "share": 0.051,
+    "share": 0.094,
     "p_playoffs": 1.0,
     "score_typical": null
    },
@@ -1664,7 +1664,46 @@
       "away": 6,
       "winner": 6,
       "mine": false,
-      "p": 0.659
+      "p": 0.652
+     },
+     {
+      "week": 16,
+      "home": 3,
+      "away": 4,
+      "winner": 4,
+      "mine": false,
+      "p": 0.375
+     },
+     {
+      "week": 16,
+      "home": 5,
+      "away": 9,
+      "winner": 5,
+      "mine": false,
+      "p": 0.225
+     }
+    ],
+    "share": 0.026,
+    "p_playoffs": 1.0,
+    "score_typical": null
+   },
+   {
+    "games": [
+     {
+      "week": 16,
+      "home": 7,
+      "away": 8,
+      "winner": 8,
+      "mine": true,
+      "p": 0.484
+     },
+     {
+      "week": 16,
+      "home": 10,
+      "away": 6,
+      "winner": 6,
+      "mine": false,
+      "p": 0.652
      },
      {
       "week": 16,
@@ -1672,7 +1711,7 @@
       "away": 4,
       "winner": 3,
       "mine": false,
-      "p": 0.796
+      "p": 0.625
      },
      {
       "week": 16,
@@ -1680,49 +1719,10 @@
       "away": 9,
       "winner": 9,
       "mine": false,
-      "p": 0.776
+      "p": 0.775
      }
     ],
-    "share": 0.199,
-    "p_playoffs": 1.0,
-    "score_typical": null
-   },
-   {
-    "games": [
-     {
-      "week": 16,
-      "home": 7,
-      "away": 8,
-      "winner": 8,
-      "mine": true,
-      "p": 0.484
-     },
-     {
-      "week": 16,
-      "home": 10,
-      "away": 6,
-      "winner": 6,
-      "mine": false,
-      "p": 0.659
-     },
-     {
-      "week": 16,
-      "home": 3,
-      "away": 4,
-      "winner": 4,
-      "mine": false,
-      "p": 0.204
-     },
-     {
-      "week": 16,
-      "home": 5,
-      "away": 9,
-      "winner": 5,
-      "mine": false,
-      "p": 0.224
-     }
-    ],
-    "share": 0.015,
+    "share": 0.153,
     "p_playoffs": 1.0,
     "score_typical": null
    },
@@ -1742,7 +1742,7 @@
       "away": 6,
       "winner": 10,
       "mine": false,
-      "p": 0.341
+      "p": 0.348
      },
      {
       "week": 16,
@@ -1750,7 +1750,7 @@
       "away": 4,
       "winner": 3,
       "mine": false,
-      "p": 0.796
+      "p": 0.625
      },
      {
       "week": 16,
@@ -1758,10 +1758,10 @@
       "away": 9,
       "winner": 9,
       "mine": false,
-      "p": 0.776
+      "p": 0.775
      }
     ],
-    "share": 0.107,
+    "share": 0.087,
     "p_playoffs": 1.0,
     "score_typical": null
    }
@@ -1870,7 +1870,7 @@
     "name": "Brock Bowers",
     "pos": "TE",
     "slot": "TE",
-    "inj": "ACTIVE",
+    "inj": "QUESTIONABLE",
     "team": 13,
     "proj": 16.0,
     "adj": 16.0,
