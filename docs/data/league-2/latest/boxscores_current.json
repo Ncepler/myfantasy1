@@ -123,7 +123,7 @@
   "away": {
    "teamId": 8,
    "totalPoints": 0.0,
-   "liveTotal": 0,
+   "liveTotal": 4.3,
    "lineup": [
     {
      "name": "Jahmyr Gibbs",
@@ -144,7 +144,7 @@
      "playerId": 4258173,
      "proTeamId": 34,
      "slot": "WR",
-     "points": 0.0
+     "points": 4.3
     },
     {
      "name": "Breece Hall",
@@ -172,7 +172,7 @@
      "playerId": 3121023,
      "proTeamId": 21,
      "slot": "BE",
-     "points": 0.0
+     "points": 6.9
     },
     {
      "name": "Patrick Mahomes",
@@ -252,7 +252,7 @@
   "home": {
    "teamId": 10,
    "totalPoints": 0.0,
-   "liveTotal": 0,
+   "liveTotal": 7.4,
    "lineup": [
     {
      "name": "Christian McCaffrey",
@@ -280,7 +280,7 @@
      "playerId": 4241478,
      "proTeamId": 21,
      "slot": "FLEX",
-     "points": 0.0
+     "points": 7.4
     },
     {
      "name": "Drake Maye",
@@ -455,7 +455,7 @@
      "playerId": 4432577,
      "proTeamId": 34,
      "slot": "BE",
-     "points": 0.0
+     "points": 14.06
     },
     {
      "name": "Cam Little",
@@ -633,7 +633,7 @@
   "away": {
    "teamId": 4,
    "totalPoints": 0.0,
-   "liveTotal": 0,
+   "liveTotal": 4.0,
    "lineup": [
     {
      "name": "Jonathan Taylor",
@@ -731,7 +731,7 @@
      "playerId": 2971573,
      "proTeamId": 34,
      "slot": "K",
-     "points": 0.0
+     "points": 4.0
     },
     {
      "name": "Tyler Shough",
@@ -853,14 +853,14 @@
      "playerId": 4429059,
      "proTeamId": 34,
      "slot": "BE",
-     "points": 0.4
+     "points": 9.9
     },
     {
      "name": "Xavier Hutchinson",
      "playerId": 4686422,
      "proTeamId": 34,
      "slot": "BE",
-     "points": 0.0
+     "points": 3.5
     },
     {
      "name": "Drew Stevens",
