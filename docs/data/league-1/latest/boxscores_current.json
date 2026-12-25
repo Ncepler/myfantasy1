@@ -217,13 +217,6 @@
      "points": 0.0
     },
     {
-     "name": "Mason Taylor",
-     "playerId": 4808766,
-     "proTeamId": 20,
-     "slot": "BE",
-     "points": 0.0
-    },
-    {
      "name": "Steelers D/ST",
      "playerId": -16023,
      "proTeamId": 23,
@@ -242,6 +235,13 @@
      "playerId": 4686728,
      "proTeamId": 10,
      "slot": "TE",
+     "points": 0.0
+    },
+    {
+     "name": "Xavier Restrepo",
+     "playerId": 4431353,
+     "proTeamId": 10,
+     "slot": "BE",
      "points": 0.0
     }
    ]
@@ -318,13 +318,6 @@
      "points": 0.0
     },
     {
-     "name": "Isiah Pacheco",
-     "playerId": 4361529,
-     "proTeamId": 8,
-     "slot": "BE",
-     "points": 0.0
-    },
-    {
      "name": "Konata Mumpfield",
      "playerId": 4710855,
      "proTeamId": 14,
@@ -365,13 +358,20 @@
      "proTeamId": 21,
      "slot": "RB",
      "points": 13.7
+    },
+    {
+     "name": "Joe Mixon",
+     "playerId": 3116385,
+     "proTeamId": 0,
+     "slot": "BE",
+     "points": 0.0
     }
    ]
   },
   "away": {
    "teamId": 1,
    "totalPoints": 0.0,
-   "liveTotal": 10.0,
+   "liveTotal": 11.7,
    "lineup": [
     {
      "name": "Josh Allen",
@@ -434,7 +434,7 @@
      "playerId": 4047365,
      "proTeamId": 9,
      "slot": "RB",
-     "points": 0.0
+     "points": 0.7000000000000001
     },
     {
      "name": "Josh Downs",
@@ -462,7 +462,7 @@
      "playerId": 17427,
      "proTeamId": 3,
      "slot": "K",
-     "points": 0.0
+     "points": 1.0
     },
     {
      "name": "Ted Hurst III",
@@ -493,7 +493,7 @@
   "home": {
    "teamId": 3,
    "totalPoints": 0.0,
-   "liveTotal": 0,
+   "liveTotal": 7.1,
    "lineup": [
     {
      "name": "Javonte Williams",
@@ -507,14 +507,14 @@
      "playerId": 4431299,
      "proTeamId": 3,
      "slot": "WR",
-     "points": 0.0
+     "points": 7.1
     },
     {
      "name": "Kyle Monangai",
      "playerId": 4608686,
      "proTeamId": 3,
      "slot": "BE",
-     "points": 0.0
+     "points": 1.0
     },
     {
      "name": "KC Concepcion",
@@ -612,7 +612,7 @@
   "away": {
    "teamId": 8,
    "totalPoints": 0.0,
-   "liveTotal": 0,
+   "liveTotal": 5.8,
    "lineup": [
     {
      "name": "Jonathan Taylor",
@@ -647,7 +647,7 @@
      "playerId": 4248528,
      "proTeamId": 9,
      "slot": "WR",
-     "points": 0.0
+     "points": 5.800000000000001
     },
     {
      "name": "Vikings D/ST",
@@ -860,7 +860,7 @@
   "away": {
    "teamId": 12,
    "totalPoints": 0.0,
-   "liveTotal": 0,
+   "liveTotal": 4.1,
    "lineup": [
     {
      "name": "Kenneth Walker III",
@@ -930,7 +930,7 @@
      "playerId": 4723086,
      "proTeamId": 3,
      "slot": "TE",
-     "points": 0.0
+     "points": 4.1
     },
     {
      "name": "Kirk Cousins",
@@ -954,7 +954,7 @@
   "home": {
    "teamId": 5,
    "totalPoints": 0.0,
-   "liveTotal": 3.0,
+   "liveTotal": 5.4,
    "lineup": [
     {
      "name": "Tetairoa McMillan",
@@ -1045,7 +1045,7 @@
      "playerId": 4036378,
      "proTeamId": 9,
      "slot": "QB",
-     "points": 0.0
+     "points": 2.4
     },
     {
      "name": "Eagles D/ST",
@@ -1202,7 +1202,7 @@
   "home": {
    "teamId": 6,
    "totalPoints": 0.0,
-   "liveTotal": 0,
+   "liveTotal": 8.1,
    "lineup": [
     {
      "name": "Omarion Hampton",
@@ -1230,14 +1230,14 @@
      "playerId": 4259545,
      "proTeamId": 3,
      "slot": "BE",
-     "points": 0.0
+     "points": 4.0
     },
     {
      "name": "Caleb Williams",
      "playerId": 4431611,
      "proTeamId": 3,
      "slot": "QB",
-     "points": 0.0
+     "points": 5.9
     },
     {
      "name": "Xavier Worthy",
@@ -1286,7 +1286,7 @@
      "playerId": 4701936,
      "proTeamId": 9,
      "slot": "WR",
-     "points": 0.0
+     "points": 2.2
     },
     {
      "name": "Harold Fannin Jr.",

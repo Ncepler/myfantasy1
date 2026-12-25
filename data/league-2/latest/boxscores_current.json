@@ -4,7 +4,7 @@
   "home": {
    "teamId": 7,
    "totalPoints": 0.0,
-   "liveTotal": 0,
+   "liveTotal": 2.2,
    "lineup": [
     {
      "name": "Bijan Robinson",
@@ -74,7 +74,7 @@
      "playerId": 4701936,
      "proTeamId": 9,
      "slot": "FLEX",
-     "points": 0.0
+     "points": 2.2
     },
     {
      "name": "Rachaad White",
@@ -123,7 +123,7 @@
   "away": {
    "teamId": 8,
    "totalPoints": 0.0,
-   "liveTotal": 4.3,
+   "liveTotal": 17.0,
    "lineup": [
     {
      "name": "Jahmyr Gibbs",
@@ -158,14 +158,14 @@
      "playerId": 4248528,
      "proTeamId": 9,
      "slot": "WR",
-     "points": 0.0
+     "points": 5.800000000000001
     },
     {
      "name": "Caleb Williams",
      "playerId": 4431611,
      "proTeamId": 3,
      "slot": "QB",
-     "points": 0.0
+     "points": 5.9
     },
     {
      "name": "Dallas Goedert",
@@ -193,7 +193,7 @@
      "playerId": 17427,
      "proTeamId": 3,
      "slot": "K",
-     "points": 0.0
+     "points": 1.0
     },
     {
      "name": "Jacoby Brissett",
@@ -378,7 +378,7 @@
   "away": {
    "teamId": 6,
    "totalPoints": 0.0,
-   "liveTotal": 0,
+   "liveTotal": 0.7,
    "lineup": [
     {
      "name": "Jaxon Smith-Njigba",
@@ -441,7 +441,7 @@
      "playerId": 4047365,
      "proTeamId": 9,
      "slot": "RB",
-     "points": 0.0
+     "points": 0.7000000000000001
     },
     {
      "name": "Jonah Coleman",
@@ -479,13 +479,6 @@
      "points": 0.0
     },
     {
-     "name": "Cade Otton",
-     "playerId": 4243331,
-     "proTeamId": 27,
-     "slot": "TE",
-     "points": 0.0
-    },
-    {
      "name": "Pat Bryant",
      "playerId": 4600981,
      "proTeamId": 7,
@@ -497,6 +490,13 @@
      "playerId": 4887558,
      "proTeamId": 26,
      "slot": "BE",
+     "points": 0.0
+    },
+    {
+     "name": "Gunnar Helm",
+     "playerId": 4686728,
+     "proTeamId": 10,
+     "slot": "TE",
      "points": 0.0
     }
    ]
@@ -556,7 +556,7 @@
      "playerId": 4431299,
      "proTeamId": 3,
      "slot": "BE",
-     "points": 0.0
+     "points": 7.1
     },
     {
      "name": "George Kittle",
@@ -605,7 +605,7 @@
      "playerId": 4608686,
      "proTeamId": 3,
      "slot": "BE",
-     "points": 0.0
+     "points": 1.0
     },
     {
      "name": "Anthony Richardson Sr.",
@@ -790,7 +790,7 @@
      "playerId": 4723086,
      "proTeamId": 3,
      "slot": "BE",
-     "points": 0.0
+     "points": 4.1
     },
     {
      "name": "Joe Burrow",
@@ -1122,7 +1122,7 @@
   "away": {
    "teamId": 1,
    "totalPoints": 0.0,
-   "liveTotal": 0,
+   "liveTotal": 4.0,
    "lineup": [
     {
      "name": "Ja'Marr Chase",
@@ -1157,7 +1157,7 @@
      "playerId": 4259545,
      "proTeamId": 3,
      "slot": "RB",
-     "points": 0.0
+     "points": 4.0
     },
     {
      "name": "David Montgomery",
@@ -1213,7 +1213,7 @@
      "playerId": 4036378,
      "proTeamId": 9,
      "slot": "BE",
-     "points": 0.0
+     "points": 2.4
     },
     {
      "name": "Seahawks D/ST",

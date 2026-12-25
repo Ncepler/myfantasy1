@@ -1927,26 +1927,6 @@
    "status": "NORMAL"
   },
   {
-   "playerId": 4243331,
-   "name": "Cade Otton",
-   "pos": "TE",
-   "proTeamId": 27,
-   "lineupSlot": "TE",
-   "injuryStatus": "ACTIVE",
-   "active": true,
-   "acquisitionType": "ADD",
-   "acquisitionDate": 1796870217697,
-   "eligibleSlots": [
-    "WR/TE",
-    "TE",
-    "FLEX",
-    "OP",
-    "BE",
-    "IR"
-   ],
-   "status": "NORMAL"
-  },
-  {
    "playerId": 4600981,
    "name": "Pat Bryant",
    "pos": "WR",
@@ -1980,6 +1960,26 @@
    "eligibleSlots": [
     "RB",
     "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4686728,
+   "name": "Gunnar Helm",
+   "pos": "TE",
+   "proTeamId": 10,
+   "lineupSlot": "TE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1798219406012,
+   "eligibleSlots": [
+    "WR/TE",
+    "TE",
     "FLEX",
     "OP",
     "BE",

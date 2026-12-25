@@ -3114,26 +3114,6 @@
    "status": "NORMAL"
   },
   {
-   "playerId": 4361529,
-   "name": "Isiah Pacheco",
-   "pos": "RB",
-   "proTeamId": 8,
-   "lineupSlot": "BE",
-   "injuryStatus": "QUESTIONABLE",
-   "active": true,
-   "acquisitionType": "ADD",
-   "acquisitionDate": 1797172007729,
-   "eligibleSlots": [
-    "RB",
-    "RB/WR",
-    "FLEX",
-    "OP",
-    "BE",
-    "IR"
-   ],
-   "status": "NORMAL"
-  },
-  {
    "playerId": 4710855,
    "name": "Konata Mumpfield",
    "pos": "WR",
@@ -3238,6 +3218,26 @@
    "active": true,
    "acquisitionType": "ADD",
    "acquisitionDate": 1798083774508,
+   "eligibleSlots": [
+    "RB",
+    "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 3116385,
+   "name": "Joe Mixon",
+   "pos": "RB",
+   "proTeamId": 0,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1798215072277,
    "eligibleSlots": [
     "RB",
     "RB/WR",
@@ -3508,26 +3508,6 @@
    "status": "NORMAL"
   },
   {
-   "playerId": 4808766,
-   "name": "Mason Taylor",
-   "pos": "TE",
-   "proTeamId": 20,
-   "lineupSlot": "BE",
-   "injuryStatus": "ACTIVE",
-   "active": true,
-   "acquisitionType": "ADD",
-   "acquisitionDate": 1796805045934,
-   "eligibleSlots": [
-    "WR/TE",
-    "TE",
-    "FLEX",
-    "OP",
-    "BE",
-    "IR"
-   ],
-   "status": "NORMAL"
-  },
-  {
    "playerId": -16023,
    "name": "Steelers D/ST",
    "pos": "D/ST",
@@ -3575,6 +3555,27 @@
    "eligibleSlots": [
     "WR/TE",
     "TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4431353,
+   "name": "Xavier Restrepo",
+   "pos": "WR",
+   "proTeamId": 10,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1798214190007,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
     "FLEX",
     "OP",
     "BE",
