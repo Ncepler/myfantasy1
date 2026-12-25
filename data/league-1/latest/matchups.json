@@ -1741,14 +1741,14 @@
    "teamId": 10,
    "totalPoints": 0.0,
    "pointsByScoringPeriod": {
-    "16": 0.0
+    "16": 0.6
    }
   },
   "away": {
    "teamId": 1,
    "totalPoints": 0.0,
    "pointsByScoringPeriod": {
-    "16": 0.0
+    "16": 10.0
    }
   }
  },
@@ -1798,7 +1798,7 @@
    "teamId": 5,
    "totalPoints": 0.0,
    "pointsByScoringPeriod": {
-    "16": 0.0
+    "16": 10.0
    }
   },
   "away": {

@@ -252,7 +252,7 @@
   "home": {
    "teamId": 10,
    "totalPoints": 0.0,
-   "liveTotal": 0,
+   "liveTotal": 0.6,
    "lineup": [
     {
      "name": "Ja'Marr Chase",
@@ -364,14 +364,14 @@
      "playerId": 4429013,
      "proTeamId": 21,
      "slot": "RB",
-     "points": 0.0
+     "points": 0.5999999999999999
     }
    ]
   },
   "away": {
    "teamId": 1,
    "totalPoints": 0.0,
-   "liveTotal": 0,
+   "liveTotal": 10.0,
    "lineup": [
     {
      "name": "Josh Allen",
@@ -476,7 +476,7 @@
      "playerId": -16034,
      "proTeamId": 34,
      "slot": "D/ST",
-     "points": 0.0
+     "points": 10.0
     },
     {
      "name": "Emanuel Wilson",
@@ -929,7 +929,7 @@
      "name": "Colston Loveland",
      "playerId": 4723086,
      "proTeamId": 3,
-     "slot": "BE",
+     "slot": "TE",
      "points": 0.0
     },
     {
@@ -943,7 +943,7 @@
      "name": "Greg Dulcich",
      "playerId": 4367209,
      "proTeamId": 15,
-     "slot": "TE",
+     "slot": "BE",
      "points": 0.0
     }
    ]
@@ -954,7 +954,7 @@
   "home": {
    "teamId": 5,
    "totalPoints": 0.0,
-   "liveTotal": 0,
+   "liveTotal": 10.0,
    "lineup": [
     {
      "name": "Tetairoa McMillan",
@@ -1052,7 +1052,7 @@
      "playerId": -16021,
      "proTeamId": 21,
      "slot": "D/ST",
-     "points": 0.0
+     "points": 10.0
     },
     {
      "name": "Cam Ward",

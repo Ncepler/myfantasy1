@@ -27134,6 +27134,70 @@
    "unreadMessageCount": 2
   },
   {
+   "author": "{9A53B8FE-76AB-435A-87E9-394F9534CF72}",
+   "creationInfo": {
+    "clientAddress": null,
+    "date": 1798160205103,
+    "platform": "espn-fantasy-app-ios",
+    "source": "{9A53B8FE-76AB-435A-87E9-394F9534CF72}"
+   },
+   "date": 1798160205103,
+   "dateEdited": 1798160205103,
+   "id": "4207a174-daf5-45e2-b687-7c9d339c7162",
+   "isDeleted": false,
+   "isEdited": true,
+   "lastUpdateInfo": {
+    "clientAddress": null,
+    "date": 1798160205103,
+    "platform": "espn-fantasy-app-ios",
+    "source": "{9A53B8FE-76AB-435A-87E9-394F9534CF72}"
+   },
+   "messages": [
+    {
+     "author": "{9A53B8FE-76AB-435A-87E9-394F9534CF72}",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1798160205103,
+      "platform": "espn-fantasy-app-ios",
+      "source": "{9A53B8FE-76AB-435A-87E9-394F9534CF72}"
+     },
+     "date": 1798160205103,
+     "from": 6,
+     "id": "702fae8e-965e-4eee-bceb-3de0a2a6a854",
+     "isDeleted": false,
+     "isEdited": false,
+     "isUnread": true,
+     "messageTypeId": 188,
+     "targetId": 4367209,
+     "to": 20,
+     "topicId": "4207a174-daf5-45e2-b687-7c9d339c7162"
+    },
+    {
+     "author": "{9A53B8FE-76AB-435A-87E9-394F9534CF72}",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1798160205103,
+      "platform": "espn-fantasy-app-ios",
+      "source": "{9A53B8FE-76AB-435A-87E9-394F9534CF72}"
+     },
+     "date": 1798160205103,
+     "from": 20,
+     "id": "c137cf17-a443-4138-a1a2-3dfedd2a5925",
+     "isDeleted": false,
+     "isEdited": false,
+     "isUnread": true,
+     "messageTypeId": 188,
+     "targetId": 4723086,
+     "to": 6,
+     "topicId": "4207a174-daf5-45e2-b687-7c9d339c7162"
+    }
+   ],
+   "targetId": 16,
+   "totalMessageCount": 2,
+   "type": "ACTIVITY_TRANSACTIONS",
+   "unreadMessageCount": 2
+  },
+  {
    "author": "{28062322-C4AF-4AA7-B5CA-7A3854C2F37F}",
    "creationInfo": {
     "clientAddress": null,

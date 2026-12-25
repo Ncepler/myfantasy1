@@ -548,7 +548,7 @@
      "name": "DJ Moore",
      "playerId": 3915416,
      "proTeamId": 2,
-     "slot": "BE",
+     "slot": "FLEX",
      "points": 0.0
     },
     {
@@ -576,7 +576,7 @@
      "name": "Zach Charbonnet",
      "playerId": 4426385,
      "proTeamId": 26,
-     "slot": "RB",
+     "slot": "BE",
      "points": 0.0
     },
     {
@@ -618,7 +618,7 @@
      "name": "Sean Tucker",
      "playerId": 4430871,
      "proTeamId": 27,
-     "slot": "FLEX",
+     "slot": "RB",
      "points": 0.0
     },
     {
@@ -853,7 +853,7 @@
      "playerId": 4429059,
      "proTeamId": 34,
      "slot": "BE",
-     "points": 0.0
+     "points": 0.4
     },
     {
      "name": "Xavier Hutchinson",
@@ -1003,7 +1003,7 @@
   "home": {
    "teamId": 2,
    "totalPoints": 0.0,
-   "liveTotal": 0,
+   "liveTotal": 10.0,
    "lineup": [
     {
      "name": "Ashton Jeanty",
@@ -1080,7 +1080,7 @@
      "playerId": -16034,
      "proTeamId": 34,
      "slot": "D/ST",
-     "points": 0.0
+     "points": 10.0
     },
     {
      "name": "Jakobi Meyers",
