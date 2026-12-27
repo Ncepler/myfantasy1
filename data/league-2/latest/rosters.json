@@ -1039,7 +1039,7 @@
    "name": "Rashee Rice",
    "pos": "WR",
    "proTeamId": 12,
-   "lineupSlot": "WR",
+   "lineupSlot": "BE",
    "injuryStatus": "ACTIVE",
    "active": true,
    "acquisitionType": "DRAFT",
@@ -1060,7 +1060,7 @@
    "name": "Zay Flowers",
    "pos": "WR",
    "proTeamId": 33,
-   "lineupSlot": "BE",
+   "lineupSlot": "WR",
    "injuryStatus": "ACTIVE",
    "active": true,
    "acquisitionType": "DRAFT",
@@ -1610,24 +1610,6 @@
    "status": "NORMAL"
   },
   {
-   "playerId": 5081335,
-   "name": "Drew Stevens",
-   "pos": "K",
-   "proTeamId": 28,
-   "lineupSlot": "K",
-   "injuryStatus": "INJURY_RESERVE",
-   "active": true,
-   "acquisitionType": "ADD",
-   "acquisitionDate": 1796345982636,
-   "eligibleSlots": [
-    25,
-    "K",
-    "BE",
-    "IR"
-   ],
-   "status": "NORMAL"
-  },
-  {
    "playerId": 4682648,
    "name": "Malachi Fields",
    "pos": "WR",
@@ -1644,6 +1626,23 @@
     "WR/TE",
     "FLEX",
     "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 3124679,
+   "name": "Jason Sanders",
+   "pos": "K",
+   "proTeamId": 20,
+   "lineupSlot": "K",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1798330749229,
+   "eligibleSlots": [
+    "K",
     "BE",
     "IR"
    ],
