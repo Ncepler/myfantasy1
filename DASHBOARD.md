@@ -2,15 +2,14 @@
 
 **[League 1: Noah Cepler](dashboards/league-1.md) · [League 2: Fresca](dashboards/league-2.md)**
 
-_Thursday, week 16. ESPN snapshot 2026-12-24 18:44 UTC (1:44 PM ET). No alerts._
+_Saturday, week 16. ESPN snapshot 2026-12-26 21:48 UTC (4:48 PM ET). No alerts._
 
 | League | Status | This week |
 |---|---|---|
-| 1: Noah Cepler | Eliminated | Consolation vs Keenan |
-| 2: Fresca | #1 seed | **Semifinal vs Baby Back Gibbs** |
+| 1: Noah Cepler | Eliminated | Consolation vs Keenan, down 9-18 |
+| 2: Fresca | #1 seed | **Semifinal vs Baby Back Gibbs, 17.5-24.8** |
 
-**Do now (League 2 semifinal):**
-1. **Add QB Fernando Mendoza and start him** (21.2). Drop Rachaad White. Lawrence is QUESTIONABLE (concussion).
-2. **Move McBride into FLEX over Diggs** (Q).
-3. **Add K Jason Sanders**, drop Tyjae Spears.
-4. Watch Bijan (knee) and Bowers (Q) on Sunday ([details](dashboards/league-2.md)).
+**Changed since Thursday (League 2):**
+1. **Lawrence cleared concussion protocol and starts SNF: keep him at QB.** Mendoza is now a toss-up.
+2. Bijan is OUT; Skattebo is already starting.
+3. **Still add K Jason Sanders**, drop Tyjae Spears ([details](dashboards/league-2.md)).

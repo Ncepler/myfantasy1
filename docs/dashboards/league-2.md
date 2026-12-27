@@ -2,27 +2,28 @@
 
 # League 2: Fresca (#1 seed) — SEMIFINAL
 
-_Thursday, week 16. ESPN data from 2026-12-24 18:44 UTC. [Report](../reports/league-2/2026-12-24-thursday.md)._
+_Saturday, week 16. ESPN data from 2026-12-26 21:48 UTC. [Saturday report](../reports/league-2/2026-12-26-saturday.md) · [Thursday](../reports/league-2/2026-12-24-thursday.md)._
+
+> **Changed:** Lawrence cleared protocol, **keep him at QB** (Mendoza is now a toss-up). Bijan OUT, Skattebo starts. Live: 17.5 to 24.8.
 
 ## Week 16: vs Baby Back Gibbs (semifinal)
 
 ## Start/Sit
 | Slot | Player | Proj | Conf |
 |---|---|---|---|
-| QB | **Mendoza (add)** | 21.2 | Med |
+| QB | Lawrence | 19.4 | Med |
 | RB | Pollard | 22.1 | Med |
-| RB | Robinson (Q, knee) | 18.6 | Low |
-| WR | Golden | 16.5 | Med |
-| WR | Higgins | 14.0 | Med |
-| TE | Bowers (Q) | 16.7 | Low |
-| FLEX | **McBride** | 14.7 | High |
+| RB | Skattebo | 9.9 | Low |
+| WR | Higgins | 13.7 | Med |
+| WR | Metcalf | 10.7 | Low |
+| TE | Bowers | 17.4 | Med |
+| FLEX | Golden (done) | 16.5 | — |
 | K | **J. Sanders (add)** | 12.7 | Med |
 | D/ST | Bills | 4.2 | Low |
 
 If Bijan is out, start Skattebo. If Bowers is out, McBride goes to TE and Metcalf to FLEX.
 
 ## Waiver targets (free agents, instant)
-1. QB Fernando Mendoza, drop Rachaad White
 2. K Jason Sanders, drop Tyjae Spears
 3. Optional: Saints D/ST, drop Calvin Ridley
 
