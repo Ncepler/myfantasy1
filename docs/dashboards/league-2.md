@@ -4,7 +4,7 @@
 
 _Saturday, week 16. ESPN data from 2026-12-26 21:48 UTC. [Saturday report](../reports/league-2/2026-12-26-saturday.md) · [Thursday](../reports/league-2/2026-12-24-thursday.md)._
 
-> **Changed:** Lawrence cleared protocol, **keep him at QB** (Mendoza is now a toss-up). Bijan OUT, Skattebo starts. Live: 17.5 to 24.8.
+> **Changed:** Lawrence cleared protocol, **keep him at QB** (Mendoza is now a toss-up). Bijan OUT, Skattebo starts. Live (Sun 8 AM): 24.8 to 24.8. No changes Sunday.
 
 ## Week 16: vs Baby Back Gibbs (semifinal)
 

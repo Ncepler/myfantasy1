@@ -2,12 +2,12 @@
 
 **[League 1: Noah Cepler](dashboards/league-1.md) · [League 2: Fresca](dashboards/league-2.md)**
 
-_Saturday, week 16. ESPN snapshot 2026-12-26 21:48 UTC (4:48 PM ET). No alerts._
+_Sunday check, week 16. ESPN snapshot 2026-12-27 13:14 UTC (8:14 AM ET). No alerts. No changes since Saturday._
 
 | League | Status | This week |
 |---|---|---|
 | 1: Noah Cepler | Eliminated | Consolation vs Keenan, down 9-18 |
-| 2: Fresca | #1 seed | **Semifinal vs Baby Back Gibbs, 17.5-24.8** |
+| 2: Fresca | #1 seed | **Semifinal vs Baby Back Gibbs, 24.8-24.8** |
 
 **Changed since Thursday (League 2):**
 1. **Lawrence cleared concussion protocol and starts SNF: keep him at QB.** Mendoza is now a toss-up.
