@@ -328,6 +328,43 @@
   {
    "bidAmount": 0,
    "executionType": "EXECUTE",
+   "id": "32e82d8f-83e8-424f-bccb-562e3c6eb7ef",
+   "isActingAsTeamOwner": false,
+   "isLeagueManager": false,
+   "isPending": false,
+   "items": [
+    {
+     "fromLineupSlotId": 20,
+     "fromTeamId": 0,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": 4567750,
+     "toLineupSlotId": 23,
+     "toTeamId": 0,
+     "type": "LINEUP"
+    },
+    {
+     "fromLineupSlotId": 23,
+     "fromTeamId": 0,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": 4699354,
+     "toLineupSlotId": 20,
+     "toTeamId": 0,
+     "type": "LINEUP"
+    }
+   ],
+   "memberId": "{F606984A-F23B-41B9-8275-6F0FE414E2DB}",
+   "proposedDate": 1798394385546,
+   "rating": 0,
+   "scoringPeriodId": 16,
+   "status": "EXECUTED",
+   "teamId": 9,
+   "type": "ROSTER"
+  },
+  {
+   "bidAmount": 0,
+   "executionType": "EXECUTE",
    "id": "93371f63-23e3-4230-afbe-d357ff81c747",
    "isActingAsTeamOwner": false,
    "isLeagueManager": false,
