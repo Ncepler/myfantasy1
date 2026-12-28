@@ -2,9 +2,9 @@
 
 # League 2: Fresca (#1 seed) — SEMIFINAL
 
-_Saturday, week 16. ESPN data from 2026-12-26 21:48 UTC. [Saturday report](../reports/league-2/2026-12-26-saturday.md) · [Thursday](../reports/league-2/2026-12-24-thursday.md)._
+_Monday, week 16. ESPN data from 2026-12-28 11:27 UTC. [Monday report](../reports/league-2/2026-12-28-monday.md)._
 
-> **Changed:** Lawrence cleared protocol, **keep him at QB** (Mendoza is now a toss-up). Bijan OUT, Skattebo starts. Live (Sun 8 AM): 24.8 to 24.8. No changes Sunday.
+> **Semifinal: up 86.6 to 61.5, about 97%.** Gibbs (MNF) needs about 25 more than Skattebo + Bates. **Final in week 17**, likely vs bathroom method; early plan: McBride to FLEX over Metcalf.
 
 ## Week 16: vs Baby Back Gibbs (semifinal)
 
