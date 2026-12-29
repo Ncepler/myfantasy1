@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-29T03:56:35.191352Z",
+ "generated_utc": "2026-12-29T07:04:09.027561Z",
  "current_week": 16,
  "next_week": 17,
  "final_regular_week": 14,
@@ -561,157 +561,61 @@
    {
     "home": 7,
     "away": 8,
-    "hs": 91.94,
-    "as": 85.66,
-    "winner": "UNDECIDED",
-    "live": true,
-    "p_home": 0.942,
-    "status": "open",
-    "rem_home": [
-     {
-      "name": "Cam Skattebo",
-      "pos": "RB",
-      "team": 19,
-      "mean": 5.7,
-      "when": "8:42 - 4th",
-      "state": "in"
-     },
-     {
-      "name": "Jake Bates",
-      "pos": "K",
-      "team": 8,
-      "mean": 8.7,
-      "when": "8:42 - 4th",
-      "state": "in"
-     }
-    ],
-    "rem_away": [
-     {
-      "name": "Jahmyr Gibbs",
-      "pos": "RB",
-      "team": 8,
-      "mean": 10.6,
-      "when": "8:42 - 4th",
-      "state": "in"
-     }
-    ]
-   },
-   {
-    "home": 10,
-    "away": 6,
-    "hs": 78.82,
-    "as": 93.0,
-    "winner": "UNDECIDED",
-    "live": true,
-    "p_home": 0.021,
-    "status": "open",
-    "rem_home": [
-     {
-      "name": "Jared Goff",
-      "pos": "QB",
-      "team": 8,
-      "mean": 7.0,
-      "when": "8:42 - 4th",
-      "state": "in"
-     }
-    ],
-    "rem_away": [
-     {
-      "name": "Jameson Williams",
-      "pos": "WR",
-      "team": 8,
-      "mean": 5.8,
-      "when": "8:42 - 4th",
-      "state": "in"
-     }
-    ]
-   },
-   {
-    "home": 3,
-    "away": 4,
-    "hs": 102.92,
-    "as": 78.02,
+    "hs": 94.94,
+    "as": 85.86,
     "winner": "UNDECIDED",
     "live": true,
     "p_home": 1.0,
     "status": "win_home",
-    "rem_home": [
-     {
-      "name": "Amon-Ra St. Brown",
-      "pos": "WR",
-      "team": 8,
-      "mean": 6.1,
-      "when": "8:42 - 4th",
-      "state": "in"
-     }
-    ],
-    "rem_away": [
-     {
-      "name": "Sam LaPorta",
-      "pos": "TE",
-      "team": 8,
-      "mean": 4.3,
-      "when": "8:42 - 4th",
-      "state": "in"
-     }
-    ]
+    "rem_home": [],
+    "rem_away": []
    },
    {
-    "home": 5,
-    "away": 9,
-    "hs": 104.48,
-    "as": 114.24,
+    "home": 10,
+    "away": 6,
+    "hs": 80.3,
+    "as": 93.6,
     "winner": "UNDECIDED",
     "live": true,
     "p_home": 0.0,
     "status": "win_away",
     "rem_home": [],
-    "rem_away": [
-     {
-      "name": "Isaiah Likely",
-      "pos": "TE",
-      "team": 19,
-      "mean": 5.6,
-      "when": "8:42 - 4th",
-      "state": "in"
-     }
-    ]
+    "rem_away": []
+   },
+   {
+    "home": 3,
+    "away": 4,
+    "hs": 108.32,
+    "as": 78.02,
+    "winner": "UNDECIDED",
+    "live": true,
+    "p_home": 1.0,
+    "status": "win_home",
+    "rem_home": [],
+    "rem_away": []
+   },
+   {
+    "home": 5,
+    "away": 9,
+    "hs": 104.48,
+    "as": 120.64,
+    "winner": "UNDECIDED",
+    "live": true,
+    "p_home": 0.0,
+    "status": "win_away",
+    "rem_home": [],
+    "rem_away": []
    },
    {
     "home": 2,
     "away": 1,
-    "hs": 91.12,
+    "hs": 91.68,
     "as": 82.92,
     "winner": "UNDECIDED",
     "live": true,
     "p_home": 1.0,
     "status": "win_home",
-    "rem_home": [
-     {
-      "name": "Malik Nabers",
-      "pos": "WR",
-      "team": 19,
-      "mean": 8.4,
-      "when": "8:42 - 4th",
-      "state": "in"
-     },
-     {
-      "name": "J.J. McCarthy",
-      "pos": "QB",
-      "team": 19,
-      "mean": 5.9,
-      "when": "8:42 - 4th",
-      "state": "in"
-     },
-     {
-      "name": "Sione Vaki",
-      "pos": "RB",
-      "team": 8,
-      "mean": 1.0,
-      "when": "8:42 - 4th",
-      "state": "in"
-     }
-    ],
+    "rem_home": [],
     "rem_away": []
    }
   ]
@@ -734,25 +638,25 @@
     "id": 6,
     "name": "bathroom method",
     "p_playoffs": 1.0,
-    "exp_wins": 7.98
+    "exp_wins": 8.0
    },
    {
     "id": 7,
     "name": "Fresca",
     "p_playoffs": 1.0,
-    "exp_wins": 11.94
+    "exp_wins": 12.0
    },
    {
     "id": 8,
     "name": "Baby Back Gibbs",
     "p_playoffs": 1.0,
-    "exp_wins": 7.06
+    "exp_wins": 7.0
    },
    {
     "id": 10,
     "name": "Commisioners List",
     "p_playoffs": 1.0,
-    "exp_wins": 8.02
+    "exp_wins": 8.0
    },
    {
     "id": 1,
@@ -832,7 +736,7 @@
    "p": 1.0,
    "opp": 10,
    "p_if_win": 1.0,
-   "p_if_lose": 1.0,
+   "p_if_lose": null,
    "rooting": [],
    "paths": []
   },
@@ -841,7 +745,7 @@
    "p": 1.0,
    "opp": 8,
    "p_if_win": 1.0,
-   "p_if_lose": 1.0,
+   "p_if_lose": null,
    "rooting": [],
    "paths": []
   },
@@ -849,7 +753,7 @@
    "decided_week": 16,
    "p": 1.0,
    "opp": 7,
-   "p_if_win": 1.0,
+   "p_if_win": null,
    "p_if_lose": 1.0,
    "rooting": [],
    "paths": []
@@ -867,7 +771,7 @@
    "decided_week": 16,
    "p": 1.0,
    "opp": 6,
-   "p_if_win": 1.0,
+   "p_if_win": null,
    "p_if_lose": 1.0,
    "rooting": [],
    "paths": []
@@ -876,13 +780,8 @@
  "my": {
   "by_wins": [
    {
-    "wins": 11.0,
-    "share": 0.058,
-    "p_playoffs": 1.0
-   },
-   {
     "wins": 12.0,
-    "share": 0.942,
+    "share": 1.0,
     "p_playoffs": 1.0
    }
   ],
@@ -891,34 +790,13 @@
     "lo": 0,
     "hi": 100,
     "p_playoffs": 1.0,
-    "n": 1099
-   },
-   {
-    "lo": 100,
-    "hi": 115,
-    "p_playoffs": 1.0,
-    "n": 16813
-   },
-   {
-    "lo": 115,
-    "hi": 130,
-    "p_playoffs": 1.0,
-    "n": 932
+    "n": 20000
    }
   ],
-  "rooting": [
-   {
-    "week": "16",
-    "home": 10,
-    "away": 6,
-    "if_home_wins": 1.0,
-    "if_away_wins": 1.0,
-    "swing": 0.0
-   }
-  ],
+  "rooting": [],
   "decided_week": 16,
   "p_if_win": 1.0,
-  "p_if_lose": 1.0,
+  "p_if_lose": null,
   "paths": [
    {
     "games": [
@@ -928,64 +806,10 @@
       "away": 8,
       "winner": 7,
       "mine": true,
-      "p": 0.942
-     },
-     {
-      "week": 16,
-      "home": 10,
-      "away": 6,
-      "winner": 6,
-      "mine": false,
-      "p": 0.979
+      "p": 1.0
      }
     ],
-    "share": 0.922,
-    "p_playoffs": 1.0,
-    "score_typical": null
-   },
-   {
-    "games": [
-     {
-      "week": 16,
-      "home": 7,
-      "away": 8,
-      "winner": 8,
-      "mine": true,
-      "p": 0.058
-     },
-     {
-      "week": 16,
-      "home": 10,
-      "away": 6,
-      "winner": 6,
-      "mine": false,
-      "p": 0.979
-     }
-    ],
-    "share": 0.057,
-    "p_playoffs": 1.0,
-    "score_typical": null
-   },
-   {
-    "games": [
-     {
-      "week": 16,
-      "home": 7,
-      "away": 8,
-      "winner": 7,
-      "mine": true,
-      "p": 0.942
-     },
-     {
-      "week": 16,
-      "home": 10,
-      "away": 6,
-      "winner": 10,
-      "mine": false,
-      "p": 0.021
-     }
-    ],
-    "share": 0.02,
+    "share": 1.0,
     "p_playoffs": 1.0,
     "score_typical": null
    }
@@ -1134,7 +958,7 @@
     "reason": null,
     "ppg": 9.2,
     "games": 14,
-    "av": 13.0,
+    "av": 13.3,
     "change": ""
    },
    {

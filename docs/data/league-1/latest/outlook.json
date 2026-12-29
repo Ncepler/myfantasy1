@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-29T03:56:33.336697Z",
+ "generated_utc": "2026-12-29T07:04:07.282206Z",
  "current_week": 16,
  "next_week": 17,
  "final_regular_week": 14,
@@ -667,22 +667,13 @@
     "home": 9,
     "away": 11,
     "hs": 99.36,
-    "as": 113.42,
+    "as": 115.3,
     "winner": "UNDECIDED",
     "live": true,
     "p_home": 0.0,
     "status": "win_away",
     "rem_home": [],
-    "rem_away": [
-     {
-      "name": "Jared Goff",
-      "pos": "QB",
-      "team": 8,
-      "mean": 7.0,
-      "when": "8:42 - 4th",
-      "state": "in"
-     }
-    ]
+    "rem_away": []
    },
    {
     "home": 10,
@@ -693,104 +684,44 @@
     "live": true,
     "p_home": 0.0,
     "status": "win_away",
-    "rem_home": [
-     {
-      "name": "Malik Nabers",
-      "pos": "WR",
-      "team": 19,
-      "mean": 8.4,
-      "when": "8:42 - 4th",
-      "state": "in"
-     }
-    ],
+    "rem_home": [],
     "rem_away": []
    },
    {
     "home": 3,
     "away": 8,
     "hs": 90.48,
-    "as": 120.84,
+    "as": 121.44,
     "winner": "UNDECIDED",
     "live": true,
     "p_home": 0.0,
     "status": "win_away",
     "rem_home": [],
-    "rem_away": [
-     {
-      "name": "Jameson Williams",
-      "pos": "WR",
-      "team": 8,
-      "mean": 5.8,
-      "when": "8:42 - 4th",
-      "state": "in"
-     }
-    ]
+    "rem_away": []
    },
    {
     "home": 2,
     "away": 12,
     "hs": 119.74,
-    "as": 84.04,
+    "as": 89.04,
     "winner": "UNDECIDED",
     "live": true,
     "p_home": 1.0,
     "status": "win_home",
     "rem_home": [],
-    "rem_away": [
-     {
-      "name": "Lions D/ST",
-      "pos": "D/ST",
-      "team": 8,
-      "mean": 2.8,
-      "when": "8:42 - 4th",
-      "state": "in"
-     },
-     {
-      "name": "Jake Bates",
-      "pos": "K",
-      "team": 8,
-      "mean": 8.7,
-      "when": "8:42 - 4th",
-      "state": "in"
-     }
-    ]
+    "rem_away": []
    },
    {
     "home": 5,
     "away": 4,
     "hs": 86.7,
-    "as": 91.98,
+    "as": 103.78,
     "winner": "UNDECIDED",
     "live": true,
     "p_home": 0.0,
     "status": "win_away",
     "rem_home": [],
-    "rem_away": [
-     {
-      "name": "Amon-Ra St. Brown",
-      "pos": "WR",
-      "team": 8,
-      "mean": 6.1,
-      "when": "8:42 - 4th",
-      "state": "in"
-     },
-     {
-      "name": "Cam Skattebo",
-      "pos": "RB",
-      "team": 19,
-      "mean": 5.7,
-      "when": "8:42 - 4th",
-      "state": "in"
-     },
-     {
-      "name": "Isaiah Likely",
-      "pos": "TE",
-      "team": 19,
-      "mean": 5.6,
-      "when": "8:42 - 4th",
-      "state": "in"
-     }
-    ]
+    "rem_away": []
    },
    {
     "home": 6,
@@ -802,16 +733,7 @@
     "p_home": 1.0,
     "status": "win_home",
     "rem_home": [],
-    "rem_away": [
-     {
-      "name": "Sione Vaki",
-      "pos": "RB",
-      "team": 8,
-      "mean": 1.0,
-      "when": "8:42 - 4th",
-      "state": "in"
-     }
-    ]
+    "rem_away": []
    }
   ]
  },
@@ -1012,22 +934,10 @@
   ],
   "w14_win_by_score": [
    {
-    "lo": 0,
-    "hi": 100,
-    "p_playoffs": 0.0,
-    "n": 1459
-   },
-   {
     "lo": 100,
     "hi": 115,
     "p_playoffs": 0.0,
-    "n": 13754
-   },
-   {
-    "lo": 115,
-    "hi": 130,
-    "p_playoffs": 0.0,
-    "n": 4709
+    "n": 20000
    }
   ],
   "rooting": [],
@@ -1115,7 +1025,7 @@
     "reason": null,
     "ppg": 18.8,
     "games": 14,
-    "av": 27.339999999999996,
+    "av": 27.880000000000003,
     "change": ""
    },
    {
@@ -1147,7 +1057,7 @@
     "reason": null,
     "ppg": 14.8,
     "games": 14,
-    "av": 22.35,
+    "av": 22.990000000000002,
     "change": ""
    },
    {
