@@ -203,26 +203,6 @@
    "status": "NORMAL"
   },
   {
-   "playerId": 3116164,
-   "name": "Mike Gesicki",
-   "pos": "TE",
-   "proTeamId": 4,
-   "lineupSlot": "BE",
-   "injuryStatus": "ACTIVE",
-   "active": true,
-   "acquisitionType": "ADD",
-   "acquisitionDate": 1795595670084,
-   "eligibleSlots": [
-    "WR/TE",
-    "TE",
-    "FLEX",
-    "OP",
-    "BE",
-    "IR"
-   ],
-   "status": "NORMAL"
-  },
-  {
    "playerId": 4243331,
    "name": "Cade Otton",
    "pos": "TE",
@@ -282,23 +262,6 @@
    "status": "NORMAL"
   },
   {
-   "playerId": -16034,
-   "name": "Texans D/ST",
-   "pos": "D/ST",
-   "proTeamId": 34,
-   "lineupSlot": "D/ST",
-   "injuryStatus": null,
-   "active": true,
-   "acquisitionType": "ADD",
-   "acquisitionDate": 1798016733598,
-   "eligibleSlots": [
-    "D/ST",
-    "BE",
-    "IR"
-   ],
-   "status": "NORMAL"
-  },
-  {
    "playerId": 4887558,
    "name": "Emanuel Wilson",
    "pos": "RB",
@@ -311,6 +274,44 @@
    "eligibleSlots": [
     "RB",
     "RB/WR",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": -16002,
+   "name": "Bills D/ST",
+   "pos": "D/ST",
+   "proTeamId": 2,
+   "lineupSlot": "D/ST",
+   "injuryStatus": null,
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1798620169456,
+   "eligibleSlots": [
+    "D/ST",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4432708,
+   "name": "Marvin Harrison Jr.",
+   "pos": "WR",
+   "proTeamId": 34,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1798620169457,
+   "eligibleSlots": [
+    "RB/WR",
+    "WR",
+    "WR/TE",
     "FLEX",
     "OP",
     "BE",
@@ -3310,7 +3311,7 @@
    "name": "Zach Charbonnet",
    "pos": "RB",
    "proTeamId": 26,
-   "lineupSlot": "FLEX",
+   "lineupSlot": "RB",
    "injuryStatus": "QUESTIONABLE",
    "active": true,
    "acquisitionType": "DRAFT",
@@ -3488,7 +3489,7 @@
    "name": "Christian McCaffrey",
    "pos": "RB",
    "proTeamId": 25,
-   "lineupSlot": "RB",
+   "lineupSlot": "FLEX",
    "injuryStatus": "ACTIVE",
    "active": true,
    "acquisitionType": "TRADE",
@@ -3542,44 +3543,6 @@
    "status": "NORMAL"
   },
   {
-   "playerId": 4429084,
-   "name": "Anthony Richardson Sr.",
-   "pos": "QB",
-   "proTeamId": 11,
-   "lineupSlot": "BE",
-   "injuryStatus": "ACTIVE",
-   "active": true,
-   "acquisitionType": "ADD",
-   "acquisitionDate": 1797409641236,
-   "eligibleSlots": [
-    "QB",
-    "OP",
-    "BE",
-    "IR"
-   ],
-   "status": "NORMAL"
-  },
-  {
-   "playerId": 4686728,
-   "name": "Gunnar Helm",
-   "pos": "TE",
-   "proTeamId": 10,
-   "lineupSlot": "BE",
-   "injuryStatus": "ACTIVE",
-   "active": true,
-   "acquisitionType": "ADD",
-   "acquisitionDate": 1798016733597,
-   "eligibleSlots": [
-    "WR/TE",
-    "TE",
-    "FLEX",
-    "OP",
-    "BE",
-    "IR"
-   ],
-   "status": "NORMAL"
-  },
-  {
    "playerId": 4431353,
    "name": "Xavier Restrepo",
    "pos": "WR",
@@ -3594,6 +3557,44 @@
     "WR",
     "WR/TE",
     "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4430539,
+   "name": "Brenton Strange",
+   "pos": "TE",
+   "proTeamId": 30,
+   "lineupSlot": "TE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1798620169456,
+   "eligibleSlots": [
+    "WR/TE",
+    "TE",
+    "FLEX",
+    "OP",
+    "BE",
+    "IR"
+   ],
+   "status": "NORMAL"
+  },
+  {
+   "playerId": 4426339,
+   "name": "Spencer Rattler",
+   "pos": "QB",
+   "proTeamId": 18,
+   "lineupSlot": "BE",
+   "injuryStatus": "ACTIVE",
+   "active": true,
+   "acquisitionType": "ADD",
+   "acquisitionDate": 1798620169457,
+   "eligibleSlots": [
+    "QB",
     "OP",
     "BE",
     "IR"

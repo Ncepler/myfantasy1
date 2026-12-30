@@ -77,13 +77,6 @@
      "points": 0.0
     },
     {
-     "name": "Mike Gesicki",
-     "playerId": 3116164,
-     "proTeamId": 4,
-     "slot": "BE",
-     "points": 0.0
-    },
-    {
      "name": "Cade Otton",
      "playerId": 4243331,
      "proTeamId": 27,
@@ -105,16 +98,23 @@
      "points": 0.0
     },
     {
-     "name": "Texans D/ST",
-     "playerId": -16034,
-     "proTeamId": 34,
+     "name": "Emanuel Wilson",
+     "playerId": 4887558,
+     "proTeamId": 26,
+     "slot": "BE",
+     "points": 0.0
+    },
+    {
+     "name": "Bills D/ST",
+     "playerId": -16002,
+     "proTeamId": 2,
      "slot": "D/ST",
      "points": 0.0
     },
     {
-     "name": "Emanuel Wilson",
-     "playerId": 4887558,
-     "proTeamId": 26,
+     "name": "Marvin Harrison Jr.",
+     "playerId": 4432708,
+     "proTeamId": 34,
      "slot": "BE",
      "points": 0.0
     }
@@ -143,7 +143,7 @@
      "name": "Zach Charbonnet",
      "playerId": 4426385,
      "proTeamId": 26,
-     "slot": "FLEX",
+     "slot": "RB",
      "points": 0.0
     },
     {
@@ -206,7 +206,7 @@
      "name": "Christian McCaffrey",
      "playerId": 3117251,
      "proTeamId": 25,
-     "slot": "RB",
+     "slot": "FLEX",
      "points": 0.0
     },
     {
@@ -224,23 +224,23 @@
      "points": 0.0
     },
     {
-     "name": "Anthony Richardson Sr.",
-     "playerId": 4429084,
-     "proTeamId": 11,
-     "slot": "BE",
-     "points": 0.0
-    },
-    {
-     "name": "Gunnar Helm",
-     "playerId": 4686728,
-     "proTeamId": 10,
-     "slot": "BE",
-     "points": 0.0
-    },
-    {
      "name": "Xavier Restrepo",
      "playerId": 4431353,
      "proTeamId": 10,
+     "slot": "BE",
+     "points": 0.0
+    },
+    {
+     "name": "Brenton Strange",
+     "playerId": 4430539,
+     "proTeamId": 30,
+     "slot": "TE",
+     "points": 0.0
+    },
+    {
+     "name": "Spencer Rattler",
+     "playerId": 4426339,
+     "proTeamId": 18,
      "slot": "BE",
      "points": 0.0
     }
