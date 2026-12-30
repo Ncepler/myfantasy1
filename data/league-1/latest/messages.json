@@ -19255,6 +19255,70 @@
    "author": "{9A53B8FE-76AB-435A-87E9-394F9534CF72}",
    "creationInfo": {
     "clientAddress": null,
+    "date": 1798651100719,
+    "platform": "espn-fantasy-app-ios",
+    "source": "{9A53B8FE-76AB-435A-87E9-394F9534CF72}"
+   },
+   "date": 1798651100719,
+   "dateEdited": 1798651100719,
+   "id": "24bef9cf-ec80-419e-8676-82c1f5d5dfc6",
+   "isDeleted": false,
+   "isEdited": true,
+   "lastUpdateInfo": {
+    "clientAddress": null,
+    "date": 1798651100719,
+    "platform": "espn-fantasy-app-ios",
+    "source": "{9A53B8FE-76AB-435A-87E9-394F9534CF72}"
+   },
+   "messages": [
+    {
+     "author": "{9A53B8FE-76AB-435A-87E9-394F9534CF72}",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1798651100719,
+      "platform": "espn-fantasy-app-ios",
+      "source": "{9A53B8FE-76AB-435A-87E9-394F9534CF72}"
+     },
+     "date": 1798651100719,
+     "from": 23,
+     "id": "2f0288a6-61e2-41e9-ad0e-90955bd80e5b",
+     "isDeleted": false,
+     "isEdited": false,
+     "isUnread": true,
+     "messageTypeId": 188,
+     "targetId": 4239996,
+     "to": 20,
+     "topicId": "24bef9cf-ec80-419e-8676-82c1f5d5dfc6"
+    },
+    {
+     "author": "{9A53B8FE-76AB-435A-87E9-394F9534CF72}",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1798651100719,
+      "platform": "espn-fantasy-app-ios",
+      "source": "{9A53B8FE-76AB-435A-87E9-394F9534CF72}"
+     },
+     "date": 1798651100719,
+     "from": 20,
+     "id": "1a84eb82-d618-4a12-9427-45e8fa84daaa",
+     "isDeleted": false,
+     "isEdited": false,
+     "isUnread": true,
+     "messageTypeId": 188,
+     "targetId": 4568490,
+     "to": 23,
+     "topicId": "24bef9cf-ec80-419e-8676-82c1f5d5dfc6"
+    }
+   ],
+   "targetId": 17,
+   "totalMessageCount": 2,
+   "type": "ACTIVITY_TRANSACTIONS",
+   "unreadMessageCount": 2
+  },
+  {
+   "author": "{9A53B8FE-76AB-435A-87E9-394F9534CF72}",
+   "creationInfo": {
+    "clientAddress": null,
     "date": 1790700637422,
     "platform": "espn-fantasy-app-ios",
     "source": "{9A53B8FE-76AB-435A-87E9-394F9534CF72}"
