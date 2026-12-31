@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-31T06:17:58.336062Z",
+ "generated_utc": "2026-12-31T17:11:21.908718Z",
  "current_week": 17,
  "next_week": 17,
  "final_regular_week": 14,
@@ -602,7 +602,7 @@
     "as": 0.0,
     "winner": "UNDECIDED",
     "live": true,
-    "p_home": 0.39,
+    "p_home": 0.383,
     "status": "open",
     "rem_home": [
      {
@@ -688,6 +688,14 @@
       "state": "pre"
      },
      {
+      "name": "Jeremiyah Love",
+      "pos": "RB",
+      "team": 22,
+      "mean": 13.2,
+      "when": "1/3 - 4:05 PM EST",
+      "state": "pre"
+     },
+     {
       "name": "Tetairoa McMillan",
       "pos": "WR",
       "team": 29,
@@ -717,14 +725,6 @@
       "team": 9,
       "mean": 15.3,
       "when": "1/4 - 8:15 PM EST",
-      "state": "pre"
-     },
-     {
-      "name": "Jonah Coleman",
-      "pos": "RB",
-      "team": 7,
-      "mean": 12.6,
-      "when": "1/3 - 8:20 PM EST",
       "state": "pre"
      },
      {
@@ -760,7 +760,7 @@
     "as": 0.0,
     "winner": "UNDECIDED",
     "live": true,
-    "p_home": 0.54,
+    "p_home": 0.536,
     "status": "open",
     "rem_home": [
      {
@@ -831,7 +831,7 @@
       "name": "Browns D/ST",
       "pos": "D/ST",
       "team": 5,
-      "mean": 6.3,
+      "mean": 6.2,
       "when": "1/3 - 1:00 PM EST",
       "state": "pre"
      }
@@ -841,7 +841,7 @@
       "name": "Jahmyr Gibbs",
       "pos": "RB",
       "team": 8,
-      "mean": 24.5,
+      "mean": 24.6,
       "when": "1/3 - 4:25 PM EST",
       "state": "pre"
      },
@@ -918,14 +918,14 @@
     "as": 0.0,
     "winner": "UNDECIDED",
     "live": true,
-    "p_home": 0.826,
+    "p_home": 0.827,
     "status": "open",
     "rem_home": [
      {
       "name": "Amon-Ra St. Brown",
       "pos": "WR",
       "team": 8,
-      "mean": 18.2,
+      "mean": 18.3,
       "when": "1/3 - 4:25 PM EST",
       "state": "pre"
      },
@@ -1226,7 +1226,7 @@
     "as": 0.0,
     "winner": "UNDECIDED",
     "live": true,
-    "p_home": 0.514,
+    "p_home": 0.512,
     "status": "open",
     "rem_home": [
      {
@@ -1307,7 +1307,7 @@
       "name": "Ja'Marr Chase",
       "pos": "WR",
       "team": 4,
-      "mean": 20.9,
+      "mean": 21.0,
       "when": "12/31 - 8:15 PM EST",
       "state": "pre"
      },
@@ -1397,13 +1397,13 @@
     "id": 6,
     "name": "bathroom method",
     "p_playoffs": 1.0,
-    "exp_wins": 7.61
+    "exp_wins": 7.62
    },
    {
     "id": 7,
     "name": "Fresca",
     "p_playoffs": 1.0,
-    "exp_wins": 11.39
+    "exp_wins": 11.38
    },
    {
     "id": 8,
@@ -1540,12 +1540,12 @@
   "by_wins": [
    {
     "wins": 11.0,
-    "share": 0.61,
+    "share": 0.617,
     "p_playoffs": 1.0
    },
    {
     "wins": 12.0,
-    "share": 0.39,
+    "share": 0.383,
     "p_playoffs": 1.0
    }
   ],
@@ -1554,19 +1554,19 @@
     "lo": 100,
     "hi": 115,
     "p_playoffs": 1.0,
-    "n": 1046
+    "n": 1003
    },
    {
     "lo": 115,
     "hi": 130,
     "p_playoffs": 1.0,
-    "n": 2692
+    "n": 2642
    },
    {
     "lo": 130,
     "hi": null,
     "p_playoffs": 1.0,
-    "n": 3916
+    "n": 3884
    }
   ],
   "rooting": [
@@ -1607,7 +1607,7 @@
       "away": 6,
       "winner": 6,
       "mine": true,
-      "p": 0.61
+      "p": 0.617
      },
      {
       "week": 17,
@@ -1615,7 +1615,7 @@
       "away": 8,
       "winner": 8,
       "mine": false,
-      "p": 0.46
+      "p": 0.464
      },
      {
       "week": 17,
@@ -1623,7 +1623,7 @@
       "away": 4,
       "winner": 3,
       "mine": false,
-      "p": 0.826
+      "p": 0.827
      },
      {
       "week": 17,
@@ -1631,10 +1631,10 @@
       "away": 1,
       "winner": 5,
       "mine": false,
-      "p": 0.514
+      "p": 0.512
      }
     ],
-    "share": 0.123,
+    "share": 0.125,
     "p_playoffs": 1.0,
     "score_typical": null
    },
@@ -1646,7 +1646,7 @@
       "away": 6,
       "winner": 6,
       "mine": true,
-      "p": 0.61
+      "p": 0.617
      },
      {
       "week": 17,
@@ -1654,7 +1654,7 @@
       "away": 8,
       "winner": 8,
       "mine": false,
-      "p": 0.46
+      "p": 0.464
      },
      {
       "week": 17,
@@ -1662,7 +1662,7 @@
       "away": 4,
       "winner": 3,
       "mine": false,
-      "p": 0.826
+      "p": 0.827
      },
      {
       "week": 17,
@@ -1670,10 +1670,10 @@
       "away": 1,
       "winner": 1,
       "mine": false,
-      "p": 0.486
+      "p": 0.488
      }
     ],
-    "share": 0.11,
+    "share": 0.113,
     "p_playoffs": 1.0,
     "score_typical": null
    },
@@ -1685,7 +1685,7 @@
       "away": 6,
       "winner": 6,
       "mine": true,
-      "p": 0.61
+      "p": 0.617
      },
      {
       "week": 17,
@@ -1693,7 +1693,7 @@
       "away": 8,
       "winner": 8,
       "mine": false,
-      "p": 0.46
+      "p": 0.464
      },
      {
       "week": 17,
@@ -1701,7 +1701,7 @@
       "away": 4,
       "winner": 4,
       "mine": false,
-      "p": 0.174
+      "p": 0.173
      },
      {
       "week": 17,
@@ -1709,7 +1709,7 @@
       "away": 1,
       "winner": 1,
       "mine": false,
-      "p": 0.486
+      "p": 0.488
      }
     ],
     "share": 0.023,
@@ -1724,7 +1724,7 @@
       "away": 6,
       "winner": 6,
       "mine": true,
-      "p": 0.61
+      "p": 0.617
      },
      {
       "week": 17,
@@ -1732,7 +1732,7 @@
       "away": 8,
       "winner": 10,
       "mine": false,
-      "p": 0.54
+      "p": 0.536
      },
      {
       "week": 17,
@@ -1740,7 +1740,7 @@
       "away": 4,
       "winner": 3,
       "mine": false,
-      "p": 0.826
+      "p": 0.827
      },
      {
       "week": 17,
@@ -1748,10 +1748,10 @@
       "away": 1,
       "winner": 5,
       "mine": false,
-      "p": 0.514
+      "p": 0.512
      }
     ],
-    "share": 0.138,
+    "share": 0.139,
     "p_playoffs": 1.0,
     "score_typical": null
    },
@@ -1763,7 +1763,7 @@
       "away": 6,
       "winner": 7,
       "mine": true,
-      "p": 0.39
+      "p": 0.383
      },
      {
       "week": 17,
@@ -1771,7 +1771,7 @@
       "away": 8,
       "winner": 8,
       "mine": false,
-      "p": 0.46
+      "p": 0.464
      },
      {
       "week": 17,
@@ -1779,7 +1779,7 @@
       "away": 4,
       "winner": 3,
       "mine": false,
-      "p": 0.826
+      "p": 0.827
      },
      {
       "week": 17,
@@ -1787,10 +1787,10 @@
       "away": 1,
       "winner": 5,
       "mine": false,
-      "p": 0.514
+      "p": 0.512
      }
     ],
-    "share": 0.076,
+    "share": 0.075,
     "p_playoffs": 1.0,
     "score_typical": null
    }
