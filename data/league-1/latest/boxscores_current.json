@@ -129,7 +129,7 @@
      "name": "Ashton Jeanty",
      "playerId": 4890973,
      "proTeamId": 13,
-     "slot": "RB",
+     "slot": "BE",
      "points": 0.0
     },
     {
@@ -143,14 +143,14 @@
      "name": "Zach Charbonnet",
      "playerId": 4426385,
      "proTeamId": 26,
-     "slot": "RB",
+     "slot": "BE",
      "points": 0.0
     },
     {
      "name": "Jared Goff",
      "playerId": 3046779,
      "proTeamId": 8,
-     "slot": "QB",
+     "slot": "BE",
      "points": 0.0
     },
     {
@@ -171,14 +171,14 @@
      "name": "Spencer Shrader",
      "playerId": 4571557,
      "proTeamId": 11,
-     "slot": "K",
+     "slot": "BE",
      "points": 0.0
     },
     {
      "name": "Deebo Samuel Sr.",
      "playerId": 3126486,
      "proTeamId": 25,
-     "slot": "WR",
+     "slot": "BE",
      "points": 0.0
     },
     {
@@ -192,7 +192,7 @@
      "name": "Jaxon Smith-Njigba",
      "playerId": 4430878,
      "proTeamId": 26,
-     "slot": "WR",
+     "slot": "BE",
      "points": 0.0
     },
     {
@@ -206,13 +206,6 @@
      "name": "Christian McCaffrey",
      "playerId": 3117251,
      "proTeamId": 25,
-     "slot": "FLEX",
-     "points": 0.0
-    },
-    {
-     "name": "Elic Ayomanor",
-     "playerId": 4883647,
-     "proTeamId": 10,
      "slot": "BE",
      "points": 0.0
     },
@@ -220,7 +213,7 @@
      "name": "Steelers D/ST",
      "playerId": -16023,
      "proTeamId": 23,
-     "slot": "D/ST",
+     "slot": "BE",
      "points": 0.0
     },
     {
@@ -234,13 +227,20 @@
      "name": "Brenton Strange",
      "playerId": 4430539,
      "proTeamId": 30,
-     "slot": "TE",
+     "slot": "BE",
      "points": 0.0
     },
     {
      "name": "Spencer Rattler",
      "playerId": 4426339,
      "proTeamId": 18,
+     "slot": "BE",
+     "points": 0.0
+    },
+    {
+     "name": "Savion Williams",
+     "playerId": 4431487,
+     "proTeamId": 9,
      "slot": "BE",
      "points": 0.0
     }
