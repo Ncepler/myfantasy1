@@ -1,5 +1,5 @@
 {
- "generated_utc": "2027-01-01T17:23:26.860748Z",
+ "generated_utc": "2027-01-01T23:36:26.009136Z",
  "current_week": 17,
  "next_week": 17,
  "final_regular_week": 14,
@@ -602,7 +602,7 @@
     "as": 0.0,
     "winner": "UNDECIDED",
     "live": true,
-    "p_home": 0.383,
+    "p_home": 0.417,
     "status": "open",
     "rem_home": [
      {
@@ -641,7 +641,7 @@
       "name": "Tony Pollard",
       "pos": "RB",
       "team": 10,
-      "mean": 16.1,
+      "mean": 16.7,
       "when": "1/3 - 1:00 PM EST",
       "state": "pre"
      },
@@ -723,7 +723,7 @@
       "name": "Vikings D/ST",
       "pos": "D/ST",
       "team": 16,
-      "mean": 6.6,
+      "mean": 5.0,
       "when": "1/3 - 1:00 PM EST",
       "state": "pre"
      },
@@ -739,7 +739,7 @@
       "name": "Kaelon Black",
       "pos": "RB",
       "team": 25,
-      "mean": 16.2,
+      "mean": 16.0,
       "when": "1/3 - 4:25 PM EST",
       "state": "pre"
      }
@@ -752,7 +752,7 @@
     "as": 0.0,
     "winner": "UNDECIDED",
     "live": true,
-    "p_home": 0.255,
+    "p_home": 0.123,
     "status": "open",
     "rem_home": [
      {
@@ -775,7 +775,7 @@
       "name": "Javonte Williams",
       "pos": "RB",
       "team": 6,
-      "mean": 17.2,
+      "mean": 17.7,
       "when": "1/3 - 1:00 PM EST",
       "state": "pre"
      },
@@ -791,7 +791,7 @@
       "name": "Carnell Tate",
       "pos": "WR",
       "team": 10,
-      "mean": 14.7,
+      "mean": 0.0,
       "when": "1/3 - 1:00 PM EST",
       "state": "pre"
      },
@@ -823,7 +823,7 @@
       "name": "Browns D/ST",
       "pos": "D/ST",
       "team": 5,
-      "mean": 6.2,
+      "mean": 6.3,
       "when": "1/3 - 1:00 PM EST",
       "state": "pre"
      }
@@ -857,7 +857,7 @@
       "name": "Breece Hall",
       "pos": "RB",
       "team": 20,
-      "mean": 12.6,
+      "mean": 13.1,
       "when": "1/3 - 1:00 PM EST",
       "state": "pre"
      },
@@ -1060,7 +1060,7 @@
     "as": 0.0,
     "winner": "UNDECIDED",
     "live": true,
-    "p_home": 0.032,
+    "p_home": 0.106,
     "status": "open",
     "rem_home": [
      {
@@ -1149,7 +1149,7 @@
       "name": "CeeDee Lamb",
       "pos": "WR",
       "team": 6,
-      "mean": 19.5,
+      "mean": 0.0,
       "when": "1/3 - 1:00 PM EST",
       "state": "pre"
      },
@@ -1157,7 +1157,7 @@
       "name": "Garrett Wilson",
       "pos": "WR",
       "team": 20,
-      "mean": 12.8,
+      "mean": 14.0,
       "when": "1/3 - 1:00 PM EST",
       "state": "pre"
      },
@@ -1210,14 +1210,14 @@
     "as": 51.7,
     "winner": "UNDECIDED",
     "live": true,
-    "p_home": 0.514,
+    "p_home": 0.581,
     "status": "open",
     "rem_home": [
      {
       "name": "George Pickens",
       "pos": "WR",
       "team": 6,
-      "mean": 16.2,
+      "mean": 19.9,
       "when": "1/3 - 1:00 PM EST",
       "state": "pre"
      },
@@ -1349,49 +1349,49 @@
     "id": 6,
     "name": "bathroom method",
     "p_playoffs": 1.0,
-    "exp_wins": 7.62
+    "exp_wins": 7.58
    },
    {
     "id": 7,
     "name": "Fresca",
     "p_playoffs": 1.0,
-    "exp_wins": 11.38
+    "exp_wins": 11.42
    },
    {
     "id": 8,
     "name": "Baby Back Gibbs",
     "p_playoffs": 1.0,
-    "exp_wins": 7.75
+    "exp_wins": 7.88
    },
    {
     "id": 10,
     "name": "Commisioners List",
     "p_playoffs": 1.0,
-    "exp_wins": 8.25
+    "exp_wins": 8.12
    },
    {
     "id": 1,
     "name": "Drizzy Drez On Top",
     "p_playoffs": 0.0,
-    "exp_wins": 5.49
+    "exp_wins": 5.42
    },
    {
     "id": 2,
     "name": "Jake's Scary Team",
     "p_playoffs": 0.0,
-    "exp_wins": 6.03
+    "exp_wins": 6.11
    },
    {
     "id": 5,
     "name": "Frick Colston Loveland",
     "p_playoffs": 0.0,
-    "exp_wins": 6.51
+    "exp_wins": 6.58
    },
    {
     "id": 9,
     "name": "Daddy Jonah\u2019s Team",
     "p_playoffs": 0.0,
-    "exp_wins": 4.97
+    "exp_wins": 4.89
    }
   ],
   "cut": 6
@@ -1492,12 +1492,12 @@
   "by_wins": [
    {
     "wins": 11.0,
-    "share": 0.617,
+    "share": 0.583,
     "p_playoffs": 1.0
    },
    {
     "wins": 12.0,
-    "share": 0.383,
+    "share": 0.417,
     "p_playoffs": 1.0
    }
   ],
@@ -1506,19 +1506,19 @@
     "lo": 100,
     "hi": 115,
     "p_playoffs": 1.0,
-    "n": 778
+    "n": 885
    },
    {
     "lo": 115,
     "hi": 130,
     "p_playoffs": 1.0,
-    "n": 2635
+    "n": 2849
    },
    {
     "lo": 130,
     "hi": null,
     "p_playoffs": 1.0,
-    "n": 4178
+    "n": 4540
    }
   ],
   "rooting": [
@@ -1534,6 +1534,14 @@
     "week": "17",
     "home": 3,
     "away": 4,
+    "if_home_wins": 1.0,
+    "if_away_wins": 1.0,
+    "swing": 0.0
+   },
+   {
+    "week": "17",
+    "home": 2,
+    "away": 9,
     "if_home_wins": 1.0,
     "if_away_wins": 1.0,
     "swing": 0.0
@@ -1559,7 +1567,7 @@
       "away": 6,
       "winner": 6,
       "mine": true,
-      "p": 0.617
+      "p": 0.583
      },
      {
       "week": 17,
@@ -1567,7 +1575,7 @@
       "away": 8,
       "winner": 10,
       "mine": false,
-      "p": 0.255
+      "p": 0.123
      },
      {
       "week": 17,
@@ -1579,14 +1587,14 @@
      },
      {
       "week": 17,
-      "home": 5,
-      "away": 1,
-      "winner": 1,
+      "home": 2,
+      "away": 9,
+      "winner": 9,
       "mine": false,
-      "p": 0.486
+      "p": 0.894
      }
     ],
-    "share": 0.019,
+    "share": 0.016,
     "p_playoffs": 1.0,
     "score_typical": null
    },
@@ -1598,7 +1606,7 @@
       "away": 6,
       "winner": 7,
       "mine": true,
-      "p": 0.383
+      "p": 0.417
      },
      {
       "week": 17,
@@ -1606,7 +1614,7 @@
       "away": 8,
       "winner": 8,
       "mine": false,
-      "p": 0.745
+      "p": 0.877
      },
      {
       "week": 17,
@@ -1618,14 +1626,14 @@
      },
      {
       "week": 17,
-      "home": 5,
-      "away": 1,
-      "winner": 1,
+      "home": 2,
+      "away": 9,
+      "winner": 9,
       "mine": false,
-      "p": 0.486
+      "p": 0.894
      }
     ],
-    "share": 0.104,
+    "share": 0.246,
     "p_playoffs": 1.0,
     "score_typical": null
    },
@@ -1637,7 +1645,7 @@
       "away": 6,
       "winner": 6,
       "mine": true,
-      "p": 0.617
+      "p": 0.583
      },
      {
       "week": 17,
@@ -1645,7 +1653,7 @@
       "away": 8,
       "winner": 8,
       "mine": false,
-      "p": 0.745
+      "p": 0.877
      },
      {
       "week": 17,
@@ -1657,14 +1665,14 @@
      },
      {
       "week": 17,
-      "home": 5,
-      "away": 1,
-      "winner": 1,
+      "home": 2,
+      "away": 9,
+      "winner": 9,
       "mine": false,
-      "p": 0.486
+      "p": 0.894
      }
     ],
-    "share": 0.165,
+    "share": 0.34,
     "p_playoffs": 1.0,
     "score_typical": null
    },
@@ -1676,7 +1684,7 @@
       "away": 6,
       "winner": 6,
       "mine": true,
-      "p": 0.617
+      "p": 0.583
      },
      {
       "week": 17,
@@ -1684,26 +1692,26 @@
       "away": 8,
       "winner": 8,
       "mine": false,
-      "p": 0.745
+      "p": 0.877
      },
      {
       "week": 17,
       "home": 3,
       "away": 4,
-      "winner": 3,
+      "winner": 4,
       "mine": false,
-      "p": 0.748
+      "p": 0.252
      },
      {
       "week": 17,
-      "home": 5,
-      "away": 1,
-      "winner": 5,
+      "home": 2,
+      "away": 9,
+      "winner": 9,
       "mine": false,
-      "p": 0.514
+      "p": 0.894
      }
     ],
-    "share": 0.178,
+    "share": 0.116,
     "p_playoffs": 1.0,
     "score_typical": null
    },
@@ -1713,9 +1721,9 @@
       "week": 17,
       "home": 7,
       "away": 6,
-      "winner": 7,
+      "winner": 6,
       "mine": true,
-      "p": 0.383
+      "p": 0.583
      },
      {
       "week": 17,
@@ -1723,7 +1731,7 @@
       "away": 8,
       "winner": 8,
       "mine": false,
-      "p": 0.745
+      "p": 0.877
      },
      {
       "week": 17,
@@ -1735,14 +1743,14 @@
      },
      {
       "week": 17,
-      "home": 5,
-      "away": 1,
-      "winner": 5,
+      "home": 2,
+      "away": 9,
+      "winner": 2,
       "mine": false,
-      "p": 0.514
+      "p": 0.106
      }
     ],
-    "share": 0.109,
+    "share": 0.04,
     "p_playoffs": 1.0,
     "score_typical": null
    }
@@ -1805,8 +1813,8 @@
     "slot": "RB",
     "inj": "ACTIVE",
     "team": 10,
-    "proj": 16.1,
-    "adj": 16.1,
+    "proj": 16.7,
+    "adj": 16.7,
     "ready": true,
     "reason": null,
     "ppg": 16.0,
@@ -1899,7 +1907,7 @@
     "name": "Trey McBride",
     "pos": "TE",
     "slot": "FLEX",
-    "inj": "QUESTIONABLE",
+    "inj": "ACTIVE",
     "team": 22,
     "proj": 14.7,
     "adj": 14.7,
@@ -1911,8 +1919,8 @@
     "change": "new"
    }
   ],
-  "current_total": 116.7,
-  "optimal_total": 127.9,
+  "current_total": 117.3,
+  "optimal_total": 128.5,
   "swaps": [
    {
     "in": "Bijan Robinson",
@@ -1946,12 +1954,12 @@
   "trades": [],
   "matchup": {
    "opp": 6,
-   "my_best": 127.9,
-   "opp_best": 129.9,
-   "p_win": 0.474,
+   "my_best": 128.5,
+   "opp_best": 128.1,
+   "p_win": 0.505,
    "target": 0.6,
    "short": true,
-   "short_by": 9.9,
+   "short_by": 7.5,
    "fix": null
   },
   "close_calls": [
@@ -2065,7 +2073,7 @@
    }
   ],
   "trades_by_team": {},
-  "p_now": 0.474,
+  "p_now": 0.505,
   "method": "ESPN projection (most accurate of the methods backtested on this season). A move is recommended only if the new player outscores the old one at least 60% of the time (lineup swap) or 65% (pickup), using how far real scores landed from projections this season."
  },
  "assumptions": {

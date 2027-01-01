@@ -133,13 +133,6 @@
      "points": 0.0
     },
     {
-     "name": "Drake Maye",
-     "playerId": 4431452,
-     "proTeamId": 17,
-     "slot": "IR",
-     "points": 0.0
-    },
-    {
      "name": "Zach Charbonnet",
      "playerId": 4426385,
      "proTeamId": 26,
@@ -175,17 +168,10 @@
      "points": 0.0
     },
     {
-     "name": "Deebo Samuel Sr.",
-     "playerId": 3126486,
-     "proTeamId": 25,
-     "slot": "WR",
-     "points": 0.0
-    },
-    {
      "name": "Ryan Flournoy",
      "playerId": 5083754,
      "proTeamId": 6,
-     "slot": "FLEX",
+     "slot": "WR",
      "points": 0.0
     },
     {
@@ -206,7 +192,7 @@
      "name": "Christian McCaffrey",
      "playerId": 3117251,
      "proTeamId": 25,
-     "slot": "BE",
+     "slot": "IR",
      "points": 0.0
     },
     {
@@ -243,6 +229,20 @@
      "proTeamId": 9,
      "slot": "BE",
      "points": 0.0
+    },
+    {
+     "name": "Makai Lemon",
+     "playerId": 4870795,
+     "proTeamId": 21,
+     "slot": "BE",
+     "points": 0.0
+    },
+    {
+     "name": "Omar Cooper Jr.",
+     "playerId": 4723820,
+     "proTeamId": 20,
+     "slot": "BE",
+     "points": 0.0
     }
    ]
   }
@@ -258,7 +258,7 @@
      "name": "Emeka Egbuka",
      "playerId": 4567750,
      "proTeamId": 27,
-     "slot": "BE",
+     "slot": "WR",
      "points": 0.0
     },
     {
@@ -300,7 +300,7 @@
      "name": "DeVonta Smith",
      "playerId": 4241478,
      "proTeamId": 21,
-     "slot": "WR",
+     "slot": "BE",
      "points": 0.0
     },
     {
@@ -632,7 +632,7 @@
      "name": "Drake London",
      "playerId": 4426502,
      "proTeamId": 1,
-     "slot": "BE",
+     "slot": "WR",
      "points": 0.0
     },
     {
@@ -716,7 +716,7 @@
      "name": "Ladd McConkey",
      "playerId": 4612826,
      "proTeamId": 24,
-     "slot": "WR",
+     "slot": "BE",
      "points": 0.0
     },
     {

@@ -2,6 +2,33 @@
  "mTransactions2": [
   {
    "bidAmount": 0,
+   "executionType": "EXECUTE",
+   "id": "2f5af47c-2649-48b6-89a4-5a01d6e7c450",
+   "isActingAsTeamOwner": false,
+   "isLeagueManager": false,
+   "isPending": false,
+   "items": [
+    {
+     "fromLineupSlotId": 23,
+     "fromTeamId": 0,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": 4870795,
+     "toLineupSlotId": 20,
+     "toTeamId": 0,
+     "type": "LINEUP"
+    }
+   ],
+   "memberId": "{009F1E8C-ED80-4878-BF9B-956FF340550D}",
+   "proposedDate": 1798841173108,
+   "rating": 0,
+   "scoringPeriodId": 17,
+   "status": "EXECUTED",
+   "teamId": 11,
+   "type": "ROSTER"
+  },
+  {
+   "bidAmount": 0,
    "executionType": "PROCESS",
    "id": "4d704133-a656-4c9e-9892-269934137c85",
    "isActingAsTeamOwner": false,
@@ -133,6 +160,33 @@
   {
    "bidAmount": 0,
    "executionType": "EXECUTE",
+   "id": "97e6c856-d670-4ab8-a82b-3b8721351065",
+   "isActingAsTeamOwner": false,
+   "isLeagueManager": false,
+   "isPending": false,
+   "items": [
+    {
+     "fromLineupSlotId": -1,
+     "fromTeamId": 0,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": 4723820,
+     "toLineupSlotId": 20,
+     "toTeamId": 11,
+     "type": "ADD"
+    }
+   ],
+   "memberId": "{009F1E8C-ED80-4878-BF9B-956FF340550D}",
+   "proposedDate": 1798841155794,
+   "rating": 0,
+   "scoringPeriodId": 17,
+   "status": "EXECUTED",
+   "teamId": 11,
+   "type": "FREEAGENT"
+  },
+  {
+   "bidAmount": 0,
+   "executionType": "EXECUTE",
    "id": "f84840ff-1545-42d0-8292-02915030a48f",
    "isActingAsTeamOwner": false,
    "isLeagueManager": false,
@@ -197,6 +251,107 @@
   {
    "bidAmount": 0,
    "executionType": "EXECUTE",
+   "id": "cb88aa09-6aea-4055-8473-32321951f7b8",
+   "isActingAsTeamOwner": false,
+   "isLeagueManager": false,
+   "isPending": false,
+   "items": [
+    {
+     "fromLineupSlotId": 21,
+     "fromTeamId": 0,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": 4431452,
+     "toLineupSlotId": 20,
+     "toTeamId": 0,
+     "type": "LINEUP"
+    },
+    {
+     "fromLineupSlotId": 20,
+     "fromTeamId": 0,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": 3117251,
+     "toLineupSlotId": 21,
+     "toTeamId": 0,
+     "type": "LINEUP"
+    }
+   ],
+   "memberId": "{009F1E8C-ED80-4878-BF9B-956FF340550D}",
+   "proposedDate": 1798841069891,
+   "rating": 0,
+   "scoringPeriodId": 17,
+   "status": "EXECUTED",
+   "teamId": 11,
+   "type": "ROSTER"
+  },
+  {
+   "bidAmount": 0,
+   "executionType": "EXECUTE",
+   "id": "a8e53ff7-9e5a-4506-83c8-6084635be9de",
+   "isActingAsTeamOwner": false,
+   "isLeagueManager": false,
+   "isPending": false,
+   "items": [
+    {
+     "fromLineupSlotId": -1,
+     "fromTeamId": 0,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": 4870795,
+     "toLineupSlotId": 23,
+     "toTeamId": 11,
+     "type": "ADD"
+    }
+   ],
+   "memberId": "{009F1E8C-ED80-4878-BF9B-956FF340550D}",
+   "proposedDate": 1798841114842,
+   "rating": 0,
+   "scoringPeriodId": 17,
+   "status": "EXECUTED",
+   "teamId": 11,
+   "type": "FREEAGENT"
+  },
+  {
+   "bidAmount": 0,
+   "executionType": "EXECUTE",
+   "id": "2600971f-b79f-4a74-89be-e14f5da289fc",
+   "isActingAsTeamOwner": false,
+   "isLeagueManager": false,
+   "isPending": false,
+   "items": [
+    {
+     "fromLineupSlotId": 23,
+     "fromTeamId": 0,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": 5083754,
+     "toLineupSlotId": 4,
+     "toTeamId": 0,
+     "type": "LINEUP"
+    },
+    {
+     "fromLineupSlotId": 4,
+     "fromTeamId": 0,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": 3126486,
+     "toLineupSlotId": 23,
+     "toTeamId": 0,
+     "type": "LINEUP"
+    }
+   ],
+   "memberId": "{009F1E8C-ED80-4878-BF9B-956FF340550D}",
+   "proposedDate": 1798828318649,
+   "rating": 0,
+   "scoringPeriodId": 17,
+   "status": "EXECUTED",
+   "teamId": 11,
+   "type": "ROSTER"
+  },
+  {
+   "bidAmount": 0,
+   "executionType": "EXECUTE",
    "id": "74f3231f-263d-40b7-9ba5-cf32f38cdf6e",
    "isActingAsTeamOwner": false,
    "isLeagueManager": false,
@@ -242,6 +397,33 @@
    ],
    "memberId": "{009F1E8C-ED80-4878-BF9B-956FF340550D}",
    "proposedDate": 1798767148002,
+   "rating": 0,
+   "scoringPeriodId": 17,
+   "status": "EXECUTED",
+   "teamId": 11,
+   "type": "ROSTER"
+  },
+  {
+   "bidAmount": 0,
+   "executionType": "EXECUTE",
+   "id": "01229db2-27c9-4b28-8f46-8db67c051ae8",
+   "isActingAsTeamOwner": false,
+   "isLeagueManager": false,
+   "isPending": false,
+   "items": [
+    {
+     "fromLineupSlotId": 23,
+     "fromTeamId": 0,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": 3126486,
+     "toLineupSlotId": 20,
+     "toTeamId": 0,
+     "type": "LINEUP"
+    }
+   ],
+   "memberId": "{009F1E8C-ED80-4878-BF9B-956FF340550D}",
+   "proposedDate": 1798840981033,
    "rating": 0,
    "scoringPeriodId": 17,
    "status": "EXECUTED",
@@ -310,6 +492,43 @@
    "scoringPeriodId": 17,
    "status": "EXECUTED",
    "teamId": 10,
+   "type": "ROSTER"
+  },
+  {
+   "bidAmount": 0,
+   "executionType": "EXECUTE",
+   "id": "7611288d-0375-4887-9751-e987e65187b3",
+   "isActingAsTeamOwner": false,
+   "isLeagueManager": false,
+   "isPending": false,
+   "items": [
+    {
+     "fromLineupSlotId": 20,
+     "fromTeamId": 0,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": 4567750,
+     "toLineupSlotId": 4,
+     "toTeamId": 0,
+     "type": "LINEUP"
+    },
+    {
+     "fromLineupSlotId": 4,
+     "fromTeamId": 0,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": 4241478,
+     "toLineupSlotId": 20,
+     "toTeamId": 0,
+     "type": "LINEUP"
+    }
+   ],
+   "memberId": "{F606984A-F23B-41B9-8275-6F0FE414E2DB}",
+   "proposedDate": 1798841219562,
+   "rating": 0,
+   "scoringPeriodId": 17,
+   "status": "EXECUTED",
+   "teamId": 9,
    "type": "ROSTER"
   },
   {
@@ -654,6 +873,33 @@
   {
    "bidAmount": 0,
    "executionType": "EXECUTE",
+   "id": "07fd3637-50e2-44a3-a01d-769089441c3d",
+   "isActingAsTeamOwner": false,
+   "isLeagueManager": false,
+   "isPending": false,
+   "items": [
+    {
+     "fromLineupSlotId": 20,
+     "fromTeamId": 11,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": 4431452,
+     "toLineupSlotId": -1,
+     "toTeamId": 0,
+     "type": "DROP"
+    }
+   ],
+   "memberId": "{009F1E8C-ED80-4878-BF9B-956FF340550D}",
+   "proposedDate": 1798841084410,
+   "rating": 0,
+   "scoringPeriodId": 17,
+   "status": "EXECUTED",
+   "teamId": 11,
+   "type": "ROSTER"
+  },
+  {
+   "bidAmount": 0,
+   "executionType": "EXECUTE",
    "id": "163d1e4b-8044-4569-b423-ad391d8d5c51",
    "isActingAsTeamOwner": false,
    "isLeagueManager": false,
@@ -676,6 +922,43 @@
    "scoringPeriodId": 17,
    "status": "EXECUTED",
    "teamId": 11,
+   "type": "ROSTER"
+  },
+  {
+   "bidAmount": 0,
+   "executionType": "EXECUTE",
+   "id": "96c956d6-cf86-44bc-a90e-72a07a2769d3",
+   "isActingAsTeamOwner": false,
+   "isLeagueManager": false,
+   "isPending": false,
+   "items": [
+    {
+     "fromLineupSlotId": 4,
+     "fromTeamId": 0,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": 4612826,
+     "toLineupSlotId": 20,
+     "toTeamId": 0,
+     "type": "LINEUP"
+    },
+    {
+     "fromLineupSlotId": 20,
+     "fromTeamId": 0,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": 4426502,
+     "toLineupSlotId": 4,
+     "toTeamId": 0,
+     "type": "LINEUP"
+    }
+   ],
+   "memberId": "{1DBC3174-B0AE-4345-B8BE-8580C616B128}",
+   "proposedDate": 1798841514471,
+   "rating": 0,
+   "scoringPeriodId": 17,
+   "status": "EXECUTED",
+   "teamId": 8,
    "type": "ROSTER"
   },
   {
@@ -780,6 +1063,33 @@
    "status": "EXECUTED",
    "teamId": 1,
    "type": "WAIVER"
+  },
+  {
+   "bidAmount": 0,
+   "executionType": "EXECUTE",
+   "id": "aa426957-df88-48b1-94e3-8db52ef9347f",
+   "isActingAsTeamOwner": false,
+   "isLeagueManager": false,
+   "isPending": false,
+   "items": [
+    {
+     "fromLineupSlotId": 20,
+     "fromTeamId": 11,
+     "isKeeper": false,
+     "overallPickNumber": 0,
+     "playerId": 3126486,
+     "toLineupSlotId": -1,
+     "toTeamId": 0,
+     "type": "DROP"
+    }
+   ],
+   "memberId": "{009F1E8C-ED80-4878-BF9B-956FF340550D}",
+   "proposedDate": 1798841127652,
+   "rating": 0,
+   "scoringPeriodId": 17,
+   "status": "EXECUTED",
+   "teamId": 11,
+   "type": "ROSTER"
   },
   {
    "bidAmount": 0,
@@ -1006,6 +1316,180 @@
   }
  ],
  "activity_feed": [
+  {
+   "author": "{009F1E8C-ED80-4878-BF9B-956FF340550D}",
+   "creationInfo": {
+    "clientAddress": null,
+    "date": 1798841155850,
+    "platform": "espn-fantasy-app-ios",
+    "source": "{009F1E8C-ED80-4878-BF9B-956FF340550D}"
+   },
+   "date": 1798841155850,
+   "dateEdited": 1798841155850,
+   "id": "e107413a-f220-489d-8d1e-3923fc828200",
+   "isDeleted": false,
+   "isEdited": true,
+   "lastUpdateInfo": {
+    "clientAddress": null,
+    "date": 1798841155850,
+    "platform": "espn-fantasy-app-ios",
+    "source": "{009F1E8C-ED80-4878-BF9B-956FF340550D}"
+   },
+   "messages": [
+    {
+     "author": "{009F1E8C-ED80-4878-BF9B-956FF340550D}",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1798841155850,
+      "platform": "espn-fantasy-app-ios",
+      "source": "{009F1E8C-ED80-4878-BF9B-956FF340550D}"
+     },
+     "date": 1798841155850,
+     "id": "3ee3065d-a579-4d16-adf9-b4c64b38a91c",
+     "isAlternateFormat": false,
+     "isDeleted": false,
+     "isEdited": false,
+     "messageTypeId": 178,
+     "targetId": 4723820,
+     "to": 11,
+     "topicId": "e107413a-f220-489d-8d1e-3923fc828200"
+    }
+   ],
+   "totalMessageCount": 1,
+   "type": "ACTIVITY_TRANSACTIONS"
+  },
+  {
+   "author": "{009F1E8C-ED80-4878-BF9B-956FF340550D}",
+   "creationInfo": {
+    "clientAddress": null,
+    "date": 1798841127704,
+    "platform": "espn-fantasy-app-ios",
+    "source": "{009F1E8C-ED80-4878-BF9B-956FF340550D}"
+   },
+   "date": 1798841127704,
+   "dateEdited": 1798841127704,
+   "id": "d2237b0b-2ab4-43b3-917c-e64fa541395e",
+   "isDeleted": false,
+   "isEdited": true,
+   "lastUpdateInfo": {
+    "clientAddress": null,
+    "date": 1798841127704,
+    "platform": "espn-fantasy-app-ios",
+    "source": "{009F1E8C-ED80-4878-BF9B-956FF340550D}"
+   },
+   "messages": [
+    {
+     "author": "{009F1E8C-ED80-4878-BF9B-956FF340550D}",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1798841127704,
+      "platform": "espn-fantasy-app-ios",
+      "source": "{009F1E8C-ED80-4878-BF9B-956FF340550D}"
+     },
+     "date": 1798841127704,
+     "for": 11,
+     "from": 20,
+     "id": "664a272f-34d2-4d8e-b51c-e79f4e2ec090",
+     "isAlternateFormat": false,
+     "isDeleted": false,
+     "isEdited": false,
+     "messageTypeId": 239,
+     "targetId": 3126486,
+     "to": -1,
+     "topicId": "d2237b0b-2ab4-43b3-917c-e64fa541395e"
+    }
+   ],
+   "targetId": 17,
+   "totalMessageCount": 1,
+   "type": "ACTIVITY_TRANSACTIONS"
+  },
+  {
+   "author": "{009F1E8C-ED80-4878-BF9B-956FF340550D}",
+   "creationInfo": {
+    "clientAddress": null,
+    "date": 1798841114894,
+    "platform": "espn-fantasy-app-ios",
+    "source": "{009F1E8C-ED80-4878-BF9B-956FF340550D}"
+   },
+   "date": 1798841114894,
+   "dateEdited": 1798841114894,
+   "id": "98d0e428-078e-4c98-afa6-ce38c181ff43",
+   "isDeleted": false,
+   "isEdited": true,
+   "lastUpdateInfo": {
+    "clientAddress": null,
+    "date": 1798841114894,
+    "platform": "espn-fantasy-app-ios",
+    "source": "{009F1E8C-ED80-4878-BF9B-956FF340550D}"
+   },
+   "messages": [
+    {
+     "author": "{009F1E8C-ED80-4878-BF9B-956FF340550D}",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1798841114894,
+      "platform": "espn-fantasy-app-ios",
+      "source": "{009F1E8C-ED80-4878-BF9B-956FF340550D}"
+     },
+     "date": 1798841114894,
+     "id": "6efdc649-62cc-4df4-8728-5f6892cda947",
+     "isAlternateFormat": false,
+     "isDeleted": false,
+     "isEdited": false,
+     "messageTypeId": 178,
+     "targetId": 4870795,
+     "to": 11,
+     "topicId": "98d0e428-078e-4c98-afa6-ce38c181ff43"
+    }
+   ],
+   "totalMessageCount": 1,
+   "type": "ACTIVITY_TRANSACTIONS"
+  },
+  {
+   "author": "{009F1E8C-ED80-4878-BF9B-956FF340550D}",
+   "creationInfo": {
+    "clientAddress": null,
+    "date": 1798841084469,
+    "platform": "espn-fantasy-app-ios",
+    "source": "{009F1E8C-ED80-4878-BF9B-956FF340550D}"
+   },
+   "date": 1798841084469,
+   "dateEdited": 1798841084469,
+   "id": "8255d656-3e25-4cf3-bb10-89a9fd3ef80f",
+   "isDeleted": false,
+   "isEdited": true,
+   "lastUpdateInfo": {
+    "clientAddress": null,
+    "date": 1798841084469,
+    "platform": "espn-fantasy-app-ios",
+    "source": "{009F1E8C-ED80-4878-BF9B-956FF340550D}"
+   },
+   "messages": [
+    {
+     "author": "{009F1E8C-ED80-4878-BF9B-956FF340550D}",
+     "creationInfo": {
+      "clientAddress": null,
+      "date": 1798841084469,
+      "platform": "espn-fantasy-app-ios",
+      "source": "{009F1E8C-ED80-4878-BF9B-956FF340550D}"
+     },
+     "date": 1798841084469,
+     "for": 11,
+     "from": 20,
+     "id": "bd8e8723-68b4-4583-a936-52427a55551a",
+     "isAlternateFormat": false,
+     "isDeleted": false,
+     "isEdited": false,
+     "messageTypeId": 239,
+     "targetId": 4431452,
+     "to": -1,
+     "topicId": "8255d656-3e25-4cf3-bb10-89a9fd3ef80f"
+    }
+   ],
+   "targetId": 17,
+   "totalMessageCount": 1,
+   "type": "ACTIVITY_TRANSACTIONS"
+  },
   {
    "author": "{009F1E8C-ED80-4878-BF9B-956FF340550D}",
    "creationInfo": {
@@ -6622,228 +7106,6 @@
      "targetId": 3117256,
      "to": 11,
      "topicId": "f8ba04a1-8153-4d6c-98d7-6a7c2c39e7b9"
-    }
-   ],
-   "totalMessageCount": 2,
-   "type": "ACTIVITY_TRANSACTIONS"
-  },
-  {
-   "author": "{CBBFEAAA-7545-4C4B-A89C-D544FB8F62BD}",
-   "creationInfo": {
-    "clientAddress": null,
-    "date": 1795813512175,
-    "platform": "espn-fantasy-app-ios",
-    "source": "{CBBFEAAA-7545-4C4B-A89C-D544FB8F62BD}"
-   },
-   "date": 1795813512175,
-   "dateEdited": 1795813512175,
-   "id": "629d962c-559e-4aef-8552-ab7e925908fd",
-   "isDeleted": false,
-   "isEdited": true,
-   "lastUpdateInfo": {
-    "clientAddress": null,
-    "date": 1795813512175,
-    "platform": "espn-fantasy-app-ios",
-    "source": "{CBBFEAAA-7545-4C4B-A89C-D544FB8F62BD}"
-   },
-   "messages": [
-    {
-     "author": "{CBBFEAAA-7545-4C4B-A89C-D544FB8F62BD}",
-     "creationInfo": {
-      "clientAddress": null,
-      "date": 1795813512175,
-      "platform": "espn-fantasy-app-ios",
-      "source": "{CBBFEAAA-7545-4C4B-A89C-D544FB8F62BD}"
-     },
-     "date": 1795813512175,
-     "id": "e459110c-b835-479e-9ba0-a553d3cc05dd",
-     "isAlternateFormat": false,
-     "isDeleted": false,
-     "isEdited": false,
-     "messageTypeId": 179,
-     "targetId": 14880,
-     "to": 10,
-     "topicId": "629d962c-559e-4aef-8552-ab7e925908fd"
-    },
-    {
-     "author": "{CBBFEAAA-7545-4C4B-A89C-D544FB8F62BD}",
-     "creationInfo": {
-      "clientAddress": null,
-      "date": 1795813512175,
-      "platform": "espn-fantasy-app-ios",
-      "source": "{CBBFEAAA-7545-4C4B-A89C-D544FB8F62BD}"
-     },
-     "date": 1795813512175,
-     "id": "26d6f6d6-d491-4074-aee1-4a56ad1b86e5",
-     "isAlternateFormat": false,
-     "isDeleted": false,
-     "isEdited": false,
-     "messageTypeId": 178,
-     "targetId": 4879194,
-     "to": 10,
-     "topicId": "629d962c-559e-4aef-8552-ab7e925908fd"
-    }
-   ],
-   "totalMessageCount": 2,
-   "type": "ACTIVITY_TRANSACTIONS"
-  },
-  {
-   "author": "{009F1E8C-ED80-4878-BF9B-956FF340550D}",
-   "creationInfo": {
-    "clientAddress": null,
-    "date": 1795801040343,
-    "platform": "espn-fantasy-app-ios",
-    "source": "{009F1E8C-ED80-4878-BF9B-956FF340550D}"
-   },
-   "date": 1795801040343,
-   "dateEdited": 1795801040343,
-   "id": "a0c3ef71-b248-43f4-9f9e-368c385ba747",
-   "isDeleted": false,
-   "isEdited": true,
-   "lastUpdateInfo": {
-    "clientAddress": null,
-    "date": 1795801040343,
-    "platform": "espn-fantasy-app-ios",
-    "source": "{009F1E8C-ED80-4878-BF9B-956FF340550D}"
-   },
-   "messages": [
-    {
-     "author": "{009F1E8C-ED80-4878-BF9B-956FF340550D}",
-     "creationInfo": {
-      "clientAddress": null,
-      "date": 1795801040343,
-      "platform": "espn-fantasy-app-ios",
-      "source": "{009F1E8C-ED80-4878-BF9B-956FF340550D}"
-     },
-     "date": 1795801040343,
-     "id": "18e4f13b-fb9c-4b44-a02c-008b751cb420",
-     "isAlternateFormat": false,
-     "isDeleted": false,
-     "isEdited": false,
-     "messageTypeId": 178,
-     "targetId": 4432773,
-     "to": 11,
-     "topicId": "a0c3ef71-b248-43f4-9f9e-368c385ba747"
-    },
-    {
-     "author": "{009F1E8C-ED80-4878-BF9B-956FF340550D}",
-     "creationInfo": {
-      "clientAddress": null,
-      "date": 1795801040343,
-      "platform": "espn-fantasy-app-ios",
-      "source": "{009F1E8C-ED80-4878-BF9B-956FF340550D}"
-     },
-     "date": 1795801040343,
-     "id": "757fb422-21ad-441a-a941-03a514c85299",
-     "isAlternateFormat": false,
-     "isDeleted": false,
-     "isEdited": false,
-     "messageTypeId": 179,
-     "targetId": 4686658,
-     "to": 11,
-     "topicId": "a0c3ef71-b248-43f4-9f9e-368c385ba747"
-    }
-   ],
-   "totalMessageCount": 2,
-   "type": "ACTIVITY_TRANSACTIONS"
-  },
-  {
-   "author": "{F606984A-F23B-41B9-8275-6F0FE414E2DB}",
-   "creationInfo": {
-    "clientAddress": null,
-    "date": 1795736340296,
-    "platform": "espn-fantasy-app-ios",
-    "source": "{F606984A-F23B-41B9-8275-6F0FE414E2DB}"
-   },
-   "date": 1795736340296,
-   "dateEdited": 1795736340296,
-   "id": "6b71a0bc-c2c2-4dfd-8479-3e0333b128aa",
-   "isDeleted": false,
-   "isEdited": true,
-   "lastUpdateInfo": {
-    "clientAddress": null,
-    "date": 1795736340296,
-    "platform": "espn-fantasy-app-ios",
-    "source": "{F606984A-F23B-41B9-8275-6F0FE414E2DB}"
-   },
-   "messages": [
-    {
-     "author": "{F606984A-F23B-41B9-8275-6F0FE414E2DB}",
-     "creationInfo": {
-      "clientAddress": null,
-      "date": 1795736340296,
-      "platform": "espn-fantasy-app-ios",
-      "source": "{F606984A-F23B-41B9-8275-6F0FE414E2DB}"
-     },
-     "date": 1795736340296,
-     "id": "9b1f2988-f54e-4378-a9e8-9ff0422873ff",
-     "isAlternateFormat": false,
-     "isDeleted": false,
-     "isEdited": false,
-     "messageTypeId": 178,
-     "targetId": 4426338,
-     "to": 9,
-     "topicId": "6b71a0bc-c2c2-4dfd-8479-3e0333b128aa"
-    }
-   ],
-   "totalMessageCount": 1,
-   "type": "ACTIVITY_TRANSACTIONS"
-  },
-  {
-   "author": "{C0EB3E58-A7A7-4635-A893-5727FD31F987}",
-   "creationInfo": {
-    "clientAddress": null,
-    "date": 1795720582712,
-    "platform": "espn-fantasy-app-ios",
-    "source": "{C0EB3E58-A7A7-4635-A893-5727FD31F987}"
-   },
-   "date": 1795720582712,
-   "dateEdited": 1795720582712,
-   "id": "1dcbb3dd-7a58-48df-9a91-44529ef724e5",
-   "isDeleted": false,
-   "isEdited": true,
-   "lastUpdateInfo": {
-    "clientAddress": null,
-    "date": 1795720582712,
-    "platform": "espn-fantasy-app-ios",
-    "source": "{C0EB3E58-A7A7-4635-A893-5727FD31F987}"
-   },
-   "messages": [
-    {
-     "author": "{C0EB3E58-A7A7-4635-A893-5727FD31F987}",
-     "creationInfo": {
-      "clientAddress": null,
-      "date": 1795720582712,
-      "platform": "espn-fantasy-app-ios",
-      "source": "{C0EB3E58-A7A7-4635-A893-5727FD31F987}"
-     },
-     "date": 1795720582712,
-     "id": "19447662-ea0f-4453-9961-d80ef3a376e2",
-     "isAlternateFormat": false,
-     "isDeleted": false,
-     "isEdited": false,
-     "messageTypeId": 179,
-     "targetId": 4362478,
-     "to": 2,
-     "topicId": "1dcbb3dd-7a58-48df-9a91-44529ef724e5"
-    },
-    {
-     "author": "{C0EB3E58-A7A7-4635-A893-5727FD31F987}",
-     "creationInfo": {
-      "clientAddress": null,
-      "date": 1795720582712,
-      "platform": "espn-fantasy-app-ios",
-      "source": "{C0EB3E58-A7A7-4635-A893-5727FD31F987}"
-     },
-     "date": 1795720582712,
-     "id": "2b4a8606-85d7-49ae-8f2f-445becfcc71e",
-     "isAlternateFormat": false,
-     "isDeleted": false,
-     "isEdited": false,
-     "messageTypeId": 178,
-     "targetId": 4837248,
-     "to": 2,
-     "topicId": "1dcbb3dd-7a58-48df-9a91-44529ef724e5"
     }
    ],
    "totalMessageCount": 2,
