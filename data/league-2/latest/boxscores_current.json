@@ -4,7 +4,7 @@
   "home": {
    "teamId": 7,
    "totalPoints": 0.0,
-   "liveTotal": 0,
+   "liveTotal": 17.6,
    "lineup": [
     {
      "name": "Bijan Robinson",
@@ -32,7 +32,7 @@
      "playerId": 4239993,
      "proTeamId": 4,
      "slot": "WR",
-     "points": 0.0
+     "points": 17.6
     },
     {
      "name": "Cam Skattebo",
@@ -455,7 +455,7 @@
      "playerId": 2578570,
      "proTeamId": 33,
      "slot": "BE",
-     "points": 0.0
+     "points": 15.120000000000001
     },
     {
      "name": "Alvin Kamara",
@@ -521,7 +521,7 @@
      "playerId": 4362238,
      "proTeamId": 4,
      "slot": "BE",
-     "points": 0.0
+     "points": 9.2
     },
     {
      "name": "Chris Olave",
@@ -633,7 +633,7 @@
   "away": {
    "teamId": 4,
    "totalPoints": 0.0,
-   "liveTotal": 0,
+   "liveTotal": 22.9,
    "lineup": [
     {
      "name": "Jonathan Taylor",
@@ -661,7 +661,7 @@
      "playerId": 4429615,
      "proTeamId": 33,
      "slot": "WR",
-     "points": 0.0
+     "points": 22.9
     },
     {
      "name": "Davante Adams",
@@ -996,7 +996,7 @@
   "home": {
    "teamId": 5,
    "totalPoints": 0.0,
-   "liveTotal": 0,
+   "liveTotal": 57.3,
    "lineup": [
     {
      "name": "Puka Nacua",
@@ -1010,7 +1010,7 @@
      "playerId": 3043078,
      "proTeamId": 33,
      "slot": "FLEX",
-     "points": 0.0
+     "points": 24.700000000000003
     },
     {
      "name": "George Pickens",
@@ -1038,7 +1038,7 @@
      "playerId": 3915511,
      "proTeamId": 4,
      "slot": "QB",
-     "points": 0.0
+     "points": 32.599999999999994
     },
     {
      "name": "Devaughn Vele",
@@ -1122,14 +1122,14 @@
   "away": {
    "teamId": 1,
    "totalPoints": 0.0,
-   "liveTotal": 0,
+   "liveTotal": 51.7,
    "lineup": [
     {
      "name": "Ja'Marr Chase",
      "playerId": 4362628,
      "proTeamId": 4,
      "slot": "WR",
-     "points": 0.0
+     "points": 48.5
     },
     {
      "name": "A.J. Brown",
@@ -1206,7 +1206,7 @@
      "playerId": 3116365,
      "proTeamId": 33,
      "slot": "TE",
-     "points": 0.0
+     "points": 3.2
     },
     {
      "name": "Jordan Love",
